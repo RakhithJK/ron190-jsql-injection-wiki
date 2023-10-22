@@ -1,11 +1,10 @@
-# View
+Documentation on Strategies, SQL Engine, Preferences and Databases are available in the side bar.
 
-[Code coverage](http://ron190.github.io/jsql-injection/view/target/site/jacoco/)
+Insights on implementation:
 
-[Mutation coverage](http://ron190.github.io/jsql-injection/view/target/pit-reports/)
+| | Code | Mutation |
+|--------------|:-----:|-----------:|
+| View |  [coverage](http://ron190.github.io/jsql-injection/view/target/site/jacoco/) |        [coverage](http://ron190.github.io/jsql-injection/view/target/pit-reports/) |
+| Model      |  [coverage](http://ron190.github.io/jsql-injection/model/target/site/jacoco/) |          [coverage](http://ron190.github.io/jsql-injection/model/target/pit-reports/) |
 
-# Model
-
-[Code coverage](http://ron190.github.io/jsql-injection/model/target/site/jacoco/)
-
-[Mutation coverage](http://ron190.github.io/jsql-injection/model/target/pit-reports/)
+🔄 Work in progress...
