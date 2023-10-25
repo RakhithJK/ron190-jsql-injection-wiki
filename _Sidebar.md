@@ -1,66 +1,66 @@
 :arrows_counterclockwise: Work in progress...
 <details>
-<summary>Strategies</summary>
+<summary>[[Strategies]]</summary>
 
-* Time
+* [[Time|Strategies#Time]]
 
-* Blind
+* [[Blind|Strategies#Blind]]
 
-* Multibit
+* [[Multibit|Strategies#Multibit]]
 
-* Error
+* [[Error|Strategies#Error]]
 
-* Stacked
+* [[Stacked|Strategies#Stacked]]
 
-* Normal
+* [[Normal|Strategies#Normal]]
 </details>
 <details>
-<summary>Databases</summary>
+<summary>[[Databases]]</summary>
 </details>
 <details>
-<summary>SQL Engine</summary>
+<summary>[[SQL Engine]]</summary>
 
-* Structure
+* [[Structure|SQL Engine#Structure]]
 
-* Strategy
+* [[Strategy|SQL Engine#Strategy]]
 
-* Configuration
+* [[Configuration|SQL Engine#Configuration]]
 
-* Fingerprint
+* [[Fingerprint|SQL Engine#Fingerprint]]
 
-* File
+* [[File|SQL Engine#File]]
 </details>
 <details>
-<summary>Preferences</summary>
+<summary>[[Preferences]]</summary>
 
-* Injection
+* [[Injection|Preferences#Injection]]
 
-* Tampering
+* [[Tampering|Preferences#Tampering]]
 
-* Connection
+* [[Connection|Preferences#Connection]]
 
-* Strategies
+* [[Strategies|Preferences#Strategies]]
 
-* Auth
+* [[Auth|Preferences#Auth]]
 
-* User agent
+* [[User agent|Preferences#User agent]]
 
-* Proxy
+* [[Proxy|Preferences#Proxy]]
 
-* General
+* [[General|Preferences#General]]
 </details>
 <details>
-<summary>Programming</summary>
+<summary>[[Programming jSQL]]</summary>
 
-* Unit tests
+* [[Unit tests|Programming jSQL#Unit tests]]
 
-* Integration tests
+* [[Integration tests|Programming jSQL#Integration tests]]
 
-* Release process
+* [[Release process|Programming jSQL#Release process]]
 </details>
 
-Installation
+[[Installation]]
 
-Change log
+[[Changelog]]
 
-Roadmap
+[[Roadmap]]
