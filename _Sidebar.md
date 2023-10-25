@@ -1,5 +1,3 @@
-:arrows_counterclockwise: Work in progress...
-
 [[Home]]
 
 <details>
