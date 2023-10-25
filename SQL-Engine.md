@@ -1,11 +1,5 @@
-
-
-#     Structure
-
-#     Strategy
-
-#     Configuration
-
-#     Fingerprint
-
-#     File
+# Structure
+# Strategy
+# Configuration
+# Fingerprint
+# File
