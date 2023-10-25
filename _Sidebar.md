@@ -1,4 +1,7 @@
 :arrows_counterclockwise: Work in progress...
+
+[[Home]]
+
 <details>
 <summary>[[Strategies]]</summary>
 
