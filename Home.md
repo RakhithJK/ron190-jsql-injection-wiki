@@ -1,9 +1,9 @@
 Welcome to the jSQL Injection wiki, use the side bar to access topics like [[Strategies]], [[SQL Engine]], [[Preferences]], [[Databases]].
 
 Please support the development of jSQL Injection: 
-- Give a **Star** to the project
+- Give a **:star:`Star`** to the project
 - Open a [discussion](https://github.com/ron190/jsql-injection/discussions) on GitHub, post a [tweet](https://twitter.com/ron190jsql) or a mail at `ron190@ymail.com`
-- **Fork** the project 
+- **`Fork`** the project 
 - **Spread the word**.
 
 ### Features
@@ -21,14 +21,3 @@ Please support the development of jSQL Injection:
 - Hash, encode and decode text
 - Authenticate using Basic, Digest, NTLM and Kerberos  
 - Proxy connection on HTTP, SOCKS4 and SOCKS5
-
-
-
-Insights on implementation:
-
-| | Code | Mutation |
-|--------------|-----|-----------|
-| View |  [coverage](http://ron190.github.io/jsql-injection/view/target/site/jacoco/) |        [coverage](http://ron190.github.io/jsql-injection/view/target/pit-reports/) |
-| Model      |  [coverage](http://ron190.github.io/jsql-injection/model/target/site/jacoco/) |          [coverage](http://ron190.github.io/jsql-injection/model/target/pit-reports/) |
-
-🔄 Work in progress...
