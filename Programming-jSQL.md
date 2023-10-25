@@ -3,7 +3,7 @@ Here are insights on jSQL implementation.
 ### Continuous integration
 This software is developed using open source libraries like [Spring](https://spring.io), [Spock](http://spockframework.org) and [Hibernate](https://hibernate.org) and is tested with Github Actions.
 
-Non regression tests run on dockerized and in memory databases and GUI is tested on a VNC screen on Github Actions.
+Non regression tests run on Docker and in-memory databases and GUI is tested on a VNC screen on Github Actions.
 
 Then quality checks are processed and stored on code quality platform.
 ```mermaid
