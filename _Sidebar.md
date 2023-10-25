@@ -60,6 +60,8 @@
 * [[Release process|Programming jSQL#Release process]]
 </details>
 
+[[Test scripts]]
+
 [[Installation]]
 
 [[Changelog]]
