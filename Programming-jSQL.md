@@ -57,8 +57,8 @@ apis --> Docker & Docker2 & Memory
 
 | Coverage | Code | Mutation |
 |--------------|-----|-----------|
-| View |  [report](http://ron190.github.io/jsql-injection/view/target/site/jacoco/) |        [report](http://ron190.github.io/jsql-injection/view/target/pit-reports/) |
 | Model      |  [report](http://ron190.github.io/jsql-injection/model/target/site/jacoco/) |          [report](http://ron190.github.io/jsql-injection/model/target/pit-reports/) |
+| View |  [report](http://ron190.github.io/jsql-injection/view/target/site/jacoco/) |        [report](http://ron190.github.io/jsql-injection/view/target/pit-reports/) |
 
 ### Integration tests
 ### Release process
