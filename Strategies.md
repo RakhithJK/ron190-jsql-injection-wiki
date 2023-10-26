@@ -2,7 +2,7 @@ jSQL is testing from the slowest to the fastest strategies in order to identify 
 
 The slowest strategies get a single character bit-by-bit with 7 requests, the fastest strategies get large chunks of text with a single query.
 
-The easiest stategies show rows directly in the page source, and the hardest strategy does not even display anything.
+The easiest strategies show rows directly in the page source, and the hardest strategy does not even display anything.
 ___
 
 Following pseudo-code describe each extraction method strategy :
