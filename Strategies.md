@@ -1,42 +1,36 @@
-jSQL is testing strategies from the slowest to the fastest in order to get rows efficiently.
+jSQL is testing from the slowest to the fastest strategy in order to identify the best one and get rows efficiently.
 
-The slowest strategies get a single character with 7 requests bit by bit, the fastest strategies get large chunks of characters with a single query.
+The slowest strategies get a single character bit-by-bit with 7 requests, the fastest strategies get large chunks of characters with a single query.
 
-**Strategies comparison**
+The easiest stategies show rows directly in the page source, and the hardest strategy does not even display anything.
+___
 
-|  | Read<br>bit(s) | Process<br>page Diff| Result<br>is visible |
-|--------------|:-----------:|:--:|:--:|
-| `Time` | :ballot_box_with_check:| :white_large_square:               |:x:
-| `Blind` | :ballot_box_with_check:| :ballot_box_with_check:  | :ballot_box_with_check:
-| `Multibit` |  :ballot_box_with_check:| :ballot_box_with_check: | :ballot_box_with_check:
-| `Error` |  :white_large_square:| :white_large_square: | :ballot_box_with_check:
-| `Stacked` |  :white_large_square:| :white_large_square: | :ballot_box_with_check:
-| `Normal` | :white_large_square:| :white_large_square:  | :ballot_box_with_check:
+Following pseudo-code describe each strategy extraction method :
 
 ### Time
 ```sh
-if < nth bit of char 'a' in row is 1 >
+if < Nth bit of char 'a' in row is 1 >
 then do-nothing
 else sleep 5s
 ```
 ### Blind
 ```sh
-if < nth bit of char 'a' in row is 1 >
+if < Nth bit of char 'a' in row is 1 >
 then show page A
 else show page B
 ```
 ### Multibit
 ```sh
-     if < nth bit-group of char 'a' in row is 000 > then show page A
-else if < nth bit-group of char 'a' in row is 001 > then show page B
+     if < Nth bit-group of char 'a' in row is 000 > then show page A
+else if < Nth bit-group of char 'a' in row is 001 > then show page B
 ...
-else if < nth bit-group of char 'a' in row is 110 > then show page F
-else if < nth bit-group of char 'a' in row is 111 > then show page G
+else if < Nth bit-group of char 'a' in row is 110 > then show page F
+else if < Nth bit-group of char 'a' in row is 111 > then show page G
 ```
 ### Error
 ```sh
 select row
-then show error message with row
+then show row in internal error message
 ```
 ### Stacked
 ```sh
@@ -48,3 +42,15 @@ then show row
 select row
 then show row
 ```
+___
+
+**Strategies comparison**
+
+|  | Read<br>bit(s) | Process<br>page Diff| Show<br>rows |
+|--------------|:-----------:|:--:|:--:|
+| `Time` | :ballot_box_with_check:| :white_large_square:               |:x:
+| `Blind` | :ballot_box_with_check:| :ballot_box_with_check:  | :x:
+| `Multibit` |  :ballot_box_with_check:| :ballot_box_with_check: | :x:
+| `Error` |  :white_large_square:| :white_large_square: | :ballot_box_with_check:
+| `Stacked` |  :white_large_square:| :white_large_square: | :ballot_box_with_check:
+| `Normal` | :white_large_square:| :white_large_square:  | :ballot_box_with_check:
