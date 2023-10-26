@@ -1,6 +1,6 @@
 jSQL is testing strategies from the slowest to the fastest in order to get rows efficiently.
 
-Slowest strategies get a single character with 7 requests bit by bit, fastest strategies can get large chunks of characters with a single query.
+The slowest strategies get a single character with 7 requests bit by bit, the fastest strategies get large chunks of characters with a single query.
 
 **Strategies comparison**
 
