@@ -28,7 +28,7 @@ else show page B
 ### Multibit
 ```sh
      if < nth bit-group of char 'a' in row is 000 > then show page A
-else if < nth bit-group of char 'a' in row is 001 > then showpage B
+else if < nth bit-group of char 'a' in row is 001 > then show page B
 ...
 else if < nth bit-group of char 'a' in row is 110 > then show page F
 else if < nth bit-group of char 'a' in row is 111 > then show page G
