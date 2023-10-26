@@ -16,9 +16,6 @@
 * [[Normal|Strategies#Normal]]
 </details>
 <details>
-<summary>[[Databases]]</summary>
-</details>
-<details>
 <summary>[[SQL Engine]]</summary>
 
 * [[Structure|SQL Engine#Structure]]
@@ -49,6 +46,10 @@
 * [[Proxy|Preferences#Proxy]]
 
 * [[General|Preferences#General]]
+</details>
+
+<details>
+<summary>[[Databases]]</summary>
 </details>
 <details>
 <summary>[[Programming jSQL]]</summary>
