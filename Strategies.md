@@ -10,8 +10,8 @@ Following pseudo-code describe each strategy extraction method :
 ### Time
 ```sh
 if < Nth bit of char 'x' in row is 1 >
-then do-nothing
-else sleep 5s
+then sleep 5s
+else do-nothing
 ```
 ### Blind
 ```sh
