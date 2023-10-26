@@ -20,5 +20,5 @@ ___
 - Bruteforce password hash
 - Search for admin pages
 - Hash, encode and decode text
-- Authenticate using Basic, Digest, NTLM and Kerberos  
-- Proxy connection on HTTP, SOCKS4 and SOCKS5
+- Authenticate with Basic, Digest, NTLM and Kerberos  
+- Proxy connection with HTTP, SOCKS4 and SOCKS5
