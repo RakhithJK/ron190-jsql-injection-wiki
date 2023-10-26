@@ -1,4 +1,4 @@
-jSQL is testing from the slowest to the fastest strategies in order to identify the best one and get rows efficiently.
+jSQL is testing from the slowest to the fastest strategies in order to identify the best and get rows efficiently.
 
 The slowest strategies get a single character bit-by-bit with 7 requests, the fastest strategies get large chunks of characters with a single query.
 
