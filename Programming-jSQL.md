@@ -33,7 +33,7 @@ New releases are created on GitHub and are available to download when all tests 
 ___
 ### Continuous integration
 
-Running unit tests, running integration tests and releasing a new version are the steps of the continuous integration process.
+Running unit tests, running integration tests and releasing a new version are the steps that are executed during the continuous integration process.
 
 Some libraries used for testing are [Spring](https://spring.io), [Spock](http://spockframework.org) and [Hibernate](https://hibernate.org), and GitHub Actions is the cloud platform that runs the entire process.
 
