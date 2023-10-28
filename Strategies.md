@@ -34,8 +34,8 @@ else if Nth bit-group of char 'x' in row is 001 then 🔴🔴🟢 show page B
 else if Nth bit-group of char 'x' in row is 110 then 🟢🟢🔴 show page F
 else if Nth bit-group of char 'x' in row is 111 then 🟢🟢🟢 show page G
 
-↘️ Nth bits group of ascii(x in row) from 1 to 3 
-➡️ pages:🟢;🟢🔴🔴;🔴🔴🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:a in 3 requests
+↘️ Nth bits-group of ascii(x in row) from 1 to 3 
+➡️ pages:🔴🔴🟢;🟢🔴🔴;🔴🔴🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:a in 3 requests
 ```
 ___
 ### Error
