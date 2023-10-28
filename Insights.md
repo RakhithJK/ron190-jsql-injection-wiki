@@ -1,5 +1,13 @@
 🔄 Work in progress...
 
+### Steps
+* Fingerprint using `ORDER BY` 
+* Fingerprint using error message
+* Identify char insertion
+### Optimization
+* `DISTINCT` fields
+* `COUNT`rows with `GROUP BY`
+* Failsafe
 ### Boolean result
 ### Visible result
 ### Comparison
