@@ -2,7 +2,7 @@ jSQL runs on 28k lines of code that can break when adding new code, that's why i
 
 1. First run unit tests, the process stops if any test breaks
 1. Then run integration tests, the process also stops if any test breaks
-1. Finally release a new version if both unit and integration tests passed
+1. Finally release a new version if tests pass
 ___
 ### Unit tests
 
@@ -40,7 +40,9 @@ Some libraries used for testing are [Spring](https://spring.io), [Spock](http://
 Non regression tests run on Docker and in-memory databases and the GUI is tested on VNC screen with GitHub Actions.
 
 Quality checks are then processed and stored on code quality platforms like Sonarcloud, Codecov, Codacy and Snyk.
-
+___
+### Architecture
+The following diagram is showing the global architecture that uses jSQL, it's exactly the components that run on GitHub Actions during the continuous integration.
 ```mermaid
 ---
 title: Architecture, covered by continuous integration
