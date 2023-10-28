@@ -12,7 +12,7 @@
 
 `0.76` Translation: cz, 17 dbs including `SQLite`
 
-`0.75` URI injection point, Source code mavenification, Upgrade to Java 7
+`0.75` URI injection point, Source code mavenification, Upgrade to `Java 7`
 
 `0.73` Authentication: Basic Digest Negotiate NTLM and Kerberos, Database flavor selection
 
