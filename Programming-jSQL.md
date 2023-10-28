@@ -10,7 +10,7 @@ Unit testing ensures that lines of code produce the expected result, it warns yo
 
 You run unit tests locally without any external resource, no database, no API, and you can inspect the lines of code that have been triggered during the tests by using the coverage reports.
 
-The following live reports are displaying the code coverage and the mutation coverage for the Model responsible of injection and the View that displays the GUI.
+The following live reports are displaying the code coverage and the mutation coverage for the main jSQL components, the Model that's responsible for the injection and the View that displays the GUI.
 
 | Coverage | Code | Mutation |
 |--------------|-----|-----------|
