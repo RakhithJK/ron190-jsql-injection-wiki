@@ -18,14 +18,14 @@
 
 `v0.7` Scan multiple URLs, Github Issue reporter, 16 dbs including Cubrid Derby H2 HSQLDB MariaDB and Teradata
 
-`alpha-v0.6` Speed x2: No more hex encoding, 10 dbs including Oracle SQLServer PostgreSQL DB2 Firebird Informix Ingres MaxDb and Sybase, JUnit tests, Log4j, GUI translation
+`valpha-v0.6` Speed x2: No more hex encoding, 10 dbs including Oracle SQLServer PostgreSQL DB2 Firebird Informix Ingres MaxDb and Sybase, JUnit tests, Log4j, GUI translation
 
-`0.5` SQL Shell, File Uploader
+`v0.5` SQL Shell, File Uploader
 
-`0.4` Admin page finder, Bruteforce hashes like MD5 and MySQL, Encode and decode string with methods like Base64, Hex and MD5
+`v0.4` Admin page finder, Bruteforce hashes like MD5 and MySQL, Encode and decode string with methods like Base64, Hex and MD5
 
-`0.3` File injection, Web Shell with integrated CLI, Persistence of application parameters, Update checker
+`v0.3` File injection, Web Shell with integrated CLI, Persistence of application parameters, Update checker
 
-`0.2` Strategy Time, Multi-thread control: Start Pause Resume and Stop, Log URL calls
+`v0.2` Strategy Time, Multi-thread control: Start Pause Resume and Stop, Log URL calls
 
-`0.0-0.1` Method GET POST Header and Cookie, Strategies Normal Error and Blind, Best strategy selection, Progression bars, Simple evasion, Proxy settings, MySQL only
+`v0.0-0.1` Method GET POST Header and Cookie, Strategies Normal Error and Blind, Best strategy selection, Progression bars, Simple evasion, Proxy settings, MySQL only
