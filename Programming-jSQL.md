@@ -43,7 +43,7 @@ Quality checks are then processed and stored on code quality platforms like Sona
 
 ```mermaid
 ---
-title: Architecture, covered by DevOps pipeline
+title: Architecture, covered by continuous integration
 ---
 graph
 junit(JUnit Tests)
