@@ -21,7 +21,7 @@ ___
 
 Integration testing checks that the code components are interacting properly and that they can access the expected external resources.
 
-The following components must properly communicate during integration tests:
+The following components must properly communicate with other components during integration tests:
 
 * the injection `Model`
 * the server API and pages that are connected to the database
