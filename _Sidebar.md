@@ -1,7 +1,7 @@
 [[Home]]
 
 <details>
-<summary>1. [[Strategies|Strategies#]]</summary>
+<summary>1. [[Strategies|Strategies#]] [slide]</summary>
 <br>
 <details>
 <summary>1a. Description</summary>
@@ -22,7 +22,7 @@
 </details>
 </details>
 <details>
-<summary>2. [[SQL Engine|SQL Engine#]]</summary>
+<summary>2. [[SQL Engine|SQL Engine#]] [slide]</summary>
 
 * [[Structure|SQL Engine#Structure]]
 * [[Strategy|SQL Engine#Strategy]]
@@ -31,7 +31,7 @@
 * [[File|SQL Engine#File]]
 </details>
 <details>
-<summary>3. [[Preferences|Preferences#]]</summary>
+<summary>3. [[Preferences|Preferences#]] [slide]</summary>
 
 * [[Injection|Preferences#Injection]]
 * [[Tampering|Preferences#Tampering]]
@@ -44,7 +44,7 @@
 </details>
 
 <details>
-<summary>4. [[Databases|Databases#]]</summary>
+<summary>4. [[Databases|Databases#]] [slide]</summary>
 
 * [[Access               |Databases#Access               ]]
 * [[Altibase             |Databases#Altibase             ]]
@@ -82,7 +82,7 @@
 </details>
 
 <details>
-<summary>5. [[Programming jSQL|Programming jSQL#]]</summary>
+<summary>5. [[Programming jSQL|Programming jSQL#]] [slide]</summary>
 
 * [[Continuous integration|Programming jSQL#Continuous integration]]
 * [[Unit tests|Programming jSQL#Unit tests]]
