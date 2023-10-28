@@ -14,7 +14,7 @@
 * [[Normal|Strategies#Normal]]
 </details>
 <details>
-<summary>Insights</summary>
+<summary>[[Insights|Insights#]]</summary>
 
 * [[Boolean result|Insights#boolean-result]]
 * [[Visible result|Insights#visible-result]]
@@ -31,7 +31,7 @@
 * [[File|SQL Engine#File]]
 </details>
 <details>
-<summary>[[Preferences]]</summary>
+<summary>[[Preferences|Preferences#]]</summary>
 
 * [[Injection|Preferences#Injection]]
 * [[Tampering|Preferences#Tampering]]
@@ -44,7 +44,7 @@
 </details>
 
 <details>
-<summary>[[Databases]]</summary>
+<summary>[[Databases|Databases#]]</summary>
 </details>
 <details>
 <summary>[[Programming jSQL]]</summary>
