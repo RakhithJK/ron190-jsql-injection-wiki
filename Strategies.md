@@ -4,7 +4,7 @@ The slowest strategies get a single character bit-by-bit with 7 requests, the fa
 
 The simplest strategies show rows directly in the source page, and the trickiest strategy does not even display anything.
 
-Following pseudo-code describes the extraction method by strategy :
+Following pseudo-code describes the extraction method by strategy.
 ___
 ### Time
 ```sh
