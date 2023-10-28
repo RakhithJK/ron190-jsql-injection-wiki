@@ -86,7 +86,7 @@
 
 * [[Unit tests|Programming jSQL#Unit tests]]
 * [[Integration tests|Programming jSQL#Integration tests]]
-* [[Release process|Programming jSQL#Release process]]
+* [[Release process|Programming jSQL#Release]]
 * [[Continuous integration|Programming jSQL#Continuous integration]]
 </details>
 
