@@ -1,7 +1,7 @@
 [[Home]]
 
 <details open>
-<summary>[[Strategies]]</summary>
+<summary>[[Strategies|Strategies#]]</summary>
 <br>
 <details open>
 <summary>Description</summary>
