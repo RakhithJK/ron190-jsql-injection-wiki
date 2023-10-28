@@ -22,7 +22,7 @@
 </details>
 </details>
 <details>
-<summary>[[SQL Engine]]</summary>
+<summary>[[SQL Engine|SQL Engine#]]</summary>
 
 * [[Structure|SQL Engine#Structure]]
 * [[Strategy|SQL Engine#Strategy]]
