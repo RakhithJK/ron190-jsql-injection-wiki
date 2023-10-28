@@ -2,9 +2,10 @@ Welcome to the jSQL Injection wiki, use the side bar to read about [[Strategies]
 
 Also please support the development : 
 - Add a **:star:`Star`** to the project
-- Open a [discussion](https://github.com/ron190/jsql-injection/discussions) or create an [issue](https://github.com/ron190/jsql-injection/issues)  on GitHub, post a report directly from jSQL, or send a [tweet](https://twitter.com/ron190jsql) or a [mail](mailto:ron190@ymail.com)
+- Open a [discussion](https://github.com/ron190/jsql-injection/discussions) or create an [issue](https://github.com/ron190/jsql-injection/issues)  on GitHub, post a report directly from jSQL, or send feedback by [tweet](https://twitter.com/ron190jsql) or by [mail](mailto:ron190@ymail.com)
 - **`Fork`** the project 
-- **Spread the word**
+- :syringe: **Spread the word**
+
 ___
 
 ### Features
