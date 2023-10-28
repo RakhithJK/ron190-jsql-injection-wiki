@@ -8,34 +8,34 @@ Following pseudo-code describes the extraction method by strategy :
 ___
 ### Time
 ```sh
-if Nth bit of char 'x' in row is 1
+if Nth bit of char X in row is 1
 then 🟢 sleep 5s
 else 🔴 do-nothing
 
-↘️ Nth bit of ascii(x in row) from 1 to 7 
-➡️ pages:🟢;🟢;🔴;🔴;🔴;🔴;🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:a in 7 requests
+↘️ Nth bit of ascii(X in row) from 1 to 7 
+➡️ pages:🟢;🟢;🔴;🔴;🔴;🔴;🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:'a' in 7 requests
 ```
 ___
 ### Blind
 ```sh
-if Nth bit of char 'x' in row is 1
+if Nth bit of char X in row is 1
 then 🟢 show page A
 else 🔴 show page B
 
-↘️ Nth bit of ascii(x in row) from 1 to 7 
-➡️ pages:🟢;🟢;🔴;🔴;🔴;🔴;🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:a in 7 requests
+↘️ Nth bit of ascii(X in row) from 1 to 7 
+➡️ pages:🟢;🟢;🔴;🔴;🔴;🔴;🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:'a' in 7 requests
 ```
 ___
 ### Multibit
 ```sh
-     if Nth bit-group of char 'x' in row is 000 then 🔴🔴🔴 show page A
-else if Nth bit-group of char 'x' in row is 001 then 🔴🔴🟢 show page B
+     if Nth bit-group of char X in row is 000 then 🔴🔴🔴 show page A
+else if Nth bit-group of char X in row is 001 then 🔴🔴🟢 show page B
 ...
-else if Nth bit-group of char 'x' in row is 110 then 🟢🟢🔴 show page F
-else if Nth bit-group of char 'x' in row is 111 then 🟢🟢🟢 show page G
+else if Nth bit-group of char X in row is 110 then 🟢🟢🔴 show page F
+else if Nth bit-group of char X in row is 111 then 🟢🟢🟢 show page G
 
-↘️ Nth bits-group of ascii(x in row) from 1 to 3 
-➡️ pages:🔴🔴🟢;🟢🔴🔴;🔴🔴🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:a in 3 requests
+↘️ Nth bits-group of ascii(X in row) from 1 to 3 
+➡️ pages:🔴🔴🟢;🟢🔴🔴;🔴🔴🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:'a' in 3 requests
 ```
 ___
 ### Error
