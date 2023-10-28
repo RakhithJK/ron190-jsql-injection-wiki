@@ -31,4 +31,5 @@
 ### SQLite
 ### SQL Server
 ### Sybase
-### Teradata and Vertica
+### Teradata
+### Vertica
