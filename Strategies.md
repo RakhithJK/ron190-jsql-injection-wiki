@@ -12,6 +12,7 @@ Following pseudo-code describe the extraction methods by strategy :
 if Nth bit of char 'x' in row is 1
 then sleep 5s
 else do-nothing
+
 ↘️ ascii(x in row):Nth from 1 to 7 ➡️ 1-1-0-0-0-0-1 ➡️ char 'a' in 7 requests
 ```
 ### Blind
@@ -19,6 +20,7 @@ else do-nothing
 if Nth bit of char 'x' in row is 1
 then show page A
 else show page B
+
 ↘️ ascii(x in row):Nth from 1 to 7 ➡️ 1-1-0-0-0-0-1 ➡️ char 'a' in 7 requests
 ```
 ### Multibit
@@ -28,24 +30,28 @@ else if Nth bit-group of char 'x' in row is 001 then show page B
 ...
 else if Nth bit-group of char 'x' in row is 110 then show page F
 else if Nth bit-group of char 'x' in row is 111 then show page G
+
 ↘️ ascii(x in row):Nth group from 1 to 3 ➡️ 1-100-001 ➡️ char 'a' in 3 requests
 ```
 ### Error
 ```sh
 select row
 then show row in internal error message
+
 ↘️ ~100 chars in 1 request
 ```
 ### Stacked
 ```sh
 select row
 then show row
+
 ↘️ ~100k chars in 1 request
 ```
 ### Normal
 ```sh
 select row
 then show row
+
 ↘️ ~100k chars in 1 request
 ```
 ___
