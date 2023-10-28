@@ -4,7 +4,7 @@
 <summary>1. [[Strategies|Strategies#]] [slide]</summary>
 <br>
 <details>
-<summary>1a. Description</summary>
+<summary>1a. [[Description|Strategies#]]</summary>
 
 * [[Time|Strategies#Time]]
 * [[Blind|Strategies#Blind]]
