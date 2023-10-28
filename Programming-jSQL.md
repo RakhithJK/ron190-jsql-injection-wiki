@@ -1,8 +1,16 @@
-🔄 Work in progress...
+jSQL runs on 28k lines of code that can break when adding new code, that's why it requires testing to prevent any regression.
 
-Here are insights on the implemention.
+1. First you run unit tests, the process stops if any test breaks
+1. Then you run integration tests, the process also stops if any test breaks
+1. Finally you can release a new version if both unit and integration tests passed
 ___
 ### Unit tests
+
+Unit testing ensures that lines of code produce the expected result, it warns you when you have broken something while adding new code.
+
+You run unit tests locally without any external resource, no database, no API, and you can inspect the lines of code that have been triggered during the tests using the coverage reports.
+
+The following live reports are displaying the code coverage and the mutation coverage for the Model responsible of injection and the View that displays the GUI.
 
 | Coverage | Code | Mutation |
 |--------------|-----|-----------|
@@ -10,13 +18,29 @@ ___
 | View |  [report](http://ron190.github.io/jsql-injection/view/target/site/jacoco/) |        [report](http://ron190.github.io/jsql-injection/view/target/pit-reports/) |
 ___
 ### Integration tests
+
+Integration testing checks that the code components are interacting properly and access external resources correctly.
+
+Following components must properly communicate during integration tests:
+
+* jSQL injecting model
+* Server API and pages that are connected to database
+* Various database
+___
+### Release
+
+New releases are created on GitHub and are available to download when all tests have passed.
 ___
 ### Continuous integration
-This software is developed using open source libraries like [Spring](https://spring.io), [Spock](http://spockframework.org) and [Hibernate](https://hibernate.org) and is tested with Github Actions.
 
-Non regression tests run on Docker and in-memory databases and GUI is tested on VNC screen with Github Actions.
+Running unit tests, running integration tests and releasing a new version are the steps of the continuous integration process.
 
-Then quality checks are processed and stored on code quality platform.
+Some libraries used for testing jSQL are [Spring](https://spring.io), [Spock](http://spockframework.org) and [Hibernate](https://hibernate.org), and GitHub Actions is the cloud platform that runs the entire process.
+
+Non regression tests run on Docker and in-memory databases and GUI is tested on VNC screen with GitHub Actions.
+
+Then quality checks are processed and stored on code quality platforms.
+
 ```mermaid
 ---
 title: Architecture, covered by DevOps pipeline
@@ -63,5 +87,3 @@ model & gui -.-> admin
 model --> apis
 apis --> Docker & Docker2 & Memory
 ```
-___
-### Release process
