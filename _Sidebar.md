@@ -49,6 +49,7 @@
 <details>
 <summary>[[Programming jSQL]]</summary>
 
+* [[Continuous integration|Programming jSQL#Continuous integration]]
 * [[Unit tests|Programming jSQL#Unit tests]]
 * [[Integration tests|Programming jSQL#Integration tests]]
 * [[Release process|Programming jSQL#Release process]]
