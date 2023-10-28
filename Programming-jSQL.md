@@ -1,12 +1,12 @@
-jSQL runs on 28k lines of code that can break when adding new code, that's why it requires testing to prevent any regression.
+jSQL runs on 28k lines of code that can be broken when adding any new code, that's why it requires testing to prevent regressions.
 
-1. First unit tests run, and the process stops if any test breaks
-1. Then integration tests run, the process also stops if any test breaks
-1. Finally a new version is released if all tests pass
+1. First the unit tests run and the process stops if any test fails
+1. Then the integration tests run, the process also stops if any test fails
+1. Finally a new version is released if all tests are passing
 ___
 ### Unit tests
 
-Unit testing ensures that lines of code produce the expected result, it warns you when you have broke something while adding new code.
+Unit testing ensures that lines of code produce the expected result, it warns you when you have broken something while adding new code.
 
 You run unit tests locally without any external resource, no database, no API, and you can inspect the lines of code that have been triggered during the tests by using the code coverage reports.
 
