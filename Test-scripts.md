@@ -1,7 +1,7 @@
-### 🔗 [Test with Spring on local](https://github.com/ron190/jsql-injection/tree/master/model/src/test/java/spring/rest)
+### Test with Spring on local
 You can refer to the [Spring test scripts](https://github.com/ron190/jsql-injection/tree/master/model/src/test/java/spring/rest) that are running on GitHub Actions during the continuous integration.
 
-### 🔗 [Test with PHP on local](https://github.com/ron190/jsql-injection/tree/master/web/test-bed)
+### Test with PHP on local
 Use the [PHP test scripts](https://github.com/ron190/jsql-injection/tree/master/web/test-bed) to learn injection on your local environment.
 
 Install a development environment like [EasyPHP](http://www.easyphp.org) or deploy a LAMP stack on Docker, then download the PHP scripts into the folder `www/`.
