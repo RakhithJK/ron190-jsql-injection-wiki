@@ -19,7 +19,7 @@ The following live reports are displaying the code coverage and the mutation cov
 ___
 ### Integration tests
 
-Integration testing checks that the code components are interacting properly and that they can access the expected external resources.
+Integration testing checks that the components are interacting properly and that they can access the expected external resources.
 
 The following components must properly communicate with other components during integration tests:
 
