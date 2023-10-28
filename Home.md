@@ -1,4 +1,4 @@
-Welcome to the jSQL Injection wiki, use the side bar to read about [[Strategies]], [[SQL Engine]], [[Preferences]], [[Databases]] and more.
+Welcome to the jSQL Injection wiki, use the side bar to read about [[Strategies]], [[Installation]], [[Programming jSQL]] and more.
 
 Also please support the development : 
 - Add a **:star:`Star`** to the project
