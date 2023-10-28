@@ -1,5 +1,10 @@
 🔄 Work in progress...
 
+### Parameters
+* Path
+* Query
+* Request
+* Header
 ### Steps
 * Fingerprint using `ORDER BY` 
 * Fingerprint using error message
