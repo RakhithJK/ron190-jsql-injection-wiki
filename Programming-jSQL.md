@@ -2,7 +2,15 @@
 
 Here are insights on the implemention.
 ___
+### Unit tests
 
+| Coverage | Code | Mutation |
+|--------------|-----|-----------|
+| Model      |  [report](http://ron190.github.io/jsql-injection/model/target/site/jacoco/) |          [report](http://ron190.github.io/jsql-injection/model/target/pit-reports/) |
+| View |  [report](http://ron190.github.io/jsql-injection/view/target/site/jacoco/) |        [report](http://ron190.github.io/jsql-injection/view/target/pit-reports/) |
+___
+### Integration tests
+___
 ### Continuous integration
 This software is developed using open source libraries like [Spring](https://spring.io), [Spock](http://spockframework.org) and [Hibernate](https://hibernate.org) and is tested with Github Actions.
 
@@ -55,14 +63,5 @@ model & gui -.-> admin
 model --> apis
 apis --> Docker & Docker2 & Memory
 ```
-___
-### Unit tests
-
-| Coverage | Code | Mutation |
-|--------------|-----|-----------|
-| Model      |  [report](http://ron190.github.io/jsql-injection/model/target/site/jacoco/) |          [report](http://ron190.github.io/jsql-injection/model/target/pit-reports/) |
-| View |  [report](http://ron190.github.io/jsql-injection/view/target/site/jacoco/) |        [report](http://ron190.github.io/jsql-injection/view/target/pit-reports/) |
-___
-### Integration tests
 ___
 ### Release process
