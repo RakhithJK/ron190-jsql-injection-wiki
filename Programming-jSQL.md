@@ -24,7 +24,7 @@ Integration testing checks that the code components are interacting properly and
 The following components must properly communicate during integration tests:
 
 * the injection `Model`
-* the server API and pages that are connected to a database
+* the server API and pages that are connected to the database
 * the database
 ___
 ### Release
