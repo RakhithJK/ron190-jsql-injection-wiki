@@ -16,9 +16,9 @@
 <details>
 <summary>Insights</summary>
 
-* [[Boolean result|Insights#Boolean]]
-* [[Visible result|Insights#Boolean]]
-* [[Comparison|Insights#Comparison]]
+* [[Boolean result|Insights#boolean-result]]
+* [[Visible result|Insights#visible-result]]
+* [[Comparison|Insights#comparison]]
 </details>
 </details>
 <details>
