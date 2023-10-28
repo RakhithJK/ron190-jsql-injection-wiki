@@ -47,7 +47,7 @@
 <summary>[[Databases|Databases#]]</summary>
 </details>
 <details>
-<summary>[[Programming jSQL]]</summary>
+<summary>[[Programming jSQL|Programming jSQL#]]</summary>
 
 * [[Continuous integration|Programming jSQL#Continuous integration]]
 * [[Unit tests|Programming jSQL#Unit tests]]
