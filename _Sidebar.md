@@ -1,9 +1,9 @@
 [[Home]]
 
-<details open>
+<details>
 <summary>1. [[Strategies|Strategies#]]</summary>
 <br>
-<details open>
+<details>
 <summary>1a. Description</summary>
 
 * [[Time|Strategies#Time]]
