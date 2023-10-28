@@ -1,10 +1,10 @@
 [[Home]]
 
 <details open>
-<summary>[[Strategies|Strategies#]]</summary>
+<summary>1. [[Strategies|Strategies#]]</summary>
 <br>
 <details open>
-<summary>Description</summary>
+<summary>1a. Description</summary>
 
 * [[Time|Strategies#Time]]
 * [[Blind|Strategies#Blind]]
@@ -14,7 +14,7 @@
 * [[Normal|Strategies#Normal]]
 </details>
 <details>
-<summary>[[Insights|Insights#]]</summary>
+<summary>1b. [[Insights|Insights#]]</summary>
 
 * [[Boolean result|Insights#boolean-result]]
 * [[Visible result|Insights#visible-result]]
@@ -22,7 +22,7 @@
 </details>
 </details>
 <details>
-<summary>[[SQL Engine|SQL Engine#]]</summary>
+<summary>2. [[SQL Engine|SQL Engine#]]</summary>
 
 * [[Structure|SQL Engine#Structure]]
 * [[Strategy|SQL Engine#Strategy]]
@@ -31,7 +31,7 @@
 * [[File|SQL Engine#File]]
 </details>
 <details>
-<summary>[[Preferences|Preferences#]]</summary>
+<summary>3. [[Preferences|Preferences#]]</summary>
 
 * [[Injection|Preferences#Injection]]
 * [[Tampering|Preferences#Tampering]]
@@ -44,7 +44,7 @@
 </details>
 
 <details>
-<summary>[[Databases|Databases#]]</summary>
+<summary>4. [[Databases|Databases#]]</summary>
 
 * [[Access               |Databases#Access               ]]
 * [[Altibase             |Databases#Altibase             ]]
@@ -82,7 +82,7 @@
 </details>
 
 <details>
-<summary>[[Programming jSQL|Programming jSQL#]]</summary>
+<summary>5. [[Programming jSQL|Programming jSQL#]]</summary>
 
 * [[Continuous integration|Programming jSQL#Continuous integration]]
 * [[Unit tests|Programming jSQL#Unit tests]]
