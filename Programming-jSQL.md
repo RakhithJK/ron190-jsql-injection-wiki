@@ -1,8 +1,8 @@
 jSQL runs on 28k lines of code that can break when adding new code, that's why it requires testing to prevent any regression.
 
-1. First you run unit tests, the process stops if any test breaks
-1. Then you run integration tests, the process also stops if any test breaks
-1. Finally you can release a new version if both unit and integration tests passed
+1. First run unit tests, the process stops if any test breaks
+1. Then run integration tests, the process also stops if any test breaks
+1. Finally release a new version if both unit and integration tests passed
 ___
 ### Unit tests
 
