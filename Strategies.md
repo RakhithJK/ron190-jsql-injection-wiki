@@ -5,23 +5,23 @@ The slowest strategies get a single character bit-by-bit with 7 requests, the fa
 The simplest strategies show rows directly in the source page, and the trickiest strategy does not even display anything.
 ___
 
-Following pseudo-code describe the extraction methods by strategy :
+Following pseudo-code describes the extraction method by strategy :
 
 ### Time
 ```sh
 if Nth bit of char 'x' in row is 1
-then sleep 5s
-else do-nothing
+then 🟢 sleep 5s
+else 🔴 do-nothing
 
-↘️ ascii(x in row):Nth from 1 to 7 ➡️ 1-1-0-0-0-0-1 ➡️ char 'a' in 7 requests
+↘️ Nth bit of ascii(x in row) from 1 to 7 ➡️ pages:🟢;🟢;🔴;🔴;🔴;🔴;🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:a in 7 requests
 ```
 ### Blind
 ```sh
 if Nth bit of char 'x' in row is 1
-then show page A
-else show page B
+then 🟢 show page A
+else 🔴 show page B
 
-↘️ ascii(x in row):Nth from 1 to 7 ➡️ 1-1-0-0-0-0-1 ➡️ char 'a' in 7 requests
+↘️ Nth bit of ascii(x in row) from 1 to 7 ➡️ pages:🟢;🟢;🔴;🔴;🔴;🔴;🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:a in 7 requests
 ```
 ### Multibit
 ```sh
@@ -31,7 +31,7 @@ else if Nth bit-group of char 'x' in row is 001 then show page B
 else if Nth bit-group of char 'x' in row is 110 then show page F
 else if Nth bit-group of char 'x' in row is 111 then show page G
 
-↘️ ascii(x in row):Nth group from 1 to 3 ➡️ 1-100-001 ➡️ char 'a' in 3 requests
+↘️ Nth bits group of ascii(x in row) from 1 to 3 ➡️ pages:🟢;🟢🔴🔴;🔴🔴🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:a in 3 requests
 ```
 ### Error
 ```sh
