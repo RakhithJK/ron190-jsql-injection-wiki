@@ -84,10 +84,10 @@
 <details>
 <summary>5. [[Programming jSQL|Programming jSQL#]] [slide]</summary>
 
-* [[Continuous integration|Programming jSQL#Continuous integration]]
 * [[Unit tests|Programming jSQL#Unit tests]]
 * [[Integration tests|Programming jSQL#Integration tests]]
 * [[Release process|Programming jSQL#Release process]]
+* [[Continuous integration|Programming jSQL#Continuous integration]]
 </details>
 
 [[Installation]]<br>
