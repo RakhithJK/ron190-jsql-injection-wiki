@@ -2,7 +2,7 @@ jSQL runs on 28k lines of code that can break when adding new code, that's why i
 
 1. First unit tests run, and the process stops if any test breaks
 1. Then integration tests run, the process also stops if any test breaks
-1. Finally a new version is released if tests pass
+1. Finally a new version is released if all tests pass
 ___
 ### Unit tests
 
