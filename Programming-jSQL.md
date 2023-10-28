@@ -8,7 +8,7 @@ ___
 
 Unit testing ensures that lines of code produce the expected result, it warns you when you have broken something while adding new code.
 
-You run unit tests locally without any external resource, no database, no API, and you can inspect the lines of code that have been triggered during the tests using the coverage reports.
+You run unit tests locally without any external resource, no database, no API, and you can inspect the lines of code that have been triggered during the tests by using the coverage reports.
 
 The following live reports are displaying the code coverage and the mutation coverage for the Model responsible of injection and the View that displays the GUI.
 
