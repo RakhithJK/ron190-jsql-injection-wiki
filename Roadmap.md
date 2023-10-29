@@ -1,5 +1,6 @@
 ### 🔗 [Taskboard](https://github.com/ron190/jsql-injection/projects)
 ```
+- Strategy Multibit expanded to 2 and 4 bits
 - New manager: create auth token for Basic, Digest, Negotiate, NTLM
 - Full Path Disclosure
 - WAF fingerprinting
