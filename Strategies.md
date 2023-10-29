@@ -1,10 +1,10 @@
-jSQL is testing from the slowest to the fastest strategies in order to identify the best strategy and then to get rows efficiently.
+`jSQL` is testing from the slowest to the fastest strategies in order to identify the best strategy and then get rows efficiently.
 
 The slowest strategies get a single character bit-by-bit with 7 requests, the fastest strategies get large chunks of text with a single query.
 
 The simplest strategies show rows directly in the source page, and the trickiest strategy does not even display anything.
 
-Following pseudo-code describes the extraction method by strategy.
+Following pseudo-code describes the extraction method by strategy from the simplest to the most complex.
 ___
 ### Normal
 ```sh
