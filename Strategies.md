@@ -2,7 +2,7 @@
 
 The slowest strategies get a single character bit-by-bit with 7 requests, the fastest strategies get large chunks of text with a single query.
 
-The simplest strategies show rows directly in the source page, and the trickiest strategy does not even display anything.
+The simplest strategies show the rows directly in the source page, and the trickiest strategy does not even display anything.
 
 Following pseudo-code describes the extraction method by strategy from the simplest to the most complex.
 ___
