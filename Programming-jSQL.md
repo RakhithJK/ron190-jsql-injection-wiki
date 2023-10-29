@@ -29,7 +29,9 @@ The following components must properly communicate with each other during integr
 ___
 ### Release
 
-New releases are created on GitHub and are available to download when all tests have passed.
+New releases are automatically uploaded to GitHub when all tests have passed and when an administrator approves the release.
+
+The new version is then available to download.
 ___
 ### Continuous integration
 
