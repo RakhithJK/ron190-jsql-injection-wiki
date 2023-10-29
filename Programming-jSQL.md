@@ -1,4 +1,4 @@
-jSQL runs on 28k lines of code that can break when new code is added, that's why it requires testing to prevent regressions.
+`jSQL` runs on 28k lines of code that can break when new code is added, that's why it requires testing to prevent regressions.
 
 1. First the unit tests run and the process stops if any test fails
 1. Then the integration tests run, the process also stops if any test fails
@@ -10,7 +10,7 @@ Unit testing ensures that lines of code produce the expected result, it warns yo
 
 You run unit tests locally without any external resource, no database, no API, and you can inspect the lines of code that have been triggered during the tests by using the code coverage reports. Untriggered code means either it's useless and can be removed or it does not run as expected.
 
-The following live reports are displaying the code coverage and the mutation coverage for the main jSQL components, the `Model` that is responsible of the injection and the `View` that is displaying the GUI.
+The following live reports are displaying the code coverage and the mutation coverage for the main `jSQL` components, the `Model` that is responsible of the injection and the `View` that is displaying the GUI.
 
 | Coverage | Code | Mutation |
 |-:|-|:-:|
@@ -37,14 +37,14 @@ ___
 
 Running unit tests, running integration tests and releasing a new version are the steps that are executed during the continuous integration process.
 
-Some libraries used for testing are [Spring](https://spring.io), [Spock](http://spockframework.org) and [Hibernate](https://hibernate.org), and GitHub Actions is the cloud platform that runs the entire process.
+Some libraries used for testing are [Spring](https://spring.io), [Spock](http://spockframework.org) and [Hibernate](https://hibernate.org), and :octocat:`GitHub Actions` is the cloud platform that runs the entire process.
 
-Non regression tests run on Docker and in-memory databases and the GUI is tested on VNC screen with GitHub Actions.
+Non regression tests run on `🐋 Docker` and in-memory databases and the GUI is tested on `VNC` screen with `GitHub Actions`.
 
-Quality checks are then processed and stored on code quality platforms like Sonarcloud, Codecov, Codacy and Snyk.
+Quality checks are then processed and stored on code quality platforms like `Sonarcloud`, `Codecov`, `Codacy` and `Snyk`.
 ___
 ### Architecture
-The following diagram is showing the global architecture that uses jSQL, it's exactly the components that run on GitHub Actions during the continuous integration.
+The following diagram shows the global architecture that uses `jSQL`, it's exactly the components that run on `GitHub Actions` during the continuous integration.
 ```mermaid
 ---
 title: Architecture, covered by continuous integration
