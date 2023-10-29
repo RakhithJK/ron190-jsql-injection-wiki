@@ -6,12 +6,12 @@
 <details>
 <summary>1a. [[Description|Strategies#]]</summary>
 
-* [[Time|Strategies#Time]]
-* [[Blind|Strategies#Blind]]
-* [[Multibit|Strategies#Multibit]]
-* [[Error|Strategies#Error]]
-* [[Stacked|Strategies#Stacked]]
 * [[Normal|Strategies#Normal]]
+* [[Stacked|Strategies#Stacked]]
+* [[Error|Strategies#Error]]
+* [[Blind|Strategies#Blind]]
+* [[Time|Strategies#Time]]
+* [[Multibit|Strategies#Multibit]]
 </details>
 <details>
 <summary>1b. [[Insights|Insights#]]</summary>
