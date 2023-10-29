@@ -6,14 +6,25 @@ The simplest strategies show rows directly in the source page, and the trickiest
 
 Following pseudo-code describes the extraction method by strategy.
 ___
-### Time
+### Normal
 ```sh
-if Nth bit of char X in row is 1
-then 🟢 sleep 5s
-else 🔴 do-nothing
+select row then show row
 
-↘️ Nth bit of ascii(X in row) from 1 to 7 
-➡️ pages:🟢;🟢;🔴;🔴;🔴;🔴;🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:'a' in 7 requests
+↘️ ~100k chars in 1 request
+```
+___
+### Stacked
+```sh
+select row then show row
+
+↘️ ~100k chars in 1 request
+```
+___
+### Error
+```sh
+select row then show row in internal error message
+
+↘️ ~100 chars in 1 request
 ```
 ___
 ### Blind
@@ -21,6 +32,16 @@ ___
 if Nth bit of char X in row is 1
 then 🟢 show page A
 else 🔴 show page B
+
+↘️ Nth bit of ascii(X in row) from 1 to 7 
+➡️ pages:🟢;🟢;🔴;🔴;🔴;🔴;🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:'a' in 7 requests
+```
+___
+### Time
+```sh
+if Nth bit of char X in row is 1
+then 🟢 sleep 5s
+else 🔴 do-nothing
 
 ↘️ Nth bit of ascii(X in row) from 1 to 7 
 ➡️ pages:🟢;🟢;🔴;🔴;🔴;🔴;🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:'a' in 7 requests
@@ -36,28 +57,4 @@ else if Nth bit-group of char X in row is 111 then 🟢🟢🟢 show page G
 
 ↘️ Nth bits-group of ascii(X in row) from 1 to 3 
 ➡️ pages:🔴🔴🟢;🟢🔴🔴;🔴🔴🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:'a' in 3 requests
-```
-___
-### Error
-```sh
-select row
-then show row in internal error message
-
-↘️ ~100 chars in 1 request
-```
-___
-### Stacked
-```sh
-select row
-then show row
-
-↘️ ~100k chars in 1 request
-```
-___
-### Normal
-```sh
-select row
-then show row
-
-↘️ ~100k chars in 1 request
 ```
