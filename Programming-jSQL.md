@@ -1,7 +1,7 @@
 `jSQL` runs on 28k lines of code that can break when new code is added, that's why it requires testing to prevent regressions.
 
 1. First the unit tests run and the process stops if any test fails
-1. Then the integration tests run, the process also stops if any test fails
+1. Then the integration tests run, and the process also stops if any test fails
 1. Finally a new version is released if all tests pass
 ___
 ### Unit tests
