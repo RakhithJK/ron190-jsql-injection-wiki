@@ -58,3 +58,9 @@ else if Nth bit-group of char X in row is 111 then 🟢🟢🟢 show page G
 ↘️ Nth bits-group of ascii(X in row) from 1 to 3 
 ➡️ pages:🔴🔴🟢;🟢🔴🔴;🔴🔴🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:'a' in 3 requests
 ```
+___
+### Strategies not implemented (yet)
+Please open a thread if you know additional strategies.
+* DNS out-of-band
+* Position
+* Duality
