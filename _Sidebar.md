@@ -31,7 +31,18 @@
 * [[File|SQL Engine#File]]
 </details>
 <details>
-<summary>3. [[Preferences|Preferences#]] [slide]</summary>
+<summary>3. [[Parameters|Parameters#]] [slide]</summary>
+
+* [[Path|Parameters#Path]]
+* [[Query|Parameters#Query]]
+* [[Request|Parameters#Request]]
+* [[Header|Parameters#Header]]
+* [[Cookie|Parameters#Cookie]]
+* [[JSON|Parameters#JSON]]
+* [[SOAP|Parameters#SOAP]]
+</details>
+<details>
+<summary>4. [[Preferences|Preferences#]] [slide]</summary>
 
 * [[Injection|Preferences#Injection]]
 * [[Tampering|Preferences#Tampering]]
@@ -44,7 +55,7 @@
 </details>
 
 <details>
-<summary>4. [[Databases|Databases#]] [slide]</summary>
+<summary>5. [[Databases|Databases#]] [slide]</summary>
 
 * [[Access               |Databases#Access               ]]
 * [[Altibase             |Databases#Altibase             ]]
@@ -82,7 +93,7 @@
 </details>
 
 <details>
-<summary>5. [[Programming jSQL|Programming jSQL#]] [slide]</summary>
+<summary>6. [[Programming jSQL|Programming jSQL#]] [slide]</summary>
 
 * [[Unit tests|Programming jSQL#Unit tests]]
 * [[Integration tests|Programming jSQL#Integration tests]]
