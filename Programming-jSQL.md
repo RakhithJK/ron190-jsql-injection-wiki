@@ -10,7 +10,9 @@ Unit testing ensures that lines of code produce the expected result, it warns yo
 
 You run unit tests without any external resource, no database, no API, and you can inspect the lines of code that have been triggered during the tests by using the code coverage reports. Untriggered code means either it's useless and can be removed or it does not run as expected.
 
-The following live reports are displaying the code coverage and the mutation coverage for the main `jSQL` components, the `Model` that is responsible of the injection and the `View` that is displaying the GUI.
+The following live reports are displaying the code coverage and the mutation coverage for the main `jSQL` components :
+* the `Model` that is responsible of the injection
+* the `View` that is displaying the GUI
 
 | Coverage | Code | Mutation |
 |-:|-|:-:|
