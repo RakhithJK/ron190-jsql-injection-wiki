@@ -11,8 +11,8 @@ Unit testing ensures that lines of code produce the expected result, it warns yo
 You run unit tests without any external resource, no database, no API, and you can inspect the lines of code that have been triggered during the tests by using the code coverage reports. Untriggered code means either it's useless and can be removed or it does not run as expected.
 
 The following live reports are displaying the code coverage and the mutation coverage for the main `jSQL` components :
-* the `Model` that is responsible of the injection
-* the `View` that is displaying the GUI
+* the `Model` is responsible of the injection
+* the `View` displays the GUI
 
 | Coverage | Code | Mutation |
 |-:|-|:-:|
@@ -41,7 +41,7 @@ Running unit tests, running integration tests and releasing a new version are th
 
 Some libraries used for testing are [Spring](https://spring.io), [Spock](http://spockframework.org) and [Hibernate](https://hibernate.org), and :octocat:`GitHub Actions` is the cloud platform that runs the entire process.
 
-Non regression tests run on `🐋 Docker` and in-memory databases and the GUI is tested on `VNC` screen with `GitHub Actions`.
+Non regression tests run on in-memory and `🐋 Docker` databases and the GUI is tested on `VNC` screen with `GitHub Actions`.
 
 Quality checks are then processed and stored on code quality platforms like `Sonarcloud`, `Codecov`, `Codacy` and `Snyk`.
 ___
