@@ -25,9 +25,9 @@ Integration testing checks that the components are interacting properly and that
 
 The following components must properly communicate with each other during integration tests:
 
-* the injection `Model`
-* the server API and pages that are connected to the database
-* the database
+* the injection `Model` runs with `JUnit` testing framework
+* the `Spring` Web server API and pages are connected to the databases
+* the databases are `in-memory` and on `🐳 Docker`
 ___
 ### Release
 
