@@ -31,7 +31,7 @@ The following components must properly communicate with each other during integr
 ___
 ### Release
 
-New releases are automatically uploaded to GitHub when all tests have passed and when an administrator approves the release.
+New releases are automatically uploaded to GitHub when all tests pass and when an administrator approves the release.
 
 The new version is then available to download.
 ___
