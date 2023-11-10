@@ -3,7 +3,7 @@
 - Parallel bitwise Boolean Blind and Time strategies
 - Various injection processes : `Default`, `Zip`, `Dios`
 - Database fingerprint : Basic error, Order By error, Boolean single query
-- Script sandboxes for `SQL` and `tampering`
+- Script sandbox for `SQL` and `tampering`
 - Inject multiple targets
 - Read and write files using injection
 - Create and display `Web shell` and `SQL shell`
