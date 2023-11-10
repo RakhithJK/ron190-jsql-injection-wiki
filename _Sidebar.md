@@ -1,5 +1,7 @@
 [[Home]]
 
+0. [[Features|Features#]]
+
 <details>
 <summary>1. [[Strategies|Strategies#]] [slide]</summary>
 <br>
