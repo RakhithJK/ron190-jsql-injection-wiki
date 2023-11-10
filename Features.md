@@ -10,5 +10,6 @@
 - Bruteforce password `hash`
 - Search for `admin pages`
 - Hash, encode and decode text
+- List CTF, labs, rooms and challenges
 - Authenticate with Basic, Digest, NTLM and Kerberos  
 - Proxy connection with HTTP, SOCKS4 and SOCKS5
