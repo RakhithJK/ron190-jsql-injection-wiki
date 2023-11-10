@@ -1,4 +1,4 @@
-Welcome to the `💉 jSQL Injection` wiki, use the side bar to read about [[Strategies]], [[Installation]], [[Programming jSQL]] and more.
+Welcome to the Wiki for `💉 jSQL Injection`, use the side bar to read about [[Strategies]], [[Installation]], [[Programming jSQL]] and more.
 
 Also please support the development : 
 - Add a `⭐ Star` to the project
