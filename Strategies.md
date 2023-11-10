@@ -5,29 +5,32 @@ The slowest strategies get a single character bit-by-bit with 7 requests, the fa
 The simplest strategy shows the rows directly in the source page, and the trickiest strategy does not even display anything.
 
 Following pseudo-code describes the extraction methods from the simplest to the most complex.
+
+> [!IMPORTANT]
+> Please open a thread if you know additional strategies.
 ___
-### Normal
+1. ### Normal
 ```sh
 select row then show row
 
 ↘️ ~100k chars in 1 request
 ```
 ___
-### Stacked
+2. ### Stacked
 ```sh
 select row then show row
 
 ↘️ ~100k chars in 1 request
 ```
 ___
-### Error
+3. ### Error
 ```sh
 select row then show row in internal error message
 
 ↘️ ~100 chars in 1 request
 ```
 ___
-### Blind
+4. ### Blind
 ```sh
 if Nth bit of char X in row is 1
 then 🟢 show page A
@@ -37,7 +40,7 @@ else 🔴 show page B
 ➡️ pages:🟢;🟢;🔴;🔴;🔴;🔴;🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:'a' in 7 requests
 ```
 ___
-### Time
+5. ### Time
 ```sh
 if Nth bit of char X in row is 1
 then 🟢 sleep 5s
@@ -47,7 +50,7 @@ else 🔴 do-nothing
 ➡️ pages:🟢;🟢;🔴;🔴;🔴;🔴;🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:'a' in 7 requests
 ```
 ___
-### Multibit
+6. ### Multibit
 ```sh
      if Nth bit-group of char X in row is 000 then 🔴🔴🔴 show page A
 else if Nth bit-group of char X in row is 001 then 🔴🔴🟢 show page B
@@ -59,8 +62,7 @@ else if Nth bit-group of char X in row is 111 then 🟢🟢🟢 show page G
 ➡️ pages:🔴🔴🟢;🟢🔴🔴;🔴🔴🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:'a' in 3 requests
 ```
 ___
-### Strategies not implemented (yet)
-Please open a thread if you know additional strategies.
+### Other strategies not implemented (yet)
 * DNS out-of-band
 * Position
 * Duality
