@@ -1,5 +1,5 @@
 ### How to
-Install :coffee: [Java](http://java.com) 11 or up to 20, then download the latest [release](https://github.com/ron190/jsql-injection/releases/) and double-click on the file `jsql-injection-v0.95.jar` to launch the software.
+Install :coffee: [Java](http://java.com) 11 or up to 20, then download the latest [release](https://github.com/ron190/jsql-injection/releases/) and double-click on the file `jsql-injection-v0.95.jar` to run the software.
 
 You can also type `java -jar jsql-injection-v0.95.jar` in your terminal to start the program.
 
