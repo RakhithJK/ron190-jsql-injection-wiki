@@ -1,36 +1,36 @@
-`jSQL` is testing from the slowest to the fastest strategies in order to identify the best strategy and then get rows efficiently.
+`jSQL` is testing from the slowest to the fastest strategy in order to identify the best strategy and then get rows efficiently.
 
-The slowest strategies get a single character bit-by-bit with 7 requests, the fastest strategies get large chunks of text with a single query.
+The slowest strategy get a single character bit-by-bit with 7 requests, the fastest strategy get large chunks of text with a single query.
 
-The simplest strategy shows the rows directly in the source page, and the trickiest strategy does not even display anything.
+The simplest strategy shows the rows directly in the source page, the trickiest strategy does not even display anything.
 
 Following pseudo-code describes the extraction methods from the simplest to the most complex.
 
 > [!IMPORTANT]
-> Please open a thread if you know additional strategies.
+> Please open a [discussion](https://github.com/ron190/jsql-injection/discussions) if you know additional strategies.
 ___
-1. ### Normal
+1. ### Normal — `union [select]`
 ```sh
 select row then show row
 
 ↘️ ~100k chars in 1 request
 ```
 ___
-2. ### Stacked
+2. ### Stacked — `; [select]`
 ```sh
 select row then show row
 
 ↘️ ~100k chars in 1 request
 ```
 ___
-3. ### Error
+3. ### Error — `cast([select] as numeric)`
 ```sh
 select row then show row in internal error message
 
 ↘️ ~100 chars in 1 request
 ```
 ___
-4. ### Blind
+4. ### Blind — `and [select]=true`
 ```sh
 if Nth bit of char X in row is 1
 then 🟢 show page A
@@ -40,7 +40,7 @@ else 🔴 show page B
 ➡️ pages:🟢;🟢;🔴;🔴;🔴;🔴;🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:'a' in 7 requests
 ```
 ___
-5. ### Time
+5. ### Time — `and if([select], sleep())`
 ```sh
 if Nth bit of char X in row is 1
 then 🟢 sleep 5s
@@ -50,7 +50,7 @@ else 🔴 do-nothing
 ➡️ pages:🟢;🟢;🔴;🔴;🔴;🔴;🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:'a' in 7 requests
 ```
 ___
-6. ### Multibit
+6. ### Multibit — `and 🔥`
 ```sh
      if Nth bit-group of char X in row is 000 then 🔴🔴🔴 show page A
 else if Nth bit-group of char X in row is 001 then 🔴🔴🟢 show page B
