@@ -2,8 +2,8 @@
 
 ### Modes
 * Default
-* DIOS
-* ZIP
+* `DIOS`
+* `ZIP`
 ### Steps
 * Fingerprint using `ORDER BY` 
 * Fingerprint using error message
