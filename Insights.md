@@ -1,5 +1,9 @@
 🔄 Work in progress...
 
+### Modes
+* Default
+* DIOS
+* ZIP
 ### Steps
 * Fingerprint using `ORDER BY` 
 * Fingerprint using error message
