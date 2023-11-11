@@ -8,12 +8,12 @@
 <details>
 <summary>1a. [[Description|Strategies#]]</summary>
 
-* [[Normal|Strategies#Normal]]
-* [[Stacked|Strategies#Stacked]]
-* [[Error|Strategies#Error]]
-* [[Blind|Strategies#Blind]]
-* [[Time|Strategies#Time]]
-* [[Multibit|Strategies#Multibit]]
+* [[Normal|Strategies#normal--union-select]]
+* [[Stacked|Strategies#stacked---select]]
+* [[Error|Strategies#error--castselect-as-numeric]]
+* [[Blind|Strategies#blind--and-selecttrue]]
+* [[Time|Strategies#time--and-ifselect-sleep]]
+* [[Multibit|Strategies#multibit--and-idselect]]
 </details>
 <details>
 <summary>1b. [[Insights|Insights#]]</summary>
