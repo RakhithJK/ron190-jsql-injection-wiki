@@ -104,7 +104,7 @@
 * [[Architecture|Programming jSQL#Architecture]]
 </details>
 
-[[Installation]]<br>
+[[Install]]<br>
 [[Test scripts]]<br>
 [[Roadmap]]<br>
 [[Changelog]]
