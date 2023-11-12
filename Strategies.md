@@ -4,7 +4,7 @@ The slowest strategy get a single character bit-by-bit with 7 requests, the fast
 
 The simplest strategy shows the rows directly in the source page, the trickiest strategy does not even display anything.
 
-> [!IMPORTANT]
+> [!NOTE]
 > Open a [discussion](https://github.com/ron190/jsql-injection/discussions) if you know about additional existing strategies.
 
 The following pseudo-code describes the extraction methods from the simplest to the most complex.
