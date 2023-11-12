@@ -1,12 +1,24 @@
 [[Home]]
 
-0. [[Features|Features#]]
-
 <details>
-<summary>1. [[Strategies|Strategies#]] [slide]</summary>
+<summary>1. [[Features|Features#]] [slide]</summary>
+
+* Database
+* Admin page
+* Read file
+* Web shell
+* SQL shell
+* Upload
+* Brute force
+* Encoding
+* Batch scan
+___
+</details>
+<details>
+<summary>2. [[Strategies|Strategies#]] [slide]</summary>
 <br>
 <details>
-<summary>1a. [[Description|Strategies#]]</summary>
+<summary>2a. Description [slide]</summary>
 
 * [[Normal|Strategies#normal--union-select]]
 * [[Stacked|Strategies#stacked---select]]
@@ -16,24 +28,27 @@
 * [[Multibit|Strategies#multibit--and-idselect]]
 </details>
 <details>
-<summary>1b. [[Insights|Insights#]]</summary>
+<summary>2b. [[Insights|Insights#]] [slide]</summary>
 
 * [[Boolean result|Insights#boolean-result]]
 * [[Visible result|Insights#visible-result]]
 * [[Comparison|Insights#comparison]]
 </details>
+
+___
 </details>
 <details>
-<summary>2. [[SQL Engine|SQL Engine#]] [slide]</summary>
+<summary>3. [[SQL Engine|SQL Engine#]] [slide]</summary>
 
 * [[Structure|SQL Engine#Structure]]
 * [[Strategy|SQL Engine#Strategy]]
 * [[Configuration|SQL Engine#Configuration]]
 * [[Fingerprint|SQL Engine#Fingerprint]]
 * [[File|SQL Engine#File]]
+___
 </details>
 <details>
-<summary>3. [[Parameters|Parameters#]] [slide]</summary>
+<summary>4. [[Parameters|Parameters#]] [slide]</summary>
 
 * [[Path|Parameters#Path]]
 * [[Query|Parameters#Query]]
@@ -42,9 +57,10 @@
 * [[Cookie|Parameters#Cookie]]
 * [[JSON|Parameters#JSON]]
 * [[SOAP|Parameters#SOAP]]
+___
 </details>
 <details>
-<summary>4. [[Preferences|Preferences#]] [slide]</summary>
+<summary>5. [[Preferences|Preferences#]] [slide]</summary>
 
 * [[Injection|Preferences#Injection]]
 * [[Tampering|Preferences#Tampering]]
@@ -54,10 +70,11 @@
 * [[User agent|Preferences#User agent]]
 * [[Proxy|Preferences#Proxy]]
 * [[General|Preferences#General]]
+___
 </details>
 
 <details>
-<summary>5. [[Databases|Databases#]] [slide]</summary>
+<summary>6. [[Databases|Databases#]] [slide]</summary>
 
 * [[Access               |Databases#Access               ]]
 * [[Altibase             |Databases#Altibase             ]]
@@ -92,16 +109,18 @@
 * [[Sybase               |Databases#Sybase               ]]
 * [[Teradata             |Databases#Teradata             ]]
 * [[Vertica              |Databases#Vertica              ]]
+___
 </details>
 
 <details>
-<summary>6. [[Programming jSQL|Programming jSQL#]] [slide]</summary>
+<summary>7. [[Programming jSQL|Programming jSQL#]] [slide]</summary>
 
 * [[Unit tests|Programming jSQL#Unit tests]]
 * [[Integration tests|Programming jSQL#Integration tests]]
 * [[Release|Programming jSQL#Release]]
 * [[Continuous integration|Programming jSQL#Continuous integration]]
 * [[Architecture|Programming jSQL#Architecture]]
+___
 </details>
 
 [[Install]]<br>
