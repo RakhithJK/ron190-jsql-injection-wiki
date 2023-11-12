@@ -1,3 +1,7 @@
+`jSQL` provides a range of features and tools not limited to Database, Admin page, Encoding and more. Use the menu on the right to discover other features.
+
+Here is a short description of what the tool delivers:
+
 - Automatic injection of 33 database engines : `Access`, `Altibase`, `C-treeACE`, `CockroachDB`, `CUBRID`, `DB2`, `Derby`, `Exasol`, `Firebird`, `FrontBase`, `H2`, `Hana`, `HSQLDB`, `Informix`, `Ingres`, `InterSystems-IRIS`, `MaxDB`, `Mckoi`, `MemSQL`, `MimerSQL`, `MonetDB`, `MySQL`, `Neo4j`, `Netezza`, `NuoDB`, `Oracle`, `PostgreSQL`, `Presto`, `SQLite`, `SQL Server`, `Sybase`, `Teradata` and `Vertica`
 - Multiple injection strategies : `Normal`, `Stacked`, `Error`, `Multibit`, `Blind` and `Time`
 - Parallel bitwise Boolean Blind and Time strategies
