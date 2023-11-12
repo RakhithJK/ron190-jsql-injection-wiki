@@ -13,6 +13,8 @@
 * `COUNT`rows with `GROUP BY`
 * Failsafe
 ### Boolean result
+* Bitwise
+* Parallel
 ### Visible result
 ### Comparison
 
