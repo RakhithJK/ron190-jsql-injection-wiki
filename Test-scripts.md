@@ -1,5 +1,5 @@
 ### Local test with Spring
-You can refer to the [Spring test scripts](https://github.com/ron190/jsql-injection/tree/master/model/src/test/java/spring/rest) that are running on :octocat: `GitHub Actions` during the continuous integration.
+You can look to the [Spring test scripts](https://github.com/ron190/jsql-injection/tree/master/model/src/test/java/spring/rest) that are running on :octocat: `GitHub Actions` during the continuous integration.
 
 ### Local test with PHP
 Use the [PHP test scripts](https://github.com/ron190/jsql-injection/tree/master/web/test-bed) to learn injection on your local environment.
