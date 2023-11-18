@@ -33,3 +33,5 @@
 ### Sybase
 ### Teradata
 ### Vertica
+___
+<div align=right>Previous topic: [[Preferences]], Next topic: [[Programming jSQL]]</div>
