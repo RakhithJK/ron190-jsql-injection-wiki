@@ -93,3 +93,5 @@ model & gui -.-> admin
 model --> apis
 apis --> Docker & Docker2 & Memory
 ```
+___
+<div align=right>Previous topic: [[Databases]], Next topic: [[Install]]</div>
