@@ -7,3 +7,5 @@ If you are using Kali Linux then get the latest version using command `sudo apt-
 
 > [!NOTE]
 > Download the latest version from GitHub: [jsql-injection-v0.95.jar](https://github.com/ron190/jsql-injection/releases/download/v0.95/jsql-injection-v0.95.jar)
+___
+<div align=right>Previous topic: [[Programming jSQL]], Next topic: [[Test scripts]]</div>
