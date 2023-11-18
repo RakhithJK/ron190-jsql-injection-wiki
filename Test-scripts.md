@@ -16,3 +16,5 @@ $result = $link->query("SELECT col1, col2 FROM my_table where id=$_GET[id]");
 while ($row = $result->fetch_array($result, MYSQLI_NUM))
     echo join(',', $row);
 ```
+___
+<div align=right>Previous topic: [[Install]], Next topic: [[Roadmap]]</div>
