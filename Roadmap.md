@@ -27,3 +27,5 @@
 - Testing GraphQL
 - Testing Kerberos
 ```
+___
+<div align=right>Previous topic: [[Test scripts]], Next topic: [[Changelog]]</div>
