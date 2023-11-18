@@ -29,3 +29,5 @@
 `0.2` Strategy `Time`, Multi-thread control: Start Pause Resume and Stop, Log URL calls
 
 `0.0-0.1` Method GET POST Header and Cookie, Strategies `Normal` `Error` and `Blind`, Best strategy selection, Progression bars, Simple evasion, Proxy settings, `MySQL` only
+___
+<div align=right>Previous topic: [[Roadmap]]</div>
