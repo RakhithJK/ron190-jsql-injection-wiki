@@ -1,6 +1,6 @@
-`jSQL` is testing from the slowest to the fastest strategy in order to identify the best strategy and then get rows efficiently.
+`jSQL` is testing from the slowest to the fastest strategy in order to identify the best strategy and to get rows efficiently.
 
-The slowest strategy get a single character bit-by-bit with 7 requests, the fastest strategy get large chunks of text with a single query.
+The slowest strategy gets a single character bit-by-bit with 7 requests, the fastest strategy gets large chunks of text with a single query.
 
 The simplest strategy shows the rows directly in the source page, the trickiest strategy does not even display anything.
 
