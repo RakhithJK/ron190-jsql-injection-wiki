@@ -1,4 +1,4 @@
-`jSQL` provides a range of features and tools not limited to Database, Admin page, Encoding and more. Use the menu on the right to discover other features.
+`jSQL` provides a range of features and tools not limited to Database, Admin page and Encoding. Use the menu on the right to discover other features.
 
 Here is a short description of what the tool delivers:
 
