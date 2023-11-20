@@ -13,7 +13,7 @@ Here is a short description of what the tool delivers:
 - Create and display `Web shell` and `SQL shell`
 - Bruteforce password `hash`
 - Search for `admin pages`
-- Hash, encode and decode text
+- Encode, decode and hash text
 - List CTF, labs, rooms and challenges
 - Authenticate with Basic, Digest, NTLM and Kerberos  
 - Proxy connection with HTTP, SOCKS4 and SOCKS5
