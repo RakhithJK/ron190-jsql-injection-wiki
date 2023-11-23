@@ -1,4 +1,4 @@
-`jSQL` provides a range of features and tools not limited to Database, Admin page and Encoding. Use the menu on the right to discover other features.
+`jSQL` provides a range of features and tools like database injection, admin page search and hash brute force. Use the menu on the right to discover all the features in more details.
 
 Here is a short description of what the tool delivers:
 
