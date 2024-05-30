@@ -16,8 +16,8 @@ The following live reports are displaying the code coverage and the mutation cov
 
 | Coverage | Code | Mutation |
 |-:|-|:-:|
-| `Model`      |  [report](http://ron190.github.io/jsql-injection/model/target/site/jacoco/) |          [report](http://ron190.github.io/jsql-injection/model/target/pit-reports/) |
-| `View` |  [report](http://ron190.github.io/jsql-injection/view/target/site/jacoco/) |        [report](http://ron190.github.io/jsql-injection/view/target/pit-reports/) |
+| `Model` | [report](http://ron190.github.io/jsql-injection/model/target/site/jacoco/) | [report](http://ron190.github.io/jsql-injection/model/target/pit-reports/) |
+| `View` | [report](http://ron190.github.io/jsql-injection/view/target/site/jacoco/) | [report](http://ron190.github.io/jsql-injection/view/target/pit-reports/) |
 ___
 ### Integration tests
 
@@ -34,6 +34,17 @@ ___
 New releases are automatically uploaded to GitHub when all tests pass and when an administrator approves the release.
 
 The new version is then available to download.
+___
+### Generated documentation
+
+Useful docs are auto-generated every time the code changes.
+
+The Javadoc describes all the classes and methods, the Surefire report lists all unit tests with execution time and the dependency report displays the available version updates.
+
+| | Javadoc | Surefire | Dependencies |
+|-:|:-:|:-:|:-:|
+| `Model` | [doc](https://ron190.github.io/jsql-injection/model/target/site/apidocs/index.html) | [unit tests](https://ron190.github.io/jsql-injection/model/target/site/surefire-report.html) | [updates](https://ron190.github.io/jsql-injection/model/target/site/dependency-updates-report.html) |
+| `View` | [doc](https://ron190.github.io/jsql-injection/view/target/site/apidocs/index.html) | [unit tests](https://ron190.github.io/jsql-injection/view/target/site/surefire-report.html) | [updates](https://ron190.github.io/jsql-injection/view/target/site/dependency-updates-report.html) |
 ___
 ### Continuous integration
 
