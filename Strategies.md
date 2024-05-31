@@ -1,15 +1,18 @@
-`jSQL` is testing from the slowest to the fastest strategy in order to identify the best strategy and to get rows efficiently.
+`💉jSQL` is checking from slowest to fastest strategies in order to identify the best strategy and to get rows efficiently.
 
 The slowest strategy gets a single character bit-by-bit with 7 requests, the fastest strategy gets large chunks of text with a single query.
 
 The simplest strategy shows the rows directly in the source page, the trickiest strategy does not even display anything.
 
 > [!NOTE]
-> Open a [discussion](https://github.com/ron190/jsql-injection/discussions) if you know about additional existing strategies.
+> Open a [discussion](https://github.com/ron190/jsql-injection/discussions) to share additional existing strategies.
 
 The following pseudo-code describes the extraction methods from the simplest to the most complex.
 ___
 1. ### Normal — `union [select]`
+Union-based is the standard strategy that extracts the most chars with the least amount of queries.
+
+Response from the target contains directly the SQL result which means that the process is really fast.
 ```sh
 select row then show row
 
@@ -17,6 +20,7 @@ select row then show row
 ```
 ___
 2. ### Stacked — `; [select]`
+Basically identical and as efficient as Normal strategy, Stacked syntax is a feature not proposed by every database engine.
 ```sh
 select row then show row
 
@@ -24,6 +28,9 @@ select row then show row
 ```
 ___
 3. ### Error — `cast([select] as numeric)`
+Database engines can contain bugs in the SQL syntax processing that can be triggered by a specific forged SQL query. The result from the forged query then shows directly in a error message. 
+
+Advantage of Error strategy is to get SQL results directly when Normal strategy is not working.
 ```sh
 select row then show row in internal error message
 
