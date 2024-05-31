@@ -1,4 +1,4 @@
-`💉jSQL` runs on 28k lines of code that can break when new code is added therefore requiring tests to prevent regressions.
+`💉jSQL` runs on 28k lines of code that can break when code is added therefore it requires tests to prevent regressions.
 
 1. First unit tests run and process stops if any failure is detected
 1. Then integration tests run, and process also stops if any test fails
