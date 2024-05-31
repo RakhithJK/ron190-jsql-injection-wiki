@@ -85,7 +85,7 @@ else if Nth bit-group of char X in row is 111 then 🟢🟢🟢 show page G
 ```
 ___
 ### Other strategies not implemented (yet)
-* DNS out-of-band
+* DNS
 * Position
 * Duality
 ___
