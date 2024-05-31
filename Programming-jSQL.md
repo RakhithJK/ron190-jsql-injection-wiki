@@ -1,14 +1,14 @@
-`💉jSQL` runs on 28k lines of code that can break when new code is added, that's why it requires testing to prevent regressions.
+`💉jSQL` runs on 28k lines of code that can break when new code is added therefore requiring tests to prevent regressions.
 
-1. First the unit tests run and the process stops if any test fails
-1. Then the integration tests run, and the process also stops if any test fails
+1. First unit tests run and process stops if any failure is detected
+1. Then integration tests run, and process also stops if any test fails
 1. Finally a new version is released if all tests pass
 ___
 ### Unit tests
 
 Unit testing ensures that lines of code produce the expected result, it warns you when you have broken something while adding new code.
 
-You run unit tests without any external resource, no database, no API, and you can inspect the lines of code that have been triggered during the tests by using the code coverage reports. Code that has been not triggered means either it's useless and can be removed or it does not run as expected.
+You run unit tests without any external resource, no database, no API, and you can inspect the lines of code that have been triggered during the tests by using the code coverage reports. Code that has been not triggered means either it's useless or it does not run as expected.
 
 The following live reports are displaying the code coverage and the mutation coverage for the main `💉jSQL` components :
 * the `Model` is responsible of the injection
@@ -37,9 +37,11 @@ The new version is then available to download.
 ___
 ### Generated documentation
 
-Useful docs are auto-generated every time the code changes.
+Useful docs are auto-generated every time the code changes:
 
-The Javadoc describes all the classes and methods, the Surefire report lists all unit tests with execution time and the dependency report displays the available version updates.
+- Javadoc describes all the classes and methods
+- Surefire report lists all unit tests including the execution time
+- dependency report displays the available version updates
 
 | | Javadoc | Surefire | Dependencies |
 |-:|:-:|:-:|:-:|
@@ -48,19 +50,19 @@ The Javadoc describes all the classes and methods, the Surefire report lists all
 ___
 ### Continuous integration
 
-Running unit tests, running integration tests and releasing a new version are the steps that are executed during the continuous integration process.
+Running unit tests, running integration tests and releasing a new version are executed during the continuous integration process.
 
 Some libraries used for testing are [Spring](https://spring.io), [Spock](http://spockframework.org) and [Hibernate](https://hibernate.org), and :octocat:`GitHub Actions` is the cloud platform that runs the entire process.
 
-Non regression tests run on in-memory and `🐳 Docker` databases and the GUI is tested on `VNC` screen with `GitHub Actions`.
+Non regression tests run on in-memory and on `🐳 Docker` databases and the GUI is tested on `VNC` screen with `GitHub Actions`.
 
 Quality checks are then processed and stored on code quality platforms like `Sonarcloud`, `Codecov`, `Codacy` and `Snyk`.
 ___
 ### Architecture
-The following diagram shows the global architecture that uses `💉jSQL`, that's the components that run on `GitHub Actions` during the continuous integration.
+The following diagram shows the global architecture that uses `💉jSQL`, it describes the components that run on `GitHub Actions` during the continuous integration process.
 ```mermaid
 ---
-title: Architecture, covered by continuous integration
+title: Architecture, covered by CI
 ---
 graph
 junit(JUnit Tests)
