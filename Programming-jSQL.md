@@ -23,8 +23,8 @@ The following native live reports are displaying the code coverage and the mutat
 
 External platforms are also triggered on commit and produce additional reports:
 * Sonar measures code complexity, duplication and code smell ([report](https://sonarcloud.io/project/overview?id=ron190%3Ajsql-injection))
-* Codecov displays code coverage in graphical ([report](https://app.codecov.io/gh/ron190/jsql-injection))
-* Codacy process additional code quality rules ([report](https://app.codacy.com/gh/ron190/jsql-injection))
+* Codecov displays code coverage graphically ([report](https://app.codecov.io/gh/ron190/jsql-injection))
+* Codacy processes additional quality rules ([report](https://app.codacy.com/gh/ron190/jsql-injection))
 ___
 ### Integration tests
 
