@@ -12,7 +12,7 @@ ___
 1. ### Normal — `union [select]`
 Union-based is the standard strategy that extracts the most chars with the least amount of queries.
 
-Response from the target contains directly the SQL result which means that the process is really fast.
+Response from the target contains directly the SQL result so the process is really fast.
 ```sh
 select row then show row
 
@@ -20,7 +20,7 @@ select row then show row
 ```
 ___
 2. ### Stacked — `; [select]`
-Basically identical and as efficient as Normal strategy, Stacked syntax is a feature not proposed by every database engine.
+This strategy is basically identical and as efficient as Normal, though Stacked syntax is a feature not proposed by all database engines then less frequently encountered.
 ```sh
 select row then show row
 
@@ -28,9 +28,9 @@ select row then show row
 ```
 ___
 3. ### Error — `cast([select] as numeric)`
-Database engines can contain bugs in the SQL syntax processing that can be triggered by a specific forged SQL query. The result from the forged query then shows directly in a error message returned by the database.
+Database engines may contain buggy syntax processing which can be triggered by a specific forged SQL query. The result from this forged query appears directly in a error message returned by the database.
 
-Advantage of Error strategy is to get SQL results directly when Normal strategy is not working, though the error message must be visible in the target's response.
+Error strategy can get SQL results directly even if Normal strategy is not working so it's still really efficient.
 ```sh
 select row then show row in internal error message
 
@@ -38,13 +38,13 @@ select row then show row in internal error message
 ```
 ___
 4. ### Blind — `and [select]=true`
-For various reason you may not always get any SQL result from the query response, nevertheless in that case the target can show a given specific information for a specific query, like a message similar to `Response unavailable` or an image. 
+For various reasons you may not always get the result directly in the response, nevertheless the target can show a given information for a specific query, a message similar to `Response unavailable` or a specific image for example.
 
-It means that it's possible to ask a question to the database and getting the answer as `Yes` or `No`.
+You can then query the database in order to get an exact answer like `Yes` or `No`.
 
-In that case it's possible to reconstruct the complete expected result even when the target does not return directly the query result.
+The trick is each letter is translated into its ASCII integer code, which in turn is split into its binary components, like `char:'a' ➡️ ascii:97 ➡️ bin:1100001`.
 
-Blind is significantly slower than strategies like Normal and Error.
+You get response char-by-char even when the target does not return any direct result, however it's significantly slower than Normal and Error.
 ```sh
 if Nth bit of char X in row is 1
 then 🟢 show page A
@@ -55,6 +55,11 @@ else 🔴 show page B
 ```
 ___
 5. ### Time — `and if([select], sleep())`
+Lastly is when the target does not even return anything in the page, no SQL result, no specific message related to the query.
+
+With Time the criteria allowing to query the database for a `Yes/No` is the delay required by the target to load.
+
+Like with Boolean here the complete result is built char-by-char and is even slower. It will also depend strongly on the network and on the target reliability, consequently you may get corrupted chars as the loading time is not absolutely reliable.
 ```sh
 if Nth bit of char X in row is 1
 then 🟢 sleep 5s
@@ -65,6 +70,9 @@ else 🔴 do-nothing
 ```
 ___
 6. ### Multibit — `and id=[select]`
+Binary representation of chars can be processed more efficiently than Blind if you can query groups of bits, yet the target requires a set of 7 distinct responses to match any of the possible groups of `Yes/No` combination.
+
+Best analogy is when you can query the target by id.
 ```sh
      if Nth bit-group of char X in row is 000 then 🔴🔴🔴 show page A
 else if Nth bit-group of char X in row is 001 then 🔴🔴🟢 show page B
