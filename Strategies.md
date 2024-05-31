@@ -28,9 +28,9 @@ select row then show row
 ```
 ___
 3. ### Error — `cast([select] as numeric)`
-Database engines can contain bugs in the SQL syntax processing that can be triggered by a specific forged SQL query. The result from the forged query then shows directly in a error message. 
+Database engines can contain bugs in the SQL syntax processing that can be triggered by a specific forged SQL query. The result from the forged query then shows directly in a error message returned by the database.
 
-Advantage of Error strategy is to get SQL results directly when Normal strategy is not working.
+Advantage of Error strategy is to get SQL results directly when Normal strategy is not working, though the error message must be visible in the target's response.
 ```sh
 select row then show row in internal error message
 
@@ -38,6 +38,13 @@ select row then show row in internal error message
 ```
 ___
 4. ### Blind — `and [select]=true`
+For various reason you may not always get any SQL result from the query response, nevertheless in that case the target can show a given specific information for a specific query, like a message similar to `Response unavailable` or an image. 
+
+It means that it's possible to ask a question to the database and getting the answer as `Yes` or `No`.
+
+In that case it's possible to reconstruct the complete expected result even when the target does not return directly the query result.
+
+Blind is significantly slower than strategies like Normal and Error.
 ```sh
 if Nth bit of char X in row is 1
 then 🟢 show page A
