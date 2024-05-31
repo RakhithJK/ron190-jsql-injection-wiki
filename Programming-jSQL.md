@@ -10,7 +10,7 @@ Unit testing ensures that lines of code produce the expected result, it warns yo
 
 You run unit tests without any external resource, no database, no API, and you can inspect the lines of code that have been triggered during the tests by using the code coverage reports. Code that has been not triggered means either it's useless or it does not run as expected.
 
-The following live reports are displaying the code coverage and the mutation coverage for the main `💉jSQL` components :
+The following native live reports are displaying the code coverage and the mutation coverage for the main `💉jSQL` components :
 * the `Model` is responsible of the injection
 * the `View` displays the GUI
 
@@ -18,6 +18,13 @@ The following live reports are displaying the code coverage and the mutation cov
 |-:|-|:-:|
 | `Model` | [report](http://ron190.github.io/jsql-injection/model/target/site/jacoco/) | [report](http://ron190.github.io/jsql-injection/model/target/pit-reports/) |
 | `View` | [report](http://ron190.github.io/jsql-injection/view/target/site/jacoco/) | [report](http://ron190.github.io/jsql-injection/view/target/pit-reports/) |
+
+### 3rd party analysis
+
+External platforms are also triggered on commit and produce additional reports:
+* Sonar measures code complexity, duplication and code smell ([report](https://sonarcloud.io/project/overview?id=ron190%3Ajsql-injection))
+* Codecov displays code coverage in graphical ([report](https://app.codecov.io/gh/ron190/jsql-injection))
+* Codacy process additional code quality rules ([report](https://app.codacy.com/gh/ron190/jsql-injection))
 ___
 ### Integration tests
 
