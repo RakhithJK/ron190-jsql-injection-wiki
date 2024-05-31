@@ -5,7 +5,7 @@ The slowest strategy gets a single character bit-by-bit with 7 requests, the fas
 The simplest strategy shows the rows directly in the source page, the trickiest strategy does not even display anything.
 
 > [!NOTE]
-> Open a [discussion](https://github.com/ron190/jsql-injection/discussions) to share additional strategies.
+> Open a [discussion](https://github.com/ron190/jsql-injection/discussions) to share about additional strategies.
 
 The following pseudo-code describes the extraction methods from the simplest to the most complex.
 ___
