@@ -123,7 +123,6 @@ ___
 ___
 </details>
 
-[[Install]]<br>
 [[Test scripts]]<br>
 [[Roadmap]]<br>
 [[Changelog]]
