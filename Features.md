@@ -1,7 +1,7 @@
 `💉jSQL` provides a range of features as database injection, admin page search and hash brute force. Use the menu on the right to discover all the features in more details.
 
 > [!NOTE]
-> Tool is modular enough to integrate new features related to security, add a Discussion or Issue to request implementation.
+> Add a Discussion or Issue to request implementation of new features.
 
 Here is a short description of what the tool includes:
 
