@@ -1,4 +1,4 @@
-Welcome to the wiki, use the side bar to read about [[Install]], [[Features]], [[Strategies]], [[Programming jSQL]] and more.
+Welcome to the wiki, use the side bar to read about [[Features]], [[Strategies]], [[Programming jSQL]] and more.
 
 Also please support the development : 
 - Add a `⭐ Star` to the project
