@@ -38,13 +38,13 @@ select row then show row in internal error message
 ```
 ___
 4. ### Blind — `and [select]=true`
-For various reasons you may not always get the result directly in the response, nevertheless the target can show a given information for a specific query, a message similar to `Response unavailable` or a specific image for example.
+For various reasons you may not get the result directly in the response, nevertheless for a specific query the target can show a specific given group of text.
 
-You can then query the database in order to get an exact answer like `Yes` or `No`.
+You can then query the database in order to get an exact answer like `Yes` or `No` depending on this specific text appearing in the response.
 
-The trick is each letter is translated into its ASCII integer code, which in turn is split into its binary components, like `char:'a' ➡️ ascii:97 ➡️ bin:1100001`.
+Now the trick is each letter is translated into its ASCII integer code, which in turn is split into its binary components, like `char:'a' ➡️ ascii:97 ➡️ bin:1100001`.
 
-You get response char-by-char even when the target does not return any direct result, however it's significantly slower than Normal and Error.
+You thus get response char-by-char even when the target does not return any direct result, however it's significantly slower than Normal and Error.
 ```sh
 if Nth bit of char X in row is 1
 then 🟢 show page A
@@ -55,11 +55,11 @@ else 🔴 show page B
 ```
 ___
 5. ### Time — `and if([select], sleep())`
-Lastly is when the target does not even return anything in the page, no SQL result, no specific message related to the query.
+Lastly is when the target does not even return anything in the page, no SQL result, no specific text related to the query.
 
 With Time the criteria allowing to query the database for a `Yes/No` is the delay required by the target to load.
 
-Like with Boolean here the complete result is built char-by-char and is even slower. It will also depend strongly on the network and on the target reliability, consequently you may get corrupted chars as the loading time is not absolutely reliable.
+Like with Boolean here the complete result is built char-by-char. It's also even slower and depends strongly on network quality and on target reliability, consequently you may get corrupted chars as the loading time is not strictly reliable.
 ```sh
 if Nth bit of char X in row is 1
 then 🟢 sleep 5s
@@ -70,9 +70,9 @@ else 🔴 do-nothing
 ```
 ___
 6. ### Multibit — `and id=[select]`
-Binary representation of chars can be processed more efficiently than Blind if you can query groups of bits, yet the target requires a set of 7 distinct responses to match any of the possible groups of `Yes/No` combination.
+Binary representation of chars can be processed more efficiently than Blind if you get groups of bits, yet the target requires a set of 7 distinct responses to match any of the possible groups of `Yes/No` combination.
 
-Best analogy is when you can query the target by id then you get a distinct content for each id.
+Best analogy is when you can query the target by id then you get a distinct content for each id (eg. `?id=1`, `?id=2`, etc).
 ```sh
      if Nth bit-group of char X in row is 000 then 🔴🔴🔴 show page A
 else if Nth bit-group of char X in row is 001 then 🔴🔴🟢 show page B
