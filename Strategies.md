@@ -28,7 +28,7 @@ select row then show row
 ```
 ___
 3. ### Error — `cast([select] as numeric)`
-Database engines may contain buggy syntax processing which can be triggered by a specific forged SQL query. The result from this forged query appears directly in a error message returned by the database.
+Database engines may contain buggy syntax processing which can be triggered by a specific forged SQL query. The result appears directly in a error message returned by the database.
 
 Error strategy can get SQL results directly even if Normal strategy is not working so it's still really efficient.
 ```sh
