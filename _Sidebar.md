@@ -27,13 +27,7 @@ ___
 * [[Time|Strategies#time--and-ifselect-sleep]]
 * [[Multibit|Strategies#multibit--and-idselect]]
 </details>
-<details>
-<summary>2b. [[Insights|Insights#]] [slide]</summary>
-
-* [[Boolean result|Insights#boolean-result]]
-* [[Visible result|Insights#visible-result]]
-* [[Comparison|Insights#comparison]]
-</details>
+2b. [[Insights|Insights#]]
 
 ___
 </details>
