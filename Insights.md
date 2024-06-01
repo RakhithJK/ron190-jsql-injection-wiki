@@ -1,5 +1,4 @@
-Injecting a target requires several steps starting from checking the database engine until getting the schemas.
-
+Injecting a target requires several steps starting from checking the database engine until getting the schemas, and `💉jSQL` dumps the database components in an optimized way with syntax tricks and peculiar algorithm.
 ___
 ### Identify the database engine
 1. Fingerprint by error message: querying with any incorrect input to get specific error message from the target's engine
@@ -15,12 +14,12 @@ So the injection prefix must correctly match the internal query and should eithe
 Query can take various forms which may or may not work, the goal is to find at least one that work: `Time`, `Blind`, `Multibit`, `Error`, `Stacked`, `Normal`.
 ___
 
-After identification is complete then database components are dumped with the following optimizations:
-* Query with `GROUP BY` to count rows: getting database names contains the tables count, getting table names contains the rows count
+### Optimizations
+* Query with `GROUP BY` to count rows: a single query gets database names with tables count, a single query gets table names with rows count
 * Apply `DISTINCT` on columns: prevents getting useless duplicated data
-* Failsafe syntax `N0+1` instead of `N1`: avoid matching result when the target displays the internal SQL query
-* Indices calibrator: identify the best index on a `Normal` strategy when multiple indices work
-* Bitwise queries in parallel: query chars binary representation instead of ASCII form to avoid slower "binary search" in sequence
+* Failsafe syntax `N0+1` instead of `N1`: avoid matching when result contains the internal SQL query
+* Indices calibrator: identify the best index on a `Normal` strategy when multiple indices are working
+* Bitwise queries in parallel: chars binary representation is queried instead of ASCII form to avoid slower "binary search" in sequence
 
 ___
 <div align=right>Previous topic: [[Strategies]], Next topic: [[SQL Engine]]</div>
