@@ -20,6 +20,6 @@ ___
 * Apply `DISTINCT` on columns: prevents getting useless duplicated data
 * Failsafe syntax `N0+1` instead of `N1`: sum is interpreted by engine thus avoids matching when result contains the internal SQL query
 * Indices calibrator: identify the best index on `Normal` when multiple indices are working (eg. `... select 1,2✅,3,4,5✅`)
-* Bitwise queries in parallel: chars binary representation is queried instead of ASCII form to avoid slower "binary search" in sequence
+* Bitwise queries in parallel: chars binary representation is queried instead of ASCII form to avoid slower sequential "binary search"
 ___
 <div align=right>Previous topic: [[Strategies]], Next topic: [[SQL Engine]]</div>
