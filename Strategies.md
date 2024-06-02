@@ -1,4 +1,4 @@
-`💉jSQL` is checking from slowest to fastest strategies in order to identify the best strategy and to get rows efficiently.
+`💉jSQL` is checking from slowest to fastest strategies in order to identify the best and to get rows efficiently.
 
 The slowest strategy gets a single character bit-by-bit with 7 requests, the fastest strategy gets large chunks of text with a single query.
 
