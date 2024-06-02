@@ -1,4 +1,4 @@
-`💉jSQL` generates default SQL syntax which is editable in tab SQL Engine, allowing to live debug and optimize queries for current identified engine.
+`💉jSQL` generates default SQL syntax based on a template which is editable in tab SQL Engine, allowing to live-debug and optimize queries on the fly for current identified engine.
 
 Any SQL part is defined by a unique `${tag}` and all tags are replaced by its concrete value in the final query.
 
