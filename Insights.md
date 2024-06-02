@@ -1,4 +1,4 @@
-Injecting a target requires several steps starting from checking the database engine until getting the schemas, and `💉jSQL` dumps the database components in an optimized way with syntax tricks and peculiar algorithm.
+Injecting a target implies several steps starting from checking the database engine until getting the schemas, optimizing the dump with syntax tricks and peculiar algorithm.
 ___
 
 ### Identify the database engine
