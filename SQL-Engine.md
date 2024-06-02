@@ -1,8 +1,8 @@
-`💉jSQL` generates default SQL syntax which is editable in tab SQL Engine, allowing to debug and optimize queries live for current identified engine.
+`💉jSQL` generates default SQL syntax which is editable in tab SQL Engine, allowing to live debug and optimize queries for current identified engine.
 
-Any SQL part is defined by unique `${tag}` and all tags are replaced by its concrete value in the final query.
+Any SQL part is defined by a unique `${tag}` and all tags are replaced by its concrete value in the final query.
 
-The entire query roughly appears like the following:
+The entire template query roughly is like the following:
 ```bash
 character insertion  # input prefix like quote or parenthesis, eg. &p=', &p='), etc
   ${indices}:Normal or ${window}:Error+Stacked or ${boolean.mode}&${test}:Time+Blind
