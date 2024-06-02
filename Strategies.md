@@ -87,7 +87,7 @@ else if Nth bit-group of char X in row is 111 then 🟢🟢🟢 show page G
 ➡️ pages:🔴🔴🟢;🟢🔴🔴;🔴🔴🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:'a' in 3 requests
 ```
 ___
-7. ### Other strategies not implemented (yet)
+7. ### Other strategies (not implemented yet)
 * DNS
 * Position
 * Duality
