@@ -101,4 +101,4 @@ ___
 |`Stacked`|:zap::zap::zap:|:white_large_square:|:white_large_square:|:ballot_box_with_check:|:x:|:x:
 |`Normal`|:zap::zap::zap:|:white_large_square:|:white_large_square:|:ballot_box_with_check:|:x:|:x:
 ___
-<div align=right>Previous topic: [[Features]], Next topic: [[Insights]]</div>
+<div align=right>Previous topic: [[Description]], Next topic: [[Insights]]</div>
