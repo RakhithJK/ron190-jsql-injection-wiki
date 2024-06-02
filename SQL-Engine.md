@@ -4,16 +4,16 @@ Any SQL part is defined by a unique `${tag}` and all tags are replaced by its co
 
 The entire template layers is roughly like the following:
 ```bash
-character insertion layer                                  # input prefix
-  ${indices}:Normal or ${boolean.mode}&${test}:Time+Blind  # strategy layer
-    ${window}                                              # chars substring
-      ${window.char}:Multibit+Bittest & ${bit}             # chars position index
-        ${injection}:all                                   # main select
-          ${database} ${table} ${fields}                   # all fields with main from
-            ${field.value}                                 # single field syntax
-              ${indice} & ${calibrator}                    # Normal specific
-          ${limit}                                         # rows position
-            ${limit.value}                                 # rows position index
+character insertion layer                                    # input prefix
+  ${indices}:Normal or ${boolean.mode} & ${test}:Time+Blind  # strategy layer
+    ${window}                                                # chars substring
+      ${window.char}:Multibit+Bittest & ${bit}               # chars position index
+        ${injection}:all                                     # main select
+          ${database} ${table} ${fields}                     # all fields with main from
+            ${field.value}                                   # single field syntax
+              ${indice} & ${calibrator}                      # Normal specific
+          ${limit}                                           # rows position
+            ${limit.value}                                   # rows position index
 ```
 ___
 ### Structure — schema content — `${injection}`
