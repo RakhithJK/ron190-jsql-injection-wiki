@@ -12,7 +12,7 @@ Internal query input can have different forms similar to  `... where id='{input}
 So the injection prefix must correctly match the internal query and should either be like `' {inject}`, `1 {inject}` or `') {inject}`, and it requires a Boolean check to be reliably detected.
 
 ### Identify the strategies
-Query can take various forms which may or may not work, the goal is to find at least one that work: `Time`, `Blind`, `Multibit`, `Error`, `Stacked`, `Normal`.
+Query can take various forms which may or may not work, the goal is to find at least one that work aming `Time`, `Blind`, `Multibit`, `Error`, `Stacked` and `Normal`.
 ___
 
 ### Optimizations
