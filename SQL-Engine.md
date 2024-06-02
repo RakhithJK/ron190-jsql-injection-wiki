@@ -1,6 +1,20 @@
 `💉jSQL` generates default SQL syntax which is editable in tab SQL Engine, allowing to debug and optimize queries live for current identified engine.
 
-Any SQL part is identified with a unique `${tag}` that is replaced with concrete value in the final query.
+Any SQL part is defined by unique `${tag}` and all tags are replaced by its concrete value in the final query.
+
+The entire query roughly appears like the following:
+```bash
+character insertion  # input prefix like quote or parenthesis, eg. &p=', &p='), etc
+  strategy  # specific syntax for Normal, Blind, etc
+    ${indices}:Normal or ${window}:Error+Stacked or ${boolean.mode}&${test}:Time+Blind
+      ${injection}:all & ${window.char}:Multibit+Bittest & ${bit}
+        ${database} ${table} ${fields}
+          ${field.value}
+            ${indice} & ${calibrator}:Normal
+        ${limit}
+          ${limit.value}
+    ${window.char}
+```
 ___
 ### Structure — schema content
 * `Database`: get names with number of tables
@@ -14,12 +28,12 @@ ___
 ### Strategy — syntax for `Time`, `Blind`, `Multibit`, `Error`, `Stacked`, `Normal`
 * `Normal`: apply union-based select
 * `Stacked`: apply stack select
-* `Error`: apply exception trigger including the result
+* `Error`: apply exception trigger that includes the result
 * `Boolean` — bitwise strategies
     * `Mode`: use `AND/OR` depending on the initial query state (eg. `where 1=1 AND`, `where 1=0 OR`)
-    * `Blind`: trigger `Yes/No` response from bits of ASCII code for a single char
-    * `Time`: trigger `Yes/No` page delay from bits of ASCII code for a single char
-    * `Multibit`: get specific result for multiple bits of ASCII code for a single char
+    * `Blind`: trigger `Yes/No` response for given single char ASCII code bit
+    * `Time`: trigger `Yes/No` page delay for given single char ASCII code bit
+    * `Multibit`: get specific result for given single char ASCII code bits group
     * `Bit test`: return `true` when the bit of given ASCII code is `1`, else return `false`
 ___
 ### Configuration — other parts
