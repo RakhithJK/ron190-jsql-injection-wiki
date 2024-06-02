@@ -18,7 +18,7 @@ ___
 ### Optimizations
 * Query with `GROUP BY` to count rows: a single query gets database names with tables count, a single query gets table names with rows count
 * Apply `DISTINCT` on columns: prevents getting useless duplicated data
-* Failsafe syntax `N0+1` instead of `N1`: sum is interpreted by engine as `N1` thus avoids matching when query shows in response as `N0+1`
+* Failsafe syntax `N0+1` instead of `N1`: sum is interpreted by engine as `N1` thus avoids a match when showing called URL with `N0+1` in response
 * Indices calibrator: identify the best `Normal` index when multiple indices are working (eg. `... select 1,2✅,3,4,5✅`)
 * Bitwise queries in parallel: chars binary form is queried instead of ASCII form to avoid slower sequential "binary search"
 ___
