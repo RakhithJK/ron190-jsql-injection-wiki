@@ -42,7 +42,10 @@ For various reasons you may not get the result directly in the response, neverth
 
 In that case you can query the database in order to get an exact answer like `Yes` or `No` depending on this specific text appearing in the response.
 
-Now the trick is each letter is translated into its ASCII integer code, which in turn is split into its binary components, like `char:'a' ➡️ ascii:97 ➡️ bin:1100001`.
+Now the trick is each letter is translated into its ASCII integer code, which in turn is split into its binary components:
+```
+char:'a' ➡️ ascii:97 ➡️ bin:1100001
+```
 
 You thus get response char-by-char even when the target does not return any direct result, however it's significantly slower than Normal and Error.
 ```sh
