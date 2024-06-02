@@ -20,7 +20,7 @@ select row then show row
 ```
 ___
 2. ### Stacked — `; [select]`
-This strategy is basically identical and as efficient as Normal, though Stacked syntax is a feature not proposed by all database engines then less frequently encountered.
+This strategy is basically identical and as efficient as Normal, though Stacked syntax is a feature not proposed by all engines thus less frequently encountered.
 ```sh
 select row then show row
 
