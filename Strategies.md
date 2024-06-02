@@ -62,7 +62,7 @@ Lastly is when the target does not even return anything in the page, no SQL resu
 
 With Time the criteria allowing to query the database for a `Yes/No` is the delay required by the target to load.
 
-Like Blind the complete result is built char-by-char. It's also even slower and depends strongly on network quality and on target reliability, consequently you may get corrupted chars as the loading time is not strictly reliable.
+Like Blind the complete result is built bit-by-bit. It's also even slower and depends strongly on network quality and on target reliability, consequently you may get corrupted chars as the loading time is not strictly reliable.
 ```sh
 if Nth bit of char X in row is 1
 then 🟢 sleep 5s
