@@ -18,4 +18,4 @@ Here is a short description of what the tool includes:
 - Authenticate with Basic, Digest, NTLM and Kerberos  
 - Proxy connection with HTTP, SOCKS4 and SOCKS5
 ___
-<div align=right>Previous topic: [[Home]], Next topic: [[Strategies]]</div>
+<div align=right>Previous topic: [[Home]], Next topic: [[Description]]</div>
