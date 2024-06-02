@@ -2,16 +2,10 @@
 
 <details>
 <summary>1. [[Features|Features#]] [slide]</summary>
+<br>
 
-* Database
-* Admin page
-* Read file
-* Web shell
-* SQL shell
-* Upload
-* Brute force
-* Encoding
-* Batch scan
+1b. [[Description|Description#]]
+
 ___
 </details>
 <details>
@@ -27,6 +21,7 @@ ___
 * [[Time|Strategies#time--and-ifselect-sleep]]
 * [[Multibit|Strategies#multibit--and-idselect]]
 </details>
+
 2b. [[Insights|Insights#]]
 
 ___
