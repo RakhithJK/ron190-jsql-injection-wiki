@@ -5,43 +5,42 @@ Any SQL part is defined by unique `${tag}` and all tags are replaced by its conc
 The entire query roughly appears like the following:
 ```bash
 character insertion  # input prefix like quote or parenthesis, eg. &p=', &p='), etc
-  strategy  # specific syntax for Normal, Blind, etc
-    ${indices}:Normal or ${window}:Error+Stacked or ${boolean.mode}&${test}:Time+Blind
-      ${injection}:all & ${window.char}:Multibit+Bittest & ${bit}
-        ${database} ${table} ${fields}
-          ${field.value}
-            ${indice} & ${calibrator}:Normal
-        ${limit}
-          ${limit.value}
-    ${window.char}
+  ${indices}:Normal or ${window}:Error+Stacked or ${boolean.mode}&${test}:Time+Blind
+    ${injection}:all & ${window.char}:Multibit+Bittest & ${bit}
+      ${database} ${table} ${fields}
+        ${field.value}
+          ${indice} & ${calibrator}:Normal
+      ${limit}
+        ${limit.value}
+  ${window.char}
 ```
 ___
-### Structure — schema content
+### Structure — schema content — `${injection}`
 * `Database`: get names with number of tables
 * `Tables`: get names with number of rows
 * `Columns`: get names
 * `Rows`: get de-duplicated rows
-* `Field`: single column name, all fields are concatenated into `${fields}` with separator
-* `Field Separator`: added between fields to separate column values
+  * `Field`: single column name, all fields are concatenated into `${fields}` with separator
+  * `Field Separator`: added between fields to separate column values
 * `Metadata`: get engine info like version and current user
 ___
-### Strategy — syntax for `Time`, `Blind`, `Multibit`, `Error`, `Stacked`, `Normal`
+### Strategy — high level syntax
 * `Normal`: apply union-based select
 * `Stacked`: apply stack select
 * `Error`: apply exception trigger that includes the result
 * `Boolean` — bitwise strategies
-    * `Mode`: use `AND/OR` depending on the initial query state (eg. `where 1=1 AND`, `where 1=0 OR`)
+    * `Mode` — `${boolean.mode}`: use `AND/OR` depending on the initial query state (eg. `where 1=1 AND`, `where 1=0 OR`)
     * `Blind`: trigger `Yes/No` response for given single char ASCII code bit
     * `Time`: trigger `Yes/No` page delay for given single char ASCII code bit
     * `Multibit`: get specific result for given single char ASCII code bits group
-    * `Bit test`: return `true` when the bit of given ASCII code is `1`, else return `false`
+    * `Bit test` — `${test}`: return `true` when the bit of given ASCII code is `1`, else return `false`
 ___
 ### Configuration — other parts
-* `Char Sliding Window`: set a substring of data
-* `Rows Sliding Window`: set rows starting at specific position (see `LIMIT`)
-* `Limit start index`: set `LIMIT` initial position, some engine starts at `0` and some at `1`
-* `Capacity`: set specific `Normal` query to measure indexes response size
-* `Calibrator`: repeat given char for `Normal` capacity measure
+* `Char Sliding Window` — `${window.char}`: set a substring of data
+* `Rows Sliding Window` — `${limit}`: set rows starting at specific position (see `LIMIT`)
+* `Limit start index` — `${limit.value}`: set `LIMIT` initial position, some engine starts at `0` and some at `1`
+* `Capacity` — `${capacity}`: set specific `Normal` query to measure indexes response size
+* `Calibrator` — `${calibrator}`: repeat given char for `Normal` capacity measure
 * `Failsafe`: set `Normal` index with `N0+1` form
 * `End comment`: set SQL comment to ignore internal query remaining parts
 ___
