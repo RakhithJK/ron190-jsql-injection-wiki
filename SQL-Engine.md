@@ -2,17 +2,18 @@
 
 Any SQL part is defined by a unique `${tag}` and all tags are replaced by its concrete value in the final query.
 
-The entire template query roughly is like the following:
+The entire template layers is roughly like the following:
 ```bash
-character insertion  # input prefix like quote or parenthesis, eg. &p=', &p='), etc
-  ${indices}:Normal or ${window}:Error+Stacked or ${boolean.mode}&${test}:Time+Blind
-    ${injection}:all & ${window.char}:Multibit+Bittest & ${bit}
-      ${database} ${table} ${fields}
-        ${field.value}
-          ${indice} & ${calibrator}:Normal
-      ${limit}
-        ${limit.value}
-  ${window.char}
+character insertion layer # input prefix like quote or parenthesis, eg. &p=', &p='), etc
+  ${indices}:Normal or ${boolean.mode}&${test}:Time+Blind  # strategy layer
+    ${window}  # chars substring
+      ${window.char}:Multibit+Bittest & ${bit}  # chars position index
+        ${injection}:all
+          ${database} ${table} ${fields}
+            ${field.value}
+              ${indice} & ${calibrator}:Normal
+          ${limit}  # rows position index
+            ${limit.value}
 ```
 ___
 ### Structure — schema content — `${injection}`
