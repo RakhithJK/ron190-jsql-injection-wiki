@@ -16,7 +16,7 @@ Query can take various forms which may or may not work, the goal is to find at l
 ___
 
 ### Optimizations
-* Query with `GROUP BY` to count rows: a single query gets database names including tables count, a single query gets table names including rows count
+* Query with `GROUP BY` to count rows: a single query gets database names with tables count, a single query gets table names with rows count
 * Apply `DISTINCT` on columns: prevents getting useless duplicated data
 * Failsafe syntax `N0+1` instead of `N1`: sum is interpreted by engine as `N1` thus avoids matching when query shows in response as `N0+1`
 * Indices calibrator: identify the best `Normal` index when multiple indices are working (eg. `... select 1,2✅,3,4,5✅`)
