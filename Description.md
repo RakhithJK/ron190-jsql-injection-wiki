@@ -5,6 +5,8 @@ Tabs located on top are the main features applicable mostly on the target that i
 Other tools like `Brute force` and `Encoding` are standalone and do not interact with any target URL.
 ___
 ### `Database`
+![image](https://github.com/ron190/jsql-injection/assets/1971480/7d103705-7ac9-4f93-ba42-aa31032a4658)
+
 Inject target to get the SQL databases, tables, columns and rows. 
 
 * Process starts first by validating the target URL then you select components to load from the tree view on left.
@@ -14,6 +16,8 @@ Inject target to get the SQL databases, tables, columns and rows.
 You can also choose the engine and strategy manually in the address bar, or let `💉jSQL` identify the best one automatically.
 ___
 ### `Admin page`
+![image](https://github.com/ron190/jsql-injection/assets/1971480/76eb563e-d305-42b2-a9a4-2b72a01a87db)
+
 Scan the target to get admin pages from the list on the left.
 
 Page loads in a tab on the right when a correct HTTP response is detected.
