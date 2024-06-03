@@ -40,9 +40,9 @@ ___
 4. ### Blind — `and [select]=true`
 For various reasons you may not get the result directly in the response, nevertheless for a specific query the target can show a specific given group of text.
 
-In that case you can query the database in order to get an exact answer like `Yes` or `No` depending on this specific text appearing in the response.
+In that case you can query the database in order to get an exact response like `Yes` or `No` depending on the text returned.
 
-Now the trick is each letter is translated into its ASCII integer code, which in turn is split into its binary components:
+The trick is each letter is translated into its ASCII integer code, which in turn is split into its binary components:
 ```
 char:'a' ➡️ ascii:97 ➡️ bin:1100001
 ```
