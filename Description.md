@@ -29,7 +29,6 @@ ___
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/cde5bdf1-dbae-4228-a218-0c635d6f4eaa)
 
 ### `SQL shell`
-### `Database`
 ### `Upload`
 ### `Brute force`
 ### `Encoding`
