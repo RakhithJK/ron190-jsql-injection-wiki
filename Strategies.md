@@ -93,7 +93,7 @@ ___
 * Duality
 ___
 
-### Comparison summary
+### Summary
 
 ||Speed|Read<br>bit(s)|Page<br>Diff|Show<br>rows|Show on<br>`INSERT`|Show on<br>`UPDATE`
 |-:|:-:|:-:|:-:|:-:|:-:|:-:|
