@@ -58,7 +58,7 @@ else 🔴 show page B
 ```
 ___
 5. ### Time — `and if([select], sleep())`
-Lastly is when the target does not even return anything in the page, no SQL result, no specific text related to the query.
+Last is when the target does not even return anything in the page, no SQL result, no specific text related to the query.
 
 With Time the criteria allowing to query the database for a `Yes/No` is the delay required by the target to load.
 
