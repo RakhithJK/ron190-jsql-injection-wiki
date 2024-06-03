@@ -7,7 +7,10 @@ ___
 1. [Not implemented] Fingerprint by engine specific function: calling a method that works only on a given engine
 
 ### Identify the character insertion
-Internal query input can have different forms similar to  `... where id='{input}'`, `... where id={input}`, `... where id=('{input}')` and so on.
+Input into the internal query can have different forms like:
+* `... where id='{input}'`
+* `... where id={input}`
+* `... where id=('{input}')`
 
 So the injection prefix must correctly match the internal query and should either be like `' {inject}`, `1 {inject}` or `') {inject}`, and it requires a Boolean check to be reliably detected.
 
