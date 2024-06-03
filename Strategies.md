@@ -60,7 +60,7 @@ ___
 5. ### Time — `and if([select], sleep())`
 Last is when the target does not even return anything in the page, no SQL result, no specific text related to the query.
 
-With Time the criteria allowing to query the database for a `Yes/No` is the delay required by the target to load.
+With Time the criteria allowing to query the database for `Yes/No` is the delay required by the target to load.
 
 Like Blind the complete result is built bit-by-bit. It's also even slower and depends strongly on network quality and on target reliability, consequently you may get corrupted chars as the loading time is not strictly reliable.
 ```sh
