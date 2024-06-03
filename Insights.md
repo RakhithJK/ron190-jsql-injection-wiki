@@ -13,7 +13,7 @@ Input into the internal query can have different forms like:
 
 So the injection prefix must correctly match the internal query before eventually request any schema. A Boolean check is set to reliably detect the correct form.
 
-Correspondingly in previous example:
+Correspond prefix in previous example should match as:
 * `' {inject}`
 * `1 {inject}`
 * `') {inject}`
