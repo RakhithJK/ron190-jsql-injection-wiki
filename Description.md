@@ -6,8 +6,8 @@ ___
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/7d103705-7ac9-4f93-ba42-aa31032a4658)
 
 Inject target to get databases, tables, columns and rows. 
-* Process starts by validating the target then you select components to load from the tree view on left
-* Next the rows load in a tab on the right and data can be sorted, searched and exported
+* Process starts by validating the target then you select columns to dump and right click/Load from the tree view on left
+* The rows load in a tab on the right and can be sorted, searched and exported
 
 You can also choose the engine and strategy manually in the address bar, or let `💉jSQL` identify the best one automatically.
 ___
@@ -16,7 +16,7 @@ ___
 
 Scan the target to get admin pages from the list on the left.
 
-Page loads in a tab on the right when a correct HTTP response is detected.
+Page loads in a tab on the right when correct HTTP response is detected.
 ___
 ### `Read file` — injection
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/0d5b2799-cb8e-4ce6-95a5-2906f221ca53)
@@ -29,30 +29,30 @@ ___
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/cde5bdf1-dbae-4228-a218-0c635d6f4eaa)
 
 Access to shell grants system execution on the target provided that:
-* database engine can write the filesystem
+* database engine can write to filesystem
 * file is accessible via the webserver
 * file is interpreted by the server (eg. `.php`)
 
-First start injection on target then choose folder for webserver on the left, the file opens on the right when user has enough privilege and if file exists.
+Start injection on target then choose folder for webserver on the left, a console opens on the right where you can input system commands to run on target.
 ___
 ### `SQL shell` — injection
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/5f5aa3df-6d70-4c9b-a4a9-42320670b75e)
 
-Similarly to `Web shell`, start injection on target then choose folder for webserver on the left, a console opens on the right where you can input system commands to run on target.
+Similarly to `Web shell` but for SQL queries.
 ___
 ### `Upload` — injection
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/e3f1c7ac-1c32-422c-9abd-b7daf85b0030)
 
-Target you can inject which runs PHP server allows to create upload shell.
+Target which is running PHP server allows to create upload form.
 
-After target injection choose folder for webserver on the left, then select a file in your system to start upload.
+Choose folder for webserver on the left after injection dentification, then select a file in your system to start upload.
 ___
 ### `Brute force` — processing
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/5c0ca88e-ba20-4087-bfb3-68e311a9f84a)
 
 Text hashing is usually a one way process but the original text can be found over all permutations with enough compute.
 
-Choose options like hash type and range of chars that compose possibly the source text, original text is displayed when match with hash is confirmed.
+Choose options like hash type and chars range composing the source text, the original text is displayed when hash match is confirmed.
 ___
 ### `Encoding` — text
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/8e7dd2e0-f43c-4a6e-97c5-bd8bd0596a00)
