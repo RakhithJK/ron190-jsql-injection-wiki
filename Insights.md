@@ -4,7 +4,7 @@ ___
 ### Identify the database engine
 1. Fingerprint by error message: querying with any incorrect input to get specific error message from target's engine
 1. Fingerprint by incorrect `ORDER BY`: querying with wrong column name to get specific engine error message
-1. [Not implemented] Fingerprint by engine specific function: calling a method that may work only on a given engine
+1. [Not implemented] Fingerprint by engine specific function: calling a method that works only on a given engine
 
 ### Identify the character insertion
 Internal query input can have different forms similar to  `... where id='{input}'`, `... where id={input}`, `... where id=('{input}')` and so on.
