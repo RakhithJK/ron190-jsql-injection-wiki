@@ -1,19 +1,23 @@
 Injecting a target implies several steps starting from checking the database engine until getting the schemas, including optimizing the dump with syntax tricks and peculiar algorithm.
 ___
-
 ### Identify the database engine
 1. Fingerprint by error message: querying with any incorrect input to get specific error message from target's engine
 1. Fingerprint by incorrect `ORDER BY`: querying with wrong column name to get specific engine error message
 1. [Not implemented] Fingerprint by engine specific function: calling a method that works only on a given engine
-
+___
 ### Identify the character insertion
 Input into the internal query can have different forms like:
 * `... where id='{input}'`
 * `... where id={input}`
 * `... where id=('{input}')`
 
-So the injection prefix must correctly match the internal query and should either be like `' {inject}`, `1 {inject}` or `') {inject}`, and it requires a Boolean check to be reliably detected.
+So the injection prefix must correctly match the internal query before eventually request any schema. A Boolean check is set to reliably detect the correct form.
 
+Correspondingly in previous example:
+* `' {inject}`
+* `1 {inject}`
+* `') {inject}`
+___
 ### Identify the strategies
 Query can take various forms which may or may not work, the goal is to find at least one that work among `Time`, `Blind`, `Multibit`, `Error`, `Stacked` and `Normal`.
 ___
