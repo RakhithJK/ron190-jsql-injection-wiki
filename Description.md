@@ -23,7 +23,11 @@ Scan the target to get admin pages from the list on the left.
 Page loads in a tab on the right when a correct HTTP response is detected.
 ___
 ### `Read file`
+![image](https://github.com/ron190/jsql-injection/assets/1971480/0d5b2799-cb8e-4ce6-95a5-2906f221ca53)
+
 ### `Web shell`
+![image](https://github.com/ron190/jsql-injection/assets/1971480/cde5bdf1-dbae-4228-a218-0c635d6f4eaa)
+
 ### `SQL shell`
 ### `Database`
 ### `Upload`
