@@ -5,11 +5,9 @@ ___
 ### `Database` — injection
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/7d103705-7ac9-4f93-ba42-aa31032a4658)
 
-Inject target to get the SQL databases, tables, columns and rows. 
-
-* Process starts first by validating the target URL then you select components to load from the tree view on left.
-
-* Rows load next in a tab on the right and data can be sorted, searched and exported.
+Inject target to get databases, tables, columns and rows. 
+* Process starts by validating the target then you select components to load from the tree view on left
+* Next the rows load in a tab on the right and data can be sorted, searched and exported
 
 You can also choose the engine and strategy manually in the address bar, or let `💉jSQL` identify the best one automatically.
 ___
@@ -30,33 +28,31 @@ ___
 ### `Web shell` — injection
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/cde5bdf1-dbae-4228-a218-0c635d6f4eaa)
 
-Access to shell grants system execution on the target. You can inject a shell depending on some criteria:
+Access to shell grants system execution on the target provided that:
 * database engine can write the filesystem
 * file is accessible via the webserver
 * file is interpreted by the server (eg. `.php`)
 
-First start injection on target then choose a path for webserver on the left, file opens in a tab on the right when the user has enough privilege and if the file exists.
+First start injection on target then choose folder for webserver on the left, the file opens on the right when user has enough privilege and if file exists.
 ___
 ### `SQL shell` — injection
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/5f5aa3df-6d70-4c9b-a4a9-42320670b75e)
 
-Similarly to `Web shell`, start injection on target then choose path for webserver on the left, a console opens on the right where you can input system commands to run on target.
+Similarly to `Web shell`, start injection on target then choose folder for webserver on the left, a console opens on the right where you can input system commands to run on target.
 ___
 ### `Upload` — injection
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/e3f1c7ac-1c32-422c-9abd-b7daf85b0030)
 
-Target you can inject and which runs a PHP server allows to create a upload shell.
+Target you can inject which runs PHP server allows to create upload shell.
 
-After injection identification choose folder path for webserver on the left, then select a file in your system to start upload.
+After target injection choose folder for webserver on the left, then select a file in your system to start upload.
 ___
 ### `Brute force` — processing
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/5c0ca88e-ba20-4087-bfb3-68e311a9f84a)
 
-Text hashing is usually a one way process though with enough compute you can find the original text among every chars permutations.
+Text hashing is usually a one way process but the original text can be found over all permutations with enough compute.
 
-It may come handy when target contains a password hash.
-
-Choose options like the hash type and range of chars possibly composing the source text, if a match exist with hash then original text is displayed.
+Choose options like hash type and range of chars that compose possibly the source text, original text is displayed when match with hash is confirmed.
 ___
 ### `Encoding` — text
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/8e7dd2e0-f43c-4a6e-97c5-bd8bd0596a00)
@@ -68,8 +64,8 @@ ___
 ### `Batch scan` — injection
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/9e68c445-8b26-4d10-adba-047a3cf348d4)
 
-Injection identification can be conveniently checked in a raw when you have a list of targets.
+Injection identification can be checked in a raw conveniently if you have a list of targets.
 
-Put targets list on the left and start identification, each target is tagged with applicable strategies.
+Put targets list on the left and start identification, each target is tagged with strategies identified.
 ___
 <div align=right>Previous topic: [[Features]], Next topic: [[Strategies]]</div>
