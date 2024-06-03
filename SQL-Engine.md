@@ -2,7 +2,7 @@
 
 Any SQL part is defined by a unique `${tag}` and all tags are replaced by its concrete value in the final query.
 
-The entire template layers is roughly like the following:
+The entire template is roughly like the following:
 ```bash
 character insertion layer                                    # input prefix
   ${indices}:Normal or ${boolean.mode} & ${test}:Time+Blind  # strategy layer
