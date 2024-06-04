@@ -40,7 +40,7 @@ ___
 
 New releases are automatically uploaded to GitHub when all tests pass and when an administrator approves the release.
 
-The new version is then available to download.
+The new version is then available to download, also 3rd party platforms like Kali Linux and Packetstorm pull the release.
 ___
 ### Generated documentation
 
