@@ -66,11 +66,8 @@ Non regression tests run databases in-memory and on `🐳 Docker` and the GUI is
 Quality checks are then processed and stored on code quality platforms like `Sonarcloud`, `Codecov`, `Codacy` and `Snyk`.
 ___
 ### Architecture
-The following diagram shows the global `💉jSQL` architecture, it describes the components that run on `GitHub Actions` during the continuous integration process.
+The following diagram shows the global `💉jSQL` architecture, it describes the components that run on `GitHub Actions` during the CI/CD process:
 ```mermaid
----
-title: Architecture, covered by CI/CD
----
 graph
 junit(JUnit Tests)
 subgraph "jSQL Injection"
