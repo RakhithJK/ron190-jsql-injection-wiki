@@ -19,7 +19,7 @@ In previous examples the correspond prefix to match are:
 * `') {inject}  -- with end comment`
 ___
 ### Identify the strategies
-Query can take various forms which may or may not work, the goal is to find at least one that work among `Time`, `Blind`, `Multibit`, `Error`, `Stacked` and `Normal`.
+Query can take various forms which may or may not work, the goal is to find at least one strategy that works among `Time`, `Blind`, `Multibit`, `Error`, `Stacked` and `Normal`.
 ___
 
 ### Optimizations
