@@ -6,7 +6,7 @@ ___
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/7d103705-7ac9-4f93-ba42-aa31032a4658)
 
 Inject target to get databases, tables, columns and rows. 
-* Process starts by validating the target then you select columns to dump and right click/Load from the tree view on left
+* Process starts by validating the target then you select columns and <kbd>Right click</kbd> + <kbd>Load</kbd> from the tree view on left
 * The rows load in a tab on the right and can be sorted, searched and exported
 
 You can also choose the engine and strategy manually in the address bar, or let `💉jSQL` identify the best one automatically.
@@ -14,9 +14,9 @@ ___
 ### `Admin page` — scan
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/76eb563e-d305-42b2-a9a4-2b72a01a87db)
 
-Scan the target to get admin pages from the list on the left.
+Scan the target to find existing admin pages using the list on the left.
 
-Page loads in a tab on the right when correct HTTP response is detected.
+Page loads in a tab on the right when HTTP response is detected.
 ___
 ### `Read file` — injection
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/0d5b2799-cb8e-4ce6-95a5-2906f221ca53)
