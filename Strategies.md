@@ -30,7 +30,7 @@ ___
 3. ### Error — `cast([select] as numeric)`
 Database engines may contain buggy syntax processor which can be triggered by a specific forged SQL query. The result appears directly in a error message returned by the database however with a size reduced significantly.
 
-Error strategy gets the SQL results directly in the response so it's still really efficient, and particularly useful when Normal strategy is not working.
+Error strategy gets the SQL results directly in the response so it's still really efficient, particularly useful when Normal strategy is not working.
 ```sh
 select row then show row in internal error message
 
