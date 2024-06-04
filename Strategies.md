@@ -7,7 +7,7 @@ The simplest strategy shows the rows directly in the source page, the most hazy 
 > [!NOTE]
 > Open a [discussion](https://github.com/ron190/jsql-injection/discussions) to share about additional strategies.
 
-The following pseudo-code describe the extraction methods from the simplest to the most complex.
+The following pseudo-code describe the extraction methods from the simplest to the most convoluted.
 ___
 1. ### Normal — `union [select]`
 Union-based is the standard strategy that extract the most chars with the least amount of queries.
