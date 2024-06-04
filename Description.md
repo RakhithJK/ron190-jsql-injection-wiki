@@ -1,4 +1,4 @@
-Tabs located on top group the main features applicable mostly on the target that is set in address bar.
+Tabs located on top are the main features applicable mostly on the target you set in the address bar.
 
 Other tools like `Brute force` and `Encoding` are standalone and do not require any target.
 ___
