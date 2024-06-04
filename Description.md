@@ -45,9 +45,9 @@ ___
 ### `Upload` — injection
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/e3f1c7ac-1c32-422c-9abd-b7daf85b0030)
 
-Target which is running PHP server allows to create upload form.
+A target running a PHP server is also capable of creating a upload shell.
 
-Choose folder for webserver on the left after injection dentification, then select a file in your system to start upload.
+Choose the shell location on the left when injection is valid, then select a file in your system to start upload.
 ___
 ### `Brute force` — processing
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/5c0ca88e-ba20-4087-bfb3-68e311a9f84a)
