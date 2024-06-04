@@ -1,4 +1,4 @@
-Injecting a target implies several steps starting from checking the database engine until getting the schemas, via dump optimization with syntax tricks and applying peculiar algorithm.
+Injecting a target implies several steps starting from checking the database engine until getting the schemas via dump optimization with syntax tricks and applying peculiar algorithm.
 ___
 ### Identify the database engine
 1. Fingerprint by error message: querying with any incorrect input to get specific error message from target's engine
@@ -14,9 +14,9 @@ Inputs into internal query can take various forms:
 Consequently the injection prefix must properly match the internal query before proceeding to request any schema. A Boolean check is set to reliably detect the correct form.
 
 In previous examples the correspond prefix to match are:
-* `' {inject}`
+* `' {inject}  -- with end comment`
 * `1 {inject}`
-* `') {inject}`
+* `') {inject}  -- with end comment`
 ___
 ### Identify the strategies
 Query can take various forms which may or may not work, the goal is to find at least one that work among `Time`, `Blind`, `Multibit`, `Error`, `Stacked` and `Normal`.
