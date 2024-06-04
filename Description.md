@@ -1,6 +1,6 @@
 Tabs located on top are the main features applicable mostly on the target you set in the address bar.
 
-Other tools like `Brute force` and `Encoding` are standalone and do not require any target.
+Other utils like `Brute force` and `Encoding` are standalone and do not require any target.
 ___
 ### `Database` — injection
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/7d103705-7ac9-4f93-ba42-aa31032a4658)
