@@ -69,7 +69,7 @@ ___
 The following diagram shows the global `💉jSQL` architecture, it describes the components that run on `GitHub Actions` during the continuous integration process.
 ```mermaid
 ---
-title: Architecture, covered by CI
+title: Architecture, covered by CI/CD
 ---
 graph
 junit(JUnit Tests)
