@@ -21,9 +21,9 @@ ___
 ### `Read file` — injection
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/0d5b2799-cb8e-4ce6-95a5-2906f221ca53)
 
-Database engine can read the filesystem when current user is granted enough rights, in that case a file can be read via injection if file path exist.
+Database engine can read the filesystem on target when enough rights is granted to current user, in that case a file can be read via injection.
 
-First start injection on target then choose file path on the left, it opens in a tab on the right when user has privilege and if the file exists.
+First start injection on target then choose file path on the left, it opens in a tab on the right when the file exists.
 ___
 ### `Web shell` — injection
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/cde5bdf1-dbae-4228-a218-0c635d6f4eaa)
