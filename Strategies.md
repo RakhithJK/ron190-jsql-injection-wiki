@@ -38,7 +38,7 @@ select row then show row in internal error message
 ```
 ___
 4. ### Blind — `and [select]=true`
-For various reasons you may not get the result directly in the response, nevertheless for a specific query the target can show a specific given group of text.
+For various reasons you may not get the result directly in the response, nevertheless target can show a specific given text for a specific query.
 
 In that case you can query the database in order to get an exact response like `Yes` or `No` depending on the text returned.
 
