@@ -1,4 +1,4 @@
-Injecting a target implies several steps starting from checking the database engine until getting the schemas, including optimizing the dump with syntax tricks and peculiar algorithm.
+Injecting a target implies several steps starting from checking the database engine until getting the schemas, via dump optimization with syntax tricks and applying peculiar algorithm.
 ___
 ### Identify the database engine
 1. Fingerprint by error message: querying with any incorrect input to get specific error message from target's engine
