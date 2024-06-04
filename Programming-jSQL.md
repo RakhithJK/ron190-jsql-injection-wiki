@@ -10,7 +10,7 @@ Unit testing ensures that lines of code produce the expected result, it warns yo
 
 You run unit tests without any external resource, no database, no API, and you can inspect the lines of code that have been triggered during the tests by using the code coverage reports. Code that has been not triggered means either it's useless or it does not run as expected.
 
-The following native live reports are displaying the code coverage and the mutation coverage for the main `💉jSQL` components :
+The following native live reports are displaying the code coverage and the mutation coverage for the main components in `💉jSQL`:
 * the `Model` is responsible of the injection
 * the `View` displays the GUI
 
