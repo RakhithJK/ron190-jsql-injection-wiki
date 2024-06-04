@@ -60,7 +60,7 @@ ___
 5. ### Time — `and if([select], sleep())`
 Last is when the target does not even return anything in the page, no SQL result, no specific text related to the query.
 
-With Time the criteria allowing to query the database for `Yes` or `No` is the delay required by the target to load.
+With Time the criteria allowing to query the database for `Yes` and `No` is the delay required by the target to load.
 
 Like Blind the entire result is built bit-by-bit. It's also even slower than `Blind` and depends strongly on the network quality and on target reliability, consequently you may get corrupted chars as the loading time is not strictly reliable.
 ```sh
@@ -73,7 +73,7 @@ else 🔴 do-nothing
 ```
 ___
 6. ### Multibit — `and id=[select]`
-Binary representation of chars can be processed more efficiently than Blind if you get groups of bits, yet the target requires a set of 7 distinct responses to match any of the possible groups of `Yes/No` combination.
+Binary representation of chars can be processed more efficiently than Blind if you get groups of bits, yet the target requires a set of 7 distinct responses to match any of the possible groups of `Yes` and `No` combination.
 
 Best analogy is when you query a target by id and you get distinct content for each id (eg. `?id=1`, `?id=2`, etc).
 ```sh
