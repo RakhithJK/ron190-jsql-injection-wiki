@@ -28,17 +28,17 @@ ___
 ### `Web shell` — injection
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/cde5bdf1-dbae-4228-a218-0c635d6f4eaa)
 
-Access to shell grants system execution on the target provided that:
-* database engine can write to filesystem
-* file is accessible via the webserver
-* file is interpreted by the server (eg. `.php`)
+Access to a shell grants system execution on target, provided however that:
+* database engine can write the shell into the filesystem
+* shell is accessible via the webserver
+* shell is interpreted by the PHP server
 
-Start injection on target then choose folder for webserver on the left, a console opens on the right where you can input system commands to run on target.
+Start injection on target then choose the shell location on the left, a console opens on the right where system commands can run on target.
 ___
 ### `SQL shell` — injection
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/5f5aa3df-6d70-4c9b-a4a9-42320670b75e)
 
-Similarly to `Web shell` but for SQL queries.
+Similarly to `Web shell` but for SQL queries. User and password are usually required in that case just use the utils `Read file` to open any file containing the hardcoded credentials.
 ___
 ### `Upload` — injection
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/e3f1c7ac-1c32-422c-9abd-b7daf85b0030)
