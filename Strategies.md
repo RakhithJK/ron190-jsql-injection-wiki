@@ -40,14 +40,14 @@ ___
 4. ### Blind — `and [select]=true`
 For various reasons you may not get the result directly in the response, nevertheless target can show a specific given text for a specific query.
 
-In that case you can query the database in order to get an exact response like `Yes` or `No` depending on the text returned.
+It means you can query the database to get an exact response like `Yes` or `No` depending on the text in the response.
 
-The trick is each letter is translated into its ASCII integer code, which in turn is split into its binary components:
+Additionally each letter can be translated into its ASCII integer code, which in turn can be split into its binary components:
 ```
 char:'a' ➡️ ascii:97 ➡️ bin:1100001
 ```
 
-You thus get response bit-by-bit, char-by-char even when the target does not return any direct result, however it's significantly slower than Normal and Error.
+You thus can query bit-by-bit and char-by-char the entire SQL result, even when the target does not return anything directly. However it's significantly slower than `Normal` or `Error`.
 ```sh
 if Nth bit of char X in row is 1
 then 🟢 show page A
