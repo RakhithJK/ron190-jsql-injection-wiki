@@ -66,8 +66,8 @@ ___
 ### `Batch scan` — injection
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/9e68c445-8b26-4d10-adba-047a3cf348d4)
 
-Injection identification can be checked in a raw conveniently if you have a list of targets.
+Injection identification can be checked conveniently in a raw if you have a list of targets.
 
-Put targets list on the left and start identification, each target is tagged with strategies identified.
+Put targets on the left and start identification, when valid each target is tagged with strategies identified.
 ___
 <div align=right>Previous topic: [[Features]], Next topic: [[Strategies]]</div>
