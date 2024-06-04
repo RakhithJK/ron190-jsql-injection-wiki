@@ -38,7 +38,9 @@ ___
 ### `SQL shell` — injection
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/5f5aa3df-6d70-4c9b-a4a9-42320670b75e)
 
-Similarly to `Web shell` but for SQL queries. User and password are usually required in that case just use the utils `Read file` to open any file containing the hardcoded credentials.
+Similarly to `Web shell` but for SQL queries.
+
+User and password are usually required and set on the left, in that case just use util `Read file` to open any file containing the hardcoded credentials.
 ___
 ### `Upload` — injection
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/e3f1c7ac-1c32-422c-9abd-b7daf85b0030)
