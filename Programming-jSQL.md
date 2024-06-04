@@ -61,7 +61,7 @@ Running unit tests, running integration tests and releasing a new version is pro
 
 Libraries used for testing are [Spring](https://spring.io), [Spock](http://spockframework.org) and [Hibernate](https://hibernate.org), and :octocat:`GitHub Actions` is the cloud platform that runs the entire process.
 
-Non regression tests run on in-memory and on `🐳 Docker` databases and the GUI is tested on `VNC` screen with `GitHub Actions`.
+Non regression tests run databases in-memory and on `🐳 Docker` and the GUI is tested on `VNC` screen with `GitHub Actions`.
 
 Quality checks are then processed and stored on code quality platforms like `Sonarcloud`, `Codecov`, `Codacy` and `Snyk`.
 ___
