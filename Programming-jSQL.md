@@ -57,9 +57,9 @@ Useful docs are auto-generated every time the code changes:
 ___
 ### Continuous integration
 
-Running unit tests, running integration tests and releasing a new version are executed during the continuous integration process.
+Running unit tests, running integration tests and releasing a new version is processed during CI/CD.
 
-Some libraries used for testing are [Spring](https://spring.io), [Spock](http://spockframework.org) and [Hibernate](https://hibernate.org), and :octocat:`GitHub Actions` is the cloud platform that runs the entire process.
+Libraries used for testing are [Spring](https://spring.io), [Spock](http://spockframework.org) and [Hibernate](https://hibernate.org), and :octocat:`GitHub Actions` is the cloud platform that runs the entire process.
 
 Non regression tests run on in-memory and on `🐳 Docker` databases and the GUI is tested on `VNC` screen with `GitHub Actions`.
 
