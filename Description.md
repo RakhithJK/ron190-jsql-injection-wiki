@@ -54,7 +54,7 @@ ___
 
 Text hashing is usually a one way process but the original text can be found over all permutations with enough compute.
 
-Choose options like hash type and chars range composing the source text, the original text is displayed when hash match is confirmed.
+Choose options like hash type and chars range composing the source text, the original text is displayed when computed hash is matching.
 ___
 ### `Encoding` — text
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/8e7dd2e0-f43c-4a6e-97c5-bd8bd0596a00)
