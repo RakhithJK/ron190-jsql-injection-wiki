@@ -6,14 +6,14 @@ ___
 1. [Not implemented] Fingerprint by engine specific function: calling a method that works only on a given engine
 ___
 ### Identify the character insertion
-Input into the internal query can have different forms like:
-* `... where id='{input}'`
-* `... where id={input}`
-* `... where id=('{input}')`
+Inputs into internal query can take various forms:
+* simple quotes: `... where id='{input}'`
+* integer: `... where id={input}`
+* parenthesis: `... where id=('{input}')`
 
-So the injection prefix must correctly match the internal query before eventually request any schema. A Boolean check is set to reliably detect the correct form.
+Consequently the injection prefix must properly match the internal query before proceeding to request any schema. A Boolean check is set to reliably detect the correct form.
 
-Correspond prefix in previous example should match as:
+In previous examples the correspond prefix to match are:
 * `' {inject}`
 * `1 {inject}`
 * `') {inject}`
