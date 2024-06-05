@@ -6,7 +6,7 @@ ___
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/7d103705-7ac9-4f93-ba42-aa31032a4658)
 
 Inject target to get databases, tables, columns and rows. 
-* Process starts by validating the target then you select columns and <kbd>Right click</kbd> + <kbd>Load</kbd> from the tree view on left
+* Process starts by validating the target then you <kbd>Right click</kbd> + <kbd>Load</kbd> on the table from the left tree view
 * The rows load in a tab on the right and can be sorted, searched and exported
 
 You can also choose the engine and strategy manually in the address bar, or let `💉jSQL` identify the best one automatically.
