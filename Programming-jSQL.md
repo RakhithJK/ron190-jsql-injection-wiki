@@ -6,25 +6,11 @@
 ___
 ### Unit tests
 
-Unit testing ensures that lines of code produce the expected result, it warns you when you have broken something while adding new code.
+Unit testing ensures that lines of code produce the expected result, it warns you when you break something while adding new code.
 
-You run unit tests without any external resource, no database, no API, and you can inspect the lines of code that have been triggered during the tests by using the code coverage reports. Code that has been not triggered means either it's useless or it does not run as expected.
+You run unit tests without any external resource, no database, no API, and you can inspect the lines of code that have been triggered during the tests by using the code coverage reports.
 
-The following native live reports are displaying the code coverage and mutation coverage for the main `💉jSQL` components:
-* the `Model` is responsible of the injection
-* the `View` displays the GUI
-
-| Coverage | Code | Mutation |
-|-:|-|:-:|
-| `Model` | [report](http://ron190.github.io/jsql-injection/model/target/site/jacoco/) | [report](http://ron190.github.io/jsql-injection/model/target/pit-reports/) |
-| `View` | [report](http://ron190.github.io/jsql-injection/view/target/site/jacoco/) | [report](http://ron190.github.io/jsql-injection/view/target/pit-reports/) |
-
-### 3rd party analysis
-
-External platforms are also triggered on commit and produce additional reports:
-* Sonar measures code complexity, duplication and code smell ([report](https://sonarcloud.io/project/overview?id=ron190%3Ajsql-injection))
-* Codecov displays code coverage graphically ([report](https://app.codecov.io/gh/ron190/jsql-injection))
-* Codacy processes additional quality rules ([report](https://app.codacy.com/gh/ron190/jsql-injection))
+Untriggered code means either it's useless or it does not run as expected.
 ___
 ### Integration tests
 
@@ -42,18 +28,31 @@ New releases are automatically uploaded to GitHub when all tests pass and when a
 
 The new version is then available to download, also 3rd party platforms like Kali Linux and Packetstorm pull the release.
 ___
-### Generated documentation
+### Generated docs
 
-Useful docs are auto-generated every time the code changes:
+The main `💉jSQL` components must operate properly during the tests:
+* the `Model` is responsible of the injection
+* the `View` displays the GUI
 
+Useful docs are auto-generated for both components every time the code changes:
+- Code coverage to identify code not tested
+- Mutation coverage to identify conditions corner cases
 - Javadoc describes all the classes and methods
-- Surefire report lists all unit tests including the execution time
+- Surefire report reviews unit tests with execution time
+- Failsafe report reviews integration tests with execution time
 - dependency report displays the available version updates
 
-| | Javadoc | Surefire | Dependencies |
-|-:|:-:|:-:|:-:|
-| `Model` | [doc](https://ron190.github.io/jsql-injection/model/target/site/apidocs/index.html) | [unit tests](https://ron190.github.io/jsql-injection/model/target/site/surefire-report.html) | [updates](https://ron190.github.io/jsql-injection/model/target/site/dependency-updates-report.html) |
-| `View` | [doc](https://ron190.github.io/jsql-injection/view/target/site/apidocs/index.html) | [unit tests](https://ron190.github.io/jsql-injection/view/target/site/surefire-report.html) | [updates](https://ron190.github.io/jsql-injection/view/target/site/dependency-updates-report.html) |
+| | Code<br>Coverage | Mutation<br>Coverage | Javadoc | Surefire | Failsafe | Dependencies |
+|-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| `Model` | [report](http://ron190.github.io/jsql-injection/model/target/site/jacoco/) | [report](http://ron190.github.io/jsql-injection/model/target/pit-reports/) | [doc](https://ron190.github.io/jsql-injection/model/target/site/apidocs/index.html) | [unit tests](https://ron190.github.io/jsql-injection/model/target/site/surefire-report.html) | [integration tests](https://ron190.github.io/jsql-injection/model/target/site/failsafe-report.html) | [updates](https://ron190.github.io/jsql-injection/model/target/site/dependency-updates-report.html) |
+| `View` | [report](http://ron190.github.io/jsql-injection/view/target/site/jacoco/) | [report](http://ron190.github.io/jsql-injection/view/target/pit-reports/) | [doc](https://ron190.github.io/jsql-injection/view/target/site/apidocs/index.html) | [unit tests](https://ron190.github.io/jsql-injection/view/target/site/surefire-report.html) | | [updates](https://ron190.github.io/jsql-injection/view/target/site/dependency-updates-report.html) |
+
+### 3rd party analysis
+
+External platforms are also triggered on commit and produce additional reports:
+* Sonar measures code complexity, duplication and code smell ([report](https://sonarcloud.io/project/overview?id=ron190%3Ajsql-injection))
+* Codecov displays code coverage graphically ([report](https://app.codecov.io/gh/ron190/jsql-injection))
+* Codacy processes additional quality rules ([report](https://app.codacy.com/gh/ron190/jsql-injection))
 ___
 ### Continuous integration
 
