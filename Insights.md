@@ -1,11 +1,11 @@
 Injecting a target implies several steps starting from checking the database engine until getting the schemas via dump optimization with syntax tricks and applying peculiar algorithm.
-___
-### Identify the database engine
+
+## Identify the database engine
 1. Fingerprint by error message: querying with any incorrect input to get specific error message from target's engine
 1. Fingerprint by incorrect `ORDER BY`: querying with wrong column name to get specific engine error message
 1. [Not implemented] Fingerprint by engine specific function: calling a method that works only on a given engine
-___
-### Identify the character insertion
+
+## Identify the character insertion
 Inputs into internal query can take various forms:
 * simple quotes: `... where id='{input}'`
 * integer: `... where id={input}`
@@ -17,12 +17,12 @@ In previous examples the corresponding prefix to match are:
 * `' {inject}  -- with end comment`
 * `1 {inject}`
 * `') {inject}  -- with end comment`
-___
-### Identify the strategies
-Query can take various forms which may or may not work, the goal is to find at least one strategy that works among `Time`, `Blind`, `Multibit`, `Error`, `Stacked` and `Normal`.
-___
 
-### Optimizations
+## Identify the strategies
+Query can take various forms which may or may not work, the goal is to find at least one strategy that works among `Time`, `Blind`, `Multibit`, `Error`, `Stacked` and `Normal`.
+
+
+## Optimizations
 * Query with `GROUP BY` to count rows: a single query gets database names with tables count, a single query gets table names with rows count
 * Apply `DISTINCT` on columns: prevents getting useless duplicated data
 * Failsafe `N0+1` syntax: sum interpreted by engine as `N1` avoids matching when URL with `N0+1` shows in the response
