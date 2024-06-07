@@ -15,8 +15,8 @@ character insertion layer                                    # input prefix
           ${limit}                                           # rows position
             ${limit.value}                                   # rows position index
 ```
-___
-### Structure — schema content — `${injection}`
+
+## Structure — schema content — `${injection}`
 * `Database`: get names with number of tables
 * `Tables`: get names with number of rows
 * `Columns`: get names
@@ -24,8 +24,8 @@ ___
   * `Field`: single column name, all fields are concatenated into `${fields}` with separator
   * `Field Separator`: added between fields to separate column values
 * `Metadata`: get engine info like version and current user
-___
-### Strategy — high level syntax
+
+## Strategy — high level syntax
 * `Normal`: apply union-based select
 * `Stacked`: apply stack select
 * `Error`: apply exception trigger that includes the result
@@ -35,8 +35,8 @@ ___
     * `Time`: trigger `Yes/No` page delay for given single char ASCII code bit
     * `Multibit`: get specific result for given single char ASCII code bits group
     * `Bit test` — `${test}`: return `true` when the bit of given ASCII code is `1`, else return `false`
-___
-### Configuration — other parts
+
+## Configuration — other parts
 * `Char Sliding Window` — `${window.char}`: set a substring of data
 * `Rows Sliding Window` — `${limit}`: set rows starting at specific position (see `LIMIT`)
 * `Limit start index` — `${limit.value}`: set `LIMIT` initial position, some engine starts at `0` and some at `1`
@@ -44,15 +44,15 @@ ___
 * `Calibrator` — `${calibrator}`: repeat given char for `Normal` capacity measure
 * `Failsafe`: set `Normal` index with `N0+1` form
 * `End comment`: set SQL comment to ignore internal query remaining parts
-___
-### Fingerprint — identify engine and character insertion
+
+## Fingerprint — identify engine and character insertion
 * `Order by`: set wrong column index to trigger specific engine error
 * `Order by error`: expected engine error when order by index is wrong
 * `String error`: expected SQL syntax error when query is incorrect
 * `Truthy`: list of predicate checked as true by engine
 * `Falsy`: list of predicate checked as false by engine
-___
-### File
+
+## File
 * `Privilege`: get current user's read permission
 * `Read`: get file content to read
 * `Write body`: set file content to write
