@@ -41,8 +41,21 @@ Every time the code changes and the tests on both components are running fine th
 
 | | Code<br>Coverage | Mutation<br>Coverage | Javadoc | Surefire | Failsafe | Dependencies |
 |-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| `Model` | [report](http://ron190.github.io/jsql-injection/model/target/site/jacoco/) | [report](http://ron190.github.io/jsql-injection/model/target/pit-reports/) | [doc](https://ron190.github.io/jsql-injection/model/target/site/apidocs/index.html) | [unit tests](https://ron190.github.io/jsql-injection/model/target/site/surefire-report.html) | [integration tests](https://ron190.github.io/jsql-injection/model/target/site/failsafe-report.html) | [updates](https://ron190.github.io/jsql-injection/model/target/site/dependency-updates-report.html) |
-| `View` | [report](http://ron190.github.io/jsql-injection/view/target/site/jacoco/) | [report](http://ron190.github.io/jsql-injection/view/target/pit-reports/) | [doc](https://ron190.github.io/jsql-injection/view/target/site/apidocs/index.html) | [unit tests](https://ron190.github.io/jsql-injection/view/target/site/surefire-report.html) | | [updates](https://ron190.github.io/jsql-injection/view/target/site/dependency-updates-report.html) |
+| `Model` | [`report`][model-coverage] | [`report`][model-mutation] | [`doc`][model-javadoc] | [`unit tests`][model-surefire] | [`integration tests`][model-failsafe] | [`updates`][model-updates] |
+| `View` | [`report`][view-coverage] | [`report`][view-mutation] | [`doc`][view-javadoc] | [`unit tests`][view-surefire] | | [`updates`][view-updates] |
+
+[model-coverage]: http://ron190.github.io/jsql-injection/model/target/site/jacoco/
+[model-mutation]: http://ron190.github.io/jsql-injection/model/target/pit-reports/
+[model-javadoc]: http://ron190.github.io/jsql-injection/model/target/site/apidocs/index.html
+[model-surefire]: https://ron190.github.io/jsql-injection/model/target/site/surefire-report.html
+[model-failsafe]: https://ron190.github.io/jsql-injection/model/target/site/failsafe-report.html
+[model-updates]: https://ron190.github.io/jsql-injection/model/target/site/dependency-updates-report.html
+
+[view-coverage]: http://ron190.github.io/jsql-injection/view/target/site/jacoco/
+[view-mutation]: http://ron190.github.io/jsql-injection/view/target/pit-reports/
+[view-javadoc]: http://ron190.github.io/jsql-injection/view/target/site/apidocs/index.html
+[view-surefire]: https://ron190.github.io/jsql-injection/view/target/site/surefire-report.html
+[view-updates]: https://ron190.github.io/jsql-injection/view/target/site/dependency-updates-report.html
 
 ### 3rd party documentation
 
