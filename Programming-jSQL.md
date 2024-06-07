@@ -28,19 +28,19 @@ New releases are automatically uploaded to GitHub when all tests pass and when a
 
 The new version is then available to download, also 3rd party platforms like Kali Linux and Packetstorm pull the release.
 ___
-### Generated docs
+### Generated documentation and metrics
 
-The main `💉jSQL` components must operate properly during the tests:
+The main `💉jSQL` components must operate properly during the tests before looking for improvements:
 * the `Model` is responsible of the injection
 * the `View` displays the GUI
 
-Useful docs are auto-generated for both components every time the code changes:
+So every time the code changes and when tests on both components are running fine then detailed docs are auto-generated:
 - Code coverage to identify code not tested
 - Mutation coverage to identify conditions corner cases
-- Javadoc describes all the classes and methods
-- Surefire report reviews unit tests with execution time
-- Failsafe report reviews integration tests with execution time
-- dependency report displays the available version updates
+- Javadoc describing all the classes and methods
+- Surefire report to review unit tests with execution time
+- Failsafe report to review integration tests with execution time
+- dependency report listing available version updates
 
 | | Code<br>Coverage | Mutation<br>Coverage | Javadoc | Surefire | Failsafe | Dependencies |
 |-:|:-:|:-:|:-:|:-:|:-:|:-:|
