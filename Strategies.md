@@ -8,8 +8,8 @@ The simplest strategy shows the rows directly in the source page, the most hazy 
 > Open a [discussion](https://github.com/ron190/jsql-injection/discussions) to share about additional strategies.
 
 The following pseudo-code describe the extraction methods from the simplest to the most convoluted.
-___
-1. ### Normal — `union [select]`
+
+## 1. Normal — `union [select]`
 Union-based is the standard strategy that extract the most chars with the least amount of queries.
 
 Response from the target contains directly the SQL result so the process is really fast.
@@ -18,16 +18,16 @@ select row then show row
 
 ↘️ ~100k chars in 1 request
 ```
-___
-2. ### Stacked — `; [select]`
+
+## 2. Stacked — `; [select]`
 Strategy is basically identical and as efficient as `Normal`, though `Stacked` feature is not proposed by all engines thus less frequently encountered.
 ```sh
 select row then show row
 
 ↘️ ~100k chars in 1 request
 ```
-___
-3. ### Error — `cast([select] as numeric)`
+
+## 3. Error — `cast([select] as numeric)`
 Database engines may contain buggy syntax processor which can be triggered by a specific forged SQL query. The result appears directly in a error message returned by the database however with a size reduced significantly.
 
 Error strategy gets the SQL results directly in the response so it's still really efficient, particularly useful when Normal strategy is not working.
@@ -36,8 +36,8 @@ select row then show row in internal error message
 
 ↘️ ~100 chars in 1 request
 ```
-___
-4. ### Blind — `and [select]=true`
+
+## 4. Blind — `and [select]=true`
 For various reasons you may not get the result directly in the response, nevertheless target can show a specific given text for a specific query.
 
 It means you can query the database to get an exact response like `Yes` or `No` depending on the text in the response.
@@ -56,8 +56,8 @@ else 🔴 show page B
 ↘️ Nth bit of ascii(X in row) from 1 to 7 
 ➡️ pages:🟢;🟢;🔴;🔴;🔴;🔴;🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:'a' in 7 requests
 ```
-___
-5. ### Time — `and if([select], sleep())`
+
+## 5. Time — `and if([select], sleep())`
 Last is when the target does not even return anything in the page, no SQL result, no specific text related to the query.
 
 With Time the criteria allowing to query the database for `Yes` and `No` is the delay required by the target to load.
@@ -71,8 +71,8 @@ else 🔴 do-nothing
 ↘️ Nth bit of ascii(X in row) from 1 to 7 
 ➡️ pages:🟢;🟢;🔴;🔴;🔴;🔴;🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:'a' in 7 requests
 ```
-___
-6. ### Multibit — `and id=[select]`
+
+## 6. Multibit — `and id=[select]`
 Binary representation of chars can be processed more efficiently than Blind if you can get groups of bits, yet the target requires a set of 7 distinct responses to match any of the possible groups of `Yes` and `No` combination.
 
 Best analogy is when you query a target by id and you get distinct content for every id (eg. `?id=1`, `?id=2`, etc).
@@ -86,14 +86,13 @@ else if Nth bit-group of char X in row is 111 then 🟢🟢🟢 show page G
 ↘️ Nth bits-group of ascii(X in row) from 1 to 3 
 ➡️ pages:🔴🔴🟢;🟢🔴🔴;🔴🔴🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:'a' in 3 requests
 ```
-___
-7. ### Other strategies (not implemented yet)
+
+## Other strategies (not implemented yet)
 * DNS
 * Position
 * Duality
-___
 
-### Summary
+## Summary
 
 ||Speed|Read<br>bit(s)|Page<br>Diff|Show<br>rows|Show on<br>`INSERT`|Show on<br>`UPDATE`
 |-:|:-:|:-:|:-:|:-:|:-:|:-:|
