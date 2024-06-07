@@ -1,4 +1,4 @@
-### 🔗 [Taskboard](https://github.com/ron190/jsql-injection/projects)
+## 🔗 [Taskboard](https://github.com/ron190/jsql-injection/projects)
 ```
 - Strategy Multibit expanded to 2 and 4 bits
 - New manager: create auth token for Basic, Digest, Negotiate, NTLM
@@ -11,15 +11,13 @@
 - Replace Docker with Kubernetes
 - Database fingerprinting: Boolean single query
 ```
-
-### In progress
+## In progress
 ```
 - Implement DNS/HTTP out-of-band algorithm
 - Inject each Cookie parameters
 - Rows custom load
 ```
-
-### Since latest release
+## Since latest release
 ```
 - Testing Oracle DNS/HTTP out-of-band
 - Testing PostgreSQL DNS out-of-band
