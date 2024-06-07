@@ -18,7 +18,8 @@ Integration testing checks that the components interact properly and validate th
 
 The following components must properly communicate during integration tests:
 
-* the injection `Model` runs with `JUnit` testing framework
+* the `View` displays the GUI and interact with `Model`
+* the injection `Model` runs with `JUnit` testing framework and calls `Spring` APIs
 * the `Spring` Web server API and pages are connected to the databases
 * the databases are `in-memory` and on `🐳 Docker`
 ___
@@ -30,11 +31,7 @@ The new version is then available to download, also 3rd party platforms like Kal
 ___
 ### Generated documentation and metrics
 
-The main `💉jSQL` components must operate properly during the tests before looking for improvements:
-* the `Model` is responsible of the injection
-* the `View` displays the GUI
-
-So every time the code changes and when tests on both components are running fine then detailed docs are auto-generated:
+Every time the code changes and the tests on both components are running fine then docs are auto-generated:
 - Code coverage to identify code not tested
 - Mutation coverage to identify conditions corner cases
 - Javadoc describing all the classes and methods
@@ -47,7 +44,7 @@ So every time the code changes and when tests on both components are running fin
 | `Model` | [report](http://ron190.github.io/jsql-injection/model/target/site/jacoco/) | [report](http://ron190.github.io/jsql-injection/model/target/pit-reports/) | [doc](https://ron190.github.io/jsql-injection/model/target/site/apidocs/index.html) | [unit tests](https://ron190.github.io/jsql-injection/model/target/site/surefire-report.html) | [integration tests](https://ron190.github.io/jsql-injection/model/target/site/failsafe-report.html) | [updates](https://ron190.github.io/jsql-injection/model/target/site/dependency-updates-report.html) |
 | `View` | [report](http://ron190.github.io/jsql-injection/view/target/site/jacoco/) | [report](http://ron190.github.io/jsql-injection/view/target/pit-reports/) | [doc](https://ron190.github.io/jsql-injection/view/target/site/apidocs/index.html) | [unit tests](https://ron190.github.io/jsql-injection/view/target/site/surefire-report.html) | | [updates](https://ron190.github.io/jsql-injection/view/target/site/dependency-updates-report.html) |
 
-### 3rd party analysis
+### 3rd party
 
 External platforms are also triggered on commit and produce additional reports:
 * Sonar measures code complexity, duplication and code smell ([report](https://sonarcloud.io/project/overview?id=ron190%3Ajsql-injection))
