@@ -3,16 +3,16 @@
 1. Unit tests run and process stops if any failure is detected
 1. Then integration tests run, and process also stops if any test fails
 1. Finally a new version is released if all tests pass
-___
-### Unit tests
+
+## Unit tests
 
 Unit testing ensures that lines of code produce the expected result, it warns you when you break something while adding new code.
 
 You run unit tests without any external resource, no database, no API, and you can inspect the lines of code that have been triggered during the tests by using the code coverage reports.
 
 Untriggered code means either it's useless or it does not run as expected.
-___
-### Integration tests
+
+## Integration tests
 
 Integration testing checks that the components interact properly and validate that they access the expected external resources.
 
@@ -22,14 +22,14 @@ The following components must properly communicate during integration tests:
 * the injection `Model` runs with `JUnit` testing framework and calls `Spring` APIs
 * the `Spring` Web server API and pages are connected to the databases
 * the databases are `in-memory` and on `🐳 Docker`
-___
-### Release
+
+## Release
 
 New releases are automatically uploaded to GitHub when all tests pass and when an administrator approves the release.
 
 The new version is then available to download, also 3rd party platforms like Kali Linux and Packetstorm pull the release.
-___
-### Generated documentation and metrics
+
+## Generated documentation and metrics
 
 Every time the code changes and the tests on both components are running fine then docs are auto-generated:
 - Code coverage to identify code not tested
@@ -50,8 +50,8 @@ External platforms are also triggered on commit and produce additional reports:
 * Sonar measures code complexity, duplication and code smell ([report](https://sonarcloud.io/project/overview?id=ron190%3Ajsql-injection))
 * Codecov displays code coverage graphically ([report](https://app.codecov.io/gh/ron190/jsql-injection))
 * Codacy processes additional quality rules ([report](https://app.codacy.com/gh/ron190/jsql-injection))
-___
-### Continuous integration
+
+## Continuous integration
 
 Running unit tests, running integration tests and releasing a new version is processed during CI/CD.
 
@@ -60,8 +60,8 @@ Libraries used for testing are [Spring](https://spring.io), [Spock](http://spock
 Non regression tests run databases in-memory and on `🐳 Docker` and the GUI is tested on `VNC` screen with `GitHub Actions`.
 
 Quality checks are then processed and stored on code quality platforms like `Sonarcloud`, `Codecov`, `Codacy` and `Snyk`.
-___
-### Architecture
+
+## Architecture
 The following diagram shows the global `💉jSQL` architecture, it describes the components that run on `GitHub Actions` during the CI/CD process:
 ```mermaid
 graph
