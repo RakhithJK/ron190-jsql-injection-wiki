@@ -31,9 +31,9 @@ character insertion layer                                    # input prefix
 * `Error`: apply exception trigger that includes the result
 * `Boolean` — bitwise strategies
     * `Mode` — `${boolean.mode}`: use `AND/OR` depending on the initial query state (eg. `where 1=1 AND`, `where 1=0 OR`)
-    * `Blind`: trigger `Yes/No` response for given single char ASCII code bit
-    * `Time`: trigger `Yes/No` page delay for given single char ASCII code bit
-    * `Multibit`: get specific result for given single char ASCII code bits group
+    * `Blind`: get result `Yes/No` for given bit from ASCII code of a single char
+    * `Time`: get delay `Yes/No` for given bit from ASCII code of a single char
+    * `Multibit`: get specific result for given bits from ASCII code of a single char
     * `Bit test` — `${test}`: return `true` when the bit of given ASCII code is `1`, else return `false`
 
 ## Configuration — other parts
