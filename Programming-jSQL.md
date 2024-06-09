@@ -41,8 +41,8 @@ Every time the code changes and the tests on both components are running fine th
 
 | | Code<br>Coverage | Mutation<br>Coverage | Javadoc | Surefire | Failsafe | Dependencies |
 |-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| `Model` | [`report`][model-coverage] | [`report`][model-mutation] | [`doc`][model-javadoc] | [`unit tests`][model-surefire] | [`integration tests`][model-failsafe] | [`updates`][model-updates] |
-| `View` | [`report`][view-coverage] | [`report`][view-mutation] | [`doc`][view-javadoc] | [`unit tests`][view-surefire] | | [`updates`][view-updates] |
+| `Model` | [report][model-coverage] | [report][model-mutation] | [doc][model-javadoc] | [unit tests][model-surefire] | [integration tests][model-failsafe] | [updates][model-updates] |
+| `View` | [report][view-coverage] | [report][view-mutation] | [doc][view-javadoc] | [unit tests][view-surefire] | | [updates][view-updates] |
 
 [model-coverage]: http://ron190.github.io/jsql-injection/model/target/site/jacoco/
 [model-mutation]: http://ron190.github.io/jsql-injection/model/target/pit-reports/
