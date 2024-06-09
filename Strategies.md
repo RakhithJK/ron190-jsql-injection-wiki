@@ -88,9 +88,9 @@ else if Nth bit-group of char X in row is 111 then 🟢🟢🟢 show page G
 ```
 
 ## Other strategies (not implemented yet)
-* DNS
-* Position
-* Duality
+* DNS: mount a DNS server then inject HTTP calls to this server and get results in subdomain
+* Position: get `Boolean` result from a limited chars map, reducing queries from 7 to 3
+* Duality: combine `Time` to `Boolean` to extract 2 bits
 
 ## Summary
 
