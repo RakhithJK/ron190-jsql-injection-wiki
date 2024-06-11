@@ -1,4 +1,4 @@
-`💉jSQL` runs on 28k lines of code that can break when code is added therefore it requires tests to prevent regressions.
+`💉jSQL` runs on 28k lines of code that can break anytime when code is added therefore it requires tests to prevent regressions.
 
 1. Unit tests run and process stops if any failure is detected
 1. Then integration tests run, and process also stops if any test fails
@@ -16,63 +16,49 @@ Untriggered code means either it's useless or it does not run as expected.
 
 Integration testing checks that the components interact properly and validate that they access the expected external resources.
 
-The following components must properly communicate during integration tests:
+The following components must properly communicate during the integration tests on :octocat:`GitHub Actions`:
 
-* the `View` displays the GUI and interact with `Model`
+* the `View` displays the GUI, interacts with `Model` and runs on `VNC` screen
 * the injection `Model` runs with `JUnit` testing framework and calls `Spring` APIs
-* the `Spring` Web server API and pages are connected to the databases
-* the databases are `in-memory` and on `🐳 Docker`
+* the `Spring` Web server and vulnerable APIs and pages are connected to the databases
+* the databases are `in-memory` and on `🐳 Docker`, open to injection
 
 ## Release
 
 New releases are automatically uploaded to GitHub when all tests pass and when an administrator approves the release.
 
-The new version is then available to download, also 3rd party platforms like Kali Linux and Packetstorm pull the release.
+The new version is then available to download, also 3rd party platforms like Kali Linux and Packetstorm are pulling the release to share the info on their site.
 
-## Generated documentation and metrics
+## Generated documentation — Open `💉jSQL` [Maven site](https://ron190.github.io/jsql-injection/site/index.html)
 
-Every time the code changes and the tests on both components are running fine then docs are auto-generated:
+Every time the code changes and the tests on both components are running fine then the Maven docs and metrics are auto-generated and published on GitHub:
+- Javadoc describing classes and methods
+- Surefire and Failsafe reports to review unit tests and integration tests with execution time
+- dependency report listing available version updates, and more
+
+> [!NOTE]
+> Open [Maven site](https://ron190.github.io/jsql-injection/site/index.html) for detailed metrics describing the internal modules `Model` and `View`.
+
+### Additional docs
 - Code coverage to identify code not tested
 - Mutation coverage to identify conditions corner cases
-- Javadoc describing all the classes and methods
-- Surefire report to review unit tests with execution time
-- Failsafe report to review integration tests with execution time
-- dependency report listing available version updates
 
-| | Code<br>Coverage | Mutation<br>Coverage | Javadoc | Surefire | Failsafe | Dependencies |
-|-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| `Model` | [report][model-coverage] | [report][model-mutation] | [doc][model-javadoc] | [unit tests][model-surefire] | [integration tests][model-failsafe] | [updates][model-updates] |
-| `View` | [report][view-coverage] | [report][view-mutation] | [doc][view-javadoc] | [unit tests][view-surefire] | | [updates][view-updates] |
+| | Code<br>Coverage | Mutation<br>Coverage |
+|-:|:-:|:-:|
+| `Model` | [report][model-coverage] | [report][model-mutation] |
+| `View` | [report][view-coverage] | [report][view-mutation] |
 
 [model-coverage]: http://ron190.github.io/jsql-injection/model/target/site/jacoco/
 [model-mutation]: http://ron190.github.io/jsql-injection/model/target/pit-reports/
-[model-javadoc]: http://ron190.github.io/jsql-injection/model/target/site/apidocs/index.html
-[model-surefire]: https://ron190.github.io/jsql-injection/model/target/site/surefire-report.html
-[model-failsafe]: https://ron190.github.io/jsql-injection/model/target/site/failsafe-report.html
-[model-updates]: https://ron190.github.io/jsql-injection/model/target/site/dependency-updates-report.html
 
 [view-coverage]: http://ron190.github.io/jsql-injection/view/target/site/jacoco/
 [view-mutation]: http://ron190.github.io/jsql-injection/view/target/pit-reports/
-[view-javadoc]: http://ron190.github.io/jsql-injection/view/target/site/apidocs/index.html
-[view-surefire]: https://ron190.github.io/jsql-injection/view/target/site/surefire-report.html
-[view-updates]: https://ron190.github.io/jsql-injection/view/target/site/dependency-updates-report.html
 
 ### 3rd party documentation
-
 External platforms are also triggered on commit and produce additional reports:
-* Sonar measures code complexity, duplication and code smell ([report](https://sonarcloud.io/project/overview?id=ron190%3Ajsql-injection))
-* Codecov displays code coverage graphically ([report](https://app.codecov.io/gh/ron190/jsql-injection))
-* Codacy processes additional quality rules ([report](https://app.codacy.com/gh/ron190/jsql-injection))
-
-## Continuous integration
-
-Running unit tests, running integration tests and releasing a new version is processed during CI/CD.
-
-Libraries used for testing are [Spring](https://spring.io), [Spock](http://spockframework.org) and [Hibernate](https://hibernate.org), and :octocat:`GitHub Actions` is the cloud platform that runs the entire process.
-
-Non regression tests run databases in-memory and on `🐳 Docker` and the GUI is tested on `VNC` screen with `GitHub Actions`.
-
-Quality checks are then processed and stored on code quality platforms like `Sonarcloud`, `Codecov`, `Codacy` and `Snyk`.
+* [Sonar report](https://sonarcloud.io/project/overview?id=ron190%3Ajsql-injection) measures code complexity, duplication and code smell
+* [Codecov report](https://app.codecov.io/gh/ron190/jsql-injection) displays code coverage graphically 
+* [Codacy report](https://app.codacy.com/gh/ron190/jsql-injection) processes additional quality rules
 
 ## Architecture
 The following diagram shows the global `💉jSQL` architecture, it describes the components that run on `GitHub Actions` during the CI/CD process:
