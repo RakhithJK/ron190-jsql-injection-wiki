@@ -29,12 +29,12 @@ New releases are automatically uploaded to GitHub when all tests pass and when a
 
 The new version is then available to download, also 3rd party platforms like Kali Linux and Packetstorm are pulling the release to share the info on their site.
 
-## Generated documentation — Open `💉jSQL` [Maven site](https://ron190.github.io/jsql-injection/site/index.html)
+## Generated documentation — [Maven site](https://ron190.github.io/jsql-injection/site/index.html)
 
-Every time the code changes and the tests on both components are running fine then the Maven docs and metrics are auto-generated and published on GitHub:
+Every time the code changes and the tests run fine then the Maven docs and metrics are auto-generated and published on GitHub:
 - Javadoc describing classes and methods
 - Surefire and Failsafe reports to review unit tests and integration tests with execution time
-- dependency report listing available version updates, and more
+- dependency report listing available version updates, and much more
 
 > [!NOTE]
 > Open [Maven site](https://ron190.github.io/jsql-injection/site/index.html) for detailed metrics describing the internal modules `Model` and `View`.
