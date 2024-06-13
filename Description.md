@@ -1,4 +1,4 @@
-Tabs located on top are the main features applicable mostly on the target you set in the address bar.
+Most main utils applies on the target you set in the address bar.
 
 Other utils like `Brute force` and `Encoding` do not require any target.
 
