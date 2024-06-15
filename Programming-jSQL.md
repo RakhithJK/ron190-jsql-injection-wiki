@@ -39,21 +39,6 @@ Every time the code changes and the tests run fine then the Maven docs and metri
 > [!NOTE]
 > Open [Maven site](https://ron190.github.io/jsql-injection/site/index.html) for detailed metrics describing the internal modules `Model` and `View`.
 
-### Additional docs
-- Code coverage to identify code not tested
-- Mutation coverage to identify conditions corner cases
-
-| | Code<br>Coverage | Mutation<br>Coverage |
-|-:|:-:|:-:|
-| `Model` | [report][model-coverage] | [report][model-mutation] |
-| `View` | [report][view-coverage] | [report][view-mutation] |
-
-[model-coverage]: https://ron190.github.io/jsql-injection/site/model/jacoco/
-[model-mutation]: https://ron190.github.io/jsql-injection/site/model/pit-reports/
-
-[view-coverage]: https://ron190.github.io/jsql-injection/site/view/jacoco/
-[view-mutation]: https://ron190.github.io/jsql-injection/site/view/pit-reports/
-
 ### 3rd party documentation
 External platforms are also triggered on commit and produce additional reports:
 * [Sonar report](https://sonarcloud.io/project/overview?id=ron190%3Ajsql-injection) measures code complexity, duplication and code smell
