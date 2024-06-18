@@ -24,7 +24,7 @@ Param: value
 ## Cookie
 ```python
 http://localhost:8080/path/endpoint
-headers> Cookie: target=🎯&param=value
+headers> Cookie: target=🎯; param=value
 ```
 ## JSON
 ```python
