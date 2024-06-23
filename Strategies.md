@@ -91,6 +91,7 @@ else if Nth bit-group of char X in row is 111 then 🟢🟢🟢 show page G
 * DNS: mount a DNS server, inject target with calls to the DNS server subdomain then get result from DNS logs
 * Position: get `Boolean` result from a limited chars map, reducing from 7 to 3 queries
 * Duality: combine `Time` with `Boolean` to extract 2 bits directly
+* Ascii: convert each char to ASCII code and open matching page id similarly to `Multibit`
 
 ## Summary
 
