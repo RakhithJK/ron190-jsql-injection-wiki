@@ -21,7 +21,7 @@ The following components must properly communicate during the integration tests 
 * the `View` displays the GUI, interacts with `Model` and runs on `VNC` screen
 * the injection `Model` runs with `JUnit` testing framework and calls `Spring` APIs
 * the `Spring` Web server and vulnerable APIs and pages are connected to the databases
-* the databases are `in-memory` and on `🐳 Docker`, open to injection
+* the databases are `in-memory` and on `🐳 Docker`, all available for injection
 
 ## Release
 
