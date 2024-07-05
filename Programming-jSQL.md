@@ -60,9 +60,9 @@ subgraph Spring
 end
 subgraph Memory
     memory-other[("
+        Derby Mckoi
         SQLite H2
         HSQLDB
-        Derby
     ")]   
 end
 subgraph Docker
@@ -77,8 +77,9 @@ subgraph Docker2 [Docker]
     docker-other[("
         SQL Server
         PostgreSQL 
-        Neo4j Db2
-        Cubrid
+        Mimer Neo4j
+        Cubrid Db2
+        Firebird
     ")]   
 end
 gui -. "call" .-> shell
