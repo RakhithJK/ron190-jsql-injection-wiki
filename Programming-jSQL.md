@@ -75,11 +75,11 @@ subgraph Docker
 end
 subgraph Docker2 [Docker]
     docker-other[("
-        SQL Server
-        PostgreSQL 
-        Mimer Neo4j
-        Cubrid Db2
-        Firebird
+        Cubrid
+        Informix
+        SqlServer Db2
+        Postgres Mimer
+        Firebird Neo4j
     ")]   
 end
 gui -. "call" .-> shell
