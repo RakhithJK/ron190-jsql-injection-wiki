@@ -18,7 +18,6 @@
 ### InterSystems-IRIS
 ### MaxDB
 ### Mckoi
-### MemSQL
 ### MimerSQL
 ### MonetDB
 ### MySQL

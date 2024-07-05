@@ -1,6 +1,6 @@
 `0.84` Upgrade to `☕ Java 11`, compatible up to `☕ Java 17`
 
-`0.83` Modes `Zip` and `Dios`, Insertion char and database fingerprinting, 33 dbs including `Altibase` `C-treeACE` `Exasol` `FrontBase` `InterSystems-IRIS` `MemSQL` `MimerSQL` `MonetDB` `Netezza` and `Presto`
+`0.83` Modes `Zip` and `Dios`, Insertion char and database fingerprinting, 33 dbs including `Altibase` `C-treeACE` `Exasol` `FrontBase` `InterSystems-IRIS` `MimerSQL` `MonetDB` `Netezza` and `Presto`
 
 `0.82` Tampering options, Refactoring for cloud and multi-threading
 
