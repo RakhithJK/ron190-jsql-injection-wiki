@@ -76,7 +76,8 @@ end
 subgraph Docker2 [Docker]
     docker-other[("
         Cubrid
-        Informix
+        Vertica
+        Informix Sybase
         SqlServer Db2
         Postgres Mimer
         Firebird Neo4j
