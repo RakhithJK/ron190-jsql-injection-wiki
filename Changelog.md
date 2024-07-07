@@ -4,7 +4,7 @@
 
 `0.82` Tampering options, Refactoring for cloud and multi-threading
 
-`0.81` Test all parameters including `JSON`, Parse forms and `CSRF` tokens, 23 dbs including `CockroachDB` `Mckoi` `Neo4j` `NuoDB` `Hana` and `Vertica`, Translation complete: Russian, Chinese
+`0.81` Test all parameters including `JSON`, Parse forms and `CSRF` tokens, 22 dbs including `Mckoi` `Neo4j` `NuoDB` `Hana` and `Vertica`, Translation complete: Russian, Chinese
 
 `0.79` `Error` Strategies for `MySQL` and `PostgreSQL` compatible with `ORDER/GROUP BY`, Wider range of Char insertion including multi-byte `%bf`
 

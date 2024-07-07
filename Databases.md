@@ -3,7 +3,6 @@
 ### Access
 ### Altibase
 ### C-treeACE
-### CockroachDB
 ### CUBRID
 ### DB2
 ### Derby
