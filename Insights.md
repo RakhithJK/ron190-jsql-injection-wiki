@@ -5,7 +5,7 @@ Injecting a target implies several steps starting from checking the database eng
 ## Database engine
 1. Fingerprint by error message: querying with any incorrect input to get specific error message from target's engine
 1. Fingerprint by incorrect `ORDER BY`: querying with wrong column name to get specific engine error message
-1. [Not implemented] Fingerprint by engine specific function: calling a method that works only on a given engine
+1. Fingerprint by engine specific function: calling a method that works only on a given engine
 
 ## Character insertion
 Inputs into internal query can take various forms:
