@@ -1,14 +1,9 @@
-Injecting a target implies several steps starting from checking the database engine until getting the schemas via dump optimization with syntax tricks and applying peculiar algorithm.
+Injecting a target implies several steps starting from getting character insertion, then checking the database engine, until getting the schemas via dump optimization with syntax tricks and sometimes applying peculiar algorithm.
 
 # Identification
 
-## Database vendor
-1. Fingerprint by error message: query with any incorrect input to get specific error message from target's engine
-1. Fingerprint by incorrect `ORDER BY`: query with wrong column name to get specific engine error message
-1. Fingerprint by engine specific function: call a method that works only on a given engine
-
 ## Character insertion
-Inputs into internal query can take various forms:
+Input to internal query can take various forms but its identification is required even before knowing the database vendor:
 * simple quotes: `... where id='{input}'`
 * integer: `... where id={input}`
 * parenthesis: `... where id=('{input}')`
@@ -17,8 +12,13 @@ Consequently the injection prefix must properly match the internal query before 
 
 In previous examples the corresponding prefix to match are:
 * `' {inject}  -- with end comment`
-* `1 {inject}`
+* `1 {inject}  -- optional end comment`
 * `') {inject}  -- with end comment`
+
+## Database vendor
+1. Fingerprint by error message: query with any incorrect input to get specific error message from target's engine
+1. Fingerprint by incorrect `ORDER BY`: query with wrong column name to get specific engine error message
+1. Fingerprint by engine specific function: call a method that works only on a given engine
 
 ## Strategies
 Query can take various forms which may or may not work, the goal is to find at least one strategy that works among `Time`, `Blind`, `Multibit`, `Error`, `Stacked` and `Normal`.
