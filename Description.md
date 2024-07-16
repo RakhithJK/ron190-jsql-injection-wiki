@@ -43,7 +43,7 @@ Often username and password are required and can be set on the left. To retrieve
 ## `Upload` — injection
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/e3f1c7ac-1c32-422c-9abd-b7daf85b0030)
 
-A target running a PHP server is also capable of creating a upload shell.
+A target running a PHP server possibly can also create a upload shell.
 
 Choose the shell location on the left when injection is valid, then select a file in your system to start upload.
 
