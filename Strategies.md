@@ -58,7 +58,7 @@ else 🔴 show page B
 ```
 
 ## 5. Time — `and if([select], sleep())`
-Last is when the target does not even return anything in the page, no SQL result, no specific text related to the query.
+Here is when the target does not even return anything in the page, no SQL result, no specific text related to the query.
 
 With Time the criteria allowing to query the database for `Yes` and `No` is the delay required by the target to load.
 
