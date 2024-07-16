@@ -6,7 +6,7 @@ Here is the TL;DR description:
 - Multiple injection strategies : `Normal`, `Stacked`, `Error`, `Multibit`, `Blind` and `Time`
 - Parallel bitwise Boolean Blind and Time strategies
 - Various injection processes : `Default`, `Zip`, `Dios`
-- Database fingerprint : Basic error, Order By error, Boolean single query
+- Database fingerprint : Basic error, Order By error, Blind vendor specific query
 - Script sandbox for `SQL` and `tampering`
 - Inject multiple targets
 - Read and write files using injection
