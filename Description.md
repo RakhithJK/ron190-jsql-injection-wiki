@@ -45,7 +45,7 @@ Often username and password are required and can be set on the left. To retrieve
 
 A target running a PHP server possibly can also create a upload shell.
 
-Choose the shell location on the left when injection is valid, then select a file in your system to start upload.
+Choose the shell location on the left when injection is valid, then select a file in your system to start the upload.
 
 ## `Brute force` — processing
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/5c0ca88e-ba20-4087-bfb3-68e311a9f84a)
