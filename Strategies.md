@@ -10,7 +10,7 @@ The simplest strategy shows the rows directly in the source page, the worst stra
 The following pseudo-code describe the extraction methods from the simplest to the most convoluted.
 
 ## 1. Normal — `union [select]`
-Union-based is the standard strategy that extract the most chars with the least amount of queries.
+Union-based is the standard strategy that extracts the most chars with the least amount of queries.
 
 Response from the target contains directly the SQL result so the process is really fast.
 ```sh
