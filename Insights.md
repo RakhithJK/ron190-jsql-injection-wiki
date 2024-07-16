@@ -10,10 +10,10 @@ Input to internal query can take various forms but its identification is require
 
 Consequently the injection prefix must properly match the internal query before proceeding to request any schema. A Boolean check is set to reliably detect the correct form.
 
-In previous examples the corresponding prefix to match are:
-* `' {inject}  -- with end comment`
-* `1 {inject}  -- optional end comment`
-* `') {inject}  -- with end comment`
+In previous examples the respective `{input}` prefix are:
+* `' {inject}  -- with end comment disabling remaining '`
+* `1 {inject}  -- optional end comment, nothing to disable`
+* `') {inject}  -- with end comment disabling remaining ')`
 
 ## Database vendor
 1. Fingerprint by error message: query with any incorrect input to get specific error message from target's engine
