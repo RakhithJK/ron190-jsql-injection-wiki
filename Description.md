@@ -1,6 +1,4 @@
-Most main utils applies on the target you set in the address bar.
-
-Other utils like `Brute force` and `Encoding` do not require any target.
+Most utils applies on the target you set in the address bar, other utils like `Brute force` and `Encoding` do not require any target.
 
 ## `Database` — injection
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/7d103705-7ac9-4f93-ba42-aa31032a4658)
