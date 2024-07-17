@@ -16,9 +16,12 @@ In previous examples the respective `{input}` prefix are:
 * `') {inject}  -- with end comment disabling remaining ')`
 
 ## Database vendor
+Each database engine uses its own SQL syntax making the injection process unreliable without first identifying the vendor. For this purpose several techniques will reveal the engine during the identification.
 1. Fingerprint by error message: query with any incorrect input to get specific error message from target's engine
 1. Fingerprint by incorrect `ORDER BY`: query with wrong column name to get specific engine error message
 1. Fingerprint by engine specific function: call a method that works only on a given engine
+> [!NOTE]
+> Open a [discussion](https://github.com/ron190/jsql-injection/discussions) to share about other techniques you know.
 
 ## Strategies
 Query can take various forms which may or may not work, the goal is to find at least one strategy that works among `Time`, `Blind`, `Multibit`, `Error`, `Stacked` and `Normal`.
