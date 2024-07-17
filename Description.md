@@ -38,7 +38,7 @@ Start injection on target then choose the shell location on the left, a console 
 
 Similarly to `Web shell` but for SQL queries.
 
-Often username and password are required and can be set on the left. To retrieve such credentials just use tab `Read file` to open any file containing the hard-coded credentials.
+Username and password are usually required and can be set on the left. To retrieve such credentials just use tab `Read file` to open any file containing the hard-coded credentials (eg. mydb.php).
 
 ## `Upload` — injection
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/e3f1c7ac-1c32-422c-9abd-b7daf85b0030)
