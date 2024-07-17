@@ -1,3 +1,8 @@
+> [!NOTE]
+> jSQL is opened to programmers, contact me directly or open a PR on GitHub.
+>
+> In the meantime you can review a list of features to implement on [Projects](https://github.com/ron190/jsql-injection/projects) page.
+
 `💉jSQL` runs on 28k lines of code that can break anytime when code is added therefore it requires tests to prevent regressions.
 
 1. Unit tests run and process stops if any failure is detected
