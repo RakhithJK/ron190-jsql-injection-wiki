@@ -49,11 +49,11 @@ char:'a' ➡️ ascii:97 ➡️ bin:1100001
 
 You can thus query the entire result bit-by-bit and char-by-char, even when the target does not return anything directly. However it's significantly slower than `Normal` or `Error`.
 ```sh
-if Nth bit of char X in row is 1
+if Nth bit of char X in the row is 1
 then 🟢 show page A
 else 🔴 show page B
 
-↘️ Nth bit of ascii(X in row) from 1 to 7 
+↘️ Nth bit of ascii(X in the row) from 1 to 7 is 🟢 or 🔴 ?
 ➡️ pages:🟢;🟢;🔴;🔴;🔴;🔴;🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:'a' in 7 requests
 ```
 
@@ -64,11 +64,11 @@ With Time the criteria allowing to query the database for `Yes` and `No` is the 
 
 Like Blind the entire result is built bit-by-bit. It's also even slower than `Blind` and depends strongly on the network quality and on target reliability, consequently you may get corrupted chars as the loading time is not strictly reliable.
 ```sh
-if Nth bit of char X in row is 1
+if Nth bit of char X in the row is 1
 then 🟢 sleep 5s
 else 🔴 do-nothing
 
-↘️ Nth bit of ascii(X in row) from 1 to 7 
+↘️ Nth bit of ascii(X in the row) from 1 to 7 is 🟢 or 🔴 ?
 ➡️ pages:🟢;🟢;🔴;🔴;🔴;🔴;🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:'a' in 7 requests
 ```
 
