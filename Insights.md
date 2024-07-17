@@ -3,7 +3,7 @@ Injecting a target implies several steps starting from getting character inserti
 # Identification
 
 ## Character insertion
-Input to internal query can take various forms but its identification is required even before knowing the database vendor:
+Input to internal query can take various forms but its identification is required even before knowing the database vendor :
 * simple quotes: `... where id='{input}'`
 * integer: `... where id={input}`
 * parenthesis: `... where id=('{input}')`
