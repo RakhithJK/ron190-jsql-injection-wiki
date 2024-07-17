@@ -31,7 +31,7 @@ Access to a shell grants system execution on target, provided however that:
 * shell is accessible via the webserver
 * shell is interpreted by the PHP server
 
-Start injection on target then choose the shell location on the left, a console opens on the right, enter system commands to be run on target.
+Start injection on target then choose the shell location on the left, a console opens on the right where you enter system commands to run on remote system.
 
 ## `SQL shell` — injection
 ![image](https://github.com/ron190/jsql-injection/assets/1971480/5f5aa3df-6d70-4c9b-a4a9-42320670b75e)
