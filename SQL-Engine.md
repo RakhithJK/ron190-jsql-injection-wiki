@@ -5,7 +5,7 @@ Any SQL part is defined by a unique `${tag}` and all tags are replaced by its co
 The entire template is roughly like the following:
 ```bash
 character insertion layer                                    # input prefix
-  ${indices}:Normal or ${boolean.mode} & ${test}:Time+Blind  # strategy layer
+  ${indices}:Normal or ${binary.mode} & ${test}:Time+Blind  # strategy layer
     ${window}                                                # chars substring
       ${window.char}:Multibit+Bittest & ${bit}               # chars position index
         ${injection}:all                                     # main select
@@ -46,8 +46,8 @@ character insertion layer                                    # input prefix
 * `Normal`: apply union-based select
 * `Stacked`: apply stack select
 * `Error`: apply exception trigger that includes the result
-* `Boolean` — bitwise strategies
-    * `Mode` — `${boolean.mode}`: use `AND/OR` depending on the initial query state (eg. `where 1=1 AND`, `where 1=0 OR`)
+* `Binary` — bitwise strategies
+    * `Mode` — `${binary.mode}`: use `AND/OR` depending on the initial query state (eg. `where 1=1 AND`, `where 1=0 OR`)
     * `Blind`: get result `Yes/No` for given bit from ASCII code of a single char
     * `Time`: get delay `Yes/No` for given bit from ASCII code of a single char
     * `Multibit`: get specific result for given bits from ASCII code of a single char
