@@ -1,6 +1,6 @@
 1. [[Home]]<br>
 1. [[Features|Features#]]<br>
-    * [[Description|Description#]]<br>
+1. [[General|General#]]<br>
 1. [[Strategies|Strategies#]]<br>
 1. [[Insights|Insights#]]<br>
 1. [[SQL Engine|SQL Engine#]]<br>
