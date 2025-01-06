@@ -2,7 +2,7 @@
 1. [[Features TL;DR|Features TL;DR#]]<br>
 1. [[General|General#]]<br>
 1. [[Strategies|Strategies#]]<br>
-1. [[Insights|Insights#]]<br>
+1. [[Insight|Insight#]]<br>
 1. [[Window|Window#]]<br>
 1. [[SQL Engine|SQL Engine#]]<br>
 1. [[Parameters|Parameters#]]<br>
