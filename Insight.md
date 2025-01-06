@@ -34,9 +34,5 @@ Query can take various forms which may or may not work, the goal is to find at l
 * Indices calibrator : identify the best `Normal` index when multiple indices are working (eg. `... select 1,2✅,3,4,5✅`)
 * Bitwise queries in parallel : chars binary form is queried instead of ASCII form to avoid slower sequential "binary search"
 
-# Menubar
-🔄 Work in progress...
-# Consoles
-🔄 Work in progress...
 ___
 <div align=right>Previous topic: [[Strategies]], Next topic: [[Window]]</div>
