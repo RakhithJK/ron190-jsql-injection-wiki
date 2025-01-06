@@ -1,6 +1,8 @@
-# Menubar
 🔄 Work in progress...
+
+# Theme switch
+# Language switch
+# Language translate
 # Consoles
-🔄 Work in progress...
 ___
 <div align=right>Previous topic: [[Insight]], Next topic: [[SQL Engine]]</div>
