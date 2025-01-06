@@ -104,4 +104,4 @@ else if Nth bit-group of char X in row is 111 then 🟢🟢🟢 show page G
 |`Stacked`|:zap::zap::zap:|:white_large_square:|:white_large_square:|:ballot_box_with_check:|:x:|:x:|:x:
 |`Normal`|:zap::zap::zap:|:white_large_square:|:white_large_square:|:ballot_box_with_check:|:x:|:x:|:x:
 ___
-<div align=right>Previous topic: [[Description]], Next topic: [[Insights]]</div>
+<div align=right>Previous topic: [[General]], Next topic: [[Insight]]</div>
