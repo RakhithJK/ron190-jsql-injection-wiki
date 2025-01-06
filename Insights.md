@@ -39,4 +39,4 @@ Query can take various forms which may or may not work, the goal is to find at l
 # Consoles
 🔄 Work in progress...
 ___
-<div align=right>Previous topic: [[Strategies]], Next topic: [[SQL Engine]]</div>
+<div align=right>Previous topic: [[Strategies]], Next topic: [[Window]]</div>
