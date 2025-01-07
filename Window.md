@@ -15,9 +15,11 @@ The theme you select is saved and applied on the next application startup.
 
 The Java runtime language is used by default, though you can select another language among dozen available.
 
-Internationalization (i18n) displays button, menu and labels on the language selected but only if the text has been bundled, it means that some text can still be displayed in English when no translation exists.
+Internationalization (i18n) displays button, menu and labels on the language selected but only if the text is bundled, it means that some text can still be displayed in English if one component has the translation missing.
 
-English is used by default when the JVM language is not bundled, and the language you select is saved and applied on the next application startup.
+Also your JVM language may not be bundled at all, in that case English is used by default, and you can contribute and translate the missing text (see i18n next).
+
+The language you select is saved and applied also on the next application startup.
 
 [<img src=https://github.com/user-attachments/assets/f7d14924-e4dc-4551-8699-5fde7a17230d width=280/>](https://github.com/user-attachments/assets/f7d14924-e4dc-4551-8699-5fde7a17230d)
 [<img src=https://github.com/user-attachments/assets/26ca9703-4bdd-4a19-bbb2-2866ce47283b width=280/>](https://github.com/user-attachments/assets/26ca9703-4bdd-4a19-bbb2-2866ce47283b)
@@ -25,9 +27,9 @@ English is used by default when the JVM language is not bundled, and the languag
 
 # I18n user translation
 
-Languages availables are bundled in the app but may miss some texts translation that then will be displayed in English.
+Languages currently available are bundled in the app but may miss some texts translation that then will be displayed in English.
 
-You can contribute to list and translate the texts that are missing, your report will sent as an Issue on GitHub and will be integrated into future release.
+Contribute to translate the remaining text that is identified as missing and click on Send, your report will be posted as an Issue on GitHub and it will be integrated into future release.
 
 [<img src=https://github.com/user-attachments/assets/c214485c-a717-49ae-b79a-91e1fc4958da width=280/>](https://github.com/user-attachments/assets/c214485c-a717-49ae-b79a-91e1fc4958da)
 
