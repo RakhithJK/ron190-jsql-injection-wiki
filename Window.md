@@ -17,7 +17,7 @@ The Java runtime language is used by default, though you can select another lang
 
 Internationalization (i18n) makes button, menu and labels to be displayed on the language selected but only if the text has been bundled, it means that some texts can still be displayed in English.
 
-English is used by default when the JVM language is not bundled.
+English is used by default when the JVM language is not bundled, and the language you select is saved and applied on the next application startup.
 
 [<img src=https://github.com/user-attachments/assets/f7d14924-e4dc-4551-8699-5fde7a17230d width=280/>](https://github.com/user-attachments/assets/f7d14924-e4dc-4551-8699-5fde7a17230d)
 [<img src=https://github.com/user-attachments/assets/26ca9703-4bdd-4a19-bbb2-2866ce47283b width=280/>](https://github.com/user-attachments/assets/26ca9703-4bdd-4a19-bbb2-2866ce47283b)
