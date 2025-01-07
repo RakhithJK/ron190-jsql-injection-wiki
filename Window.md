@@ -15,7 +15,7 @@ The theme you select is saved and applied on the next application startup.
 
 The Java runtime language is used by default, though you can select another language among dozen available.
 
-Internationalization (i18n) makes button, menu and labels to be displayed on the language selected but only if the text has been bundled, it means that some texts can still be displayed in English.
+Internationalization (i18n) displays button, menu and labels on the language selected but only if the text has been bundled, it means that some text can still be displayed in English when no translation exists.
 
 English is used by default when the JVM language is not bundled, and the language you select is saved and applied on the next application startup.
 
