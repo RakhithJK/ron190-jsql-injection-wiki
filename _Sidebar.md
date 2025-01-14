@@ -3,6 +3,7 @@
 1. [[General|General#]]<br>
 1. [[Strategies|Strategies#]]<br>
 1. [[Insight|Insight#]]<br>
+1. [[Exploit|Exploit#]]<br>
 1. [[Window|Window#]]<br>
 1. [[SQL Engine|SQL Engine#]]<br>
 1. [[Parameters|Parameters#]]<br>
