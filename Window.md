@@ -37,4 +37,4 @@ Contribute to translate the remaining text that is identified as missing and cli
 
 🔄 Work in progress...
 ___
-<div align=right>Previous topic: [[Insight]], Next topic: [[SQL Engine]]</div>
+<div align=right>Previous topic: [[Exploit]], Next topic: [[SQL Engine]]</div>
