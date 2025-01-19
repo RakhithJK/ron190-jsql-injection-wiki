@@ -19,8 +19,8 @@ select row then show row
 ↘️ ~100k chars in 1 request
 ```
 
-## 2. Stacked — `; [select]`
-Strategy is basically identical and as efficient as `Normal`, though `Stacked` feature is not proposed by all engines thus less frequently encountered.
+## 2. Stack — `; [select]`
+Strategy is basically identical and as efficient as `Normal`, though `Stack` feature is not proposed by all engines thus less frequently encountered.
 ```sh
 select row then show row
 
@@ -101,7 +101,7 @@ else if Nth bit-group of char X in row is 111 then 🟢🟢🟢 show page G
 |`Blind`|:snail::snail:|:ballot_box_with_check:|:ballot_box_with_check:|:x:|:x:|:x:|:x:
 |`Multibit`|:snail:|:ballot_box_with_check:|:ballot_box_with_check:|:x:|:x:|:x:|:x:
 |`Error`|:zap:|:white_large_square:|:white_large_square:|:ballot_box_with_check:|:ballot_box_with_check:|:ballot_box_with_check:|:ballot_box_with_check:
-|`Stacked`|:zap::zap::zap:|:white_large_square:|:white_large_square:|:ballot_box_with_check:|:x:|:x:|:x:
+|`Stack`|:zap::zap::zap:|:white_large_square:|:white_large_square:|:ballot_box_with_check:|:x:|:x:|:x:
 |`Normal`|:zap::zap::zap:|:white_large_square:|:white_large_square:|:ballot_box_with_check:|:x:|:x:|:x:
 ___
 <div align=right>Previous topic: [[General]], Next topic: [[Insight]]</div>
