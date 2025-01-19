@@ -3,7 +3,7 @@
 Here is the TL;DR description:
 
 - Automatic injection of 31 database engines : `Access`, `Altibase`, `C-treeACE`, `CUBRID`, `DB2`, `Derby`, `Exasol`, `Firebird`, `FrontBase`, `H2`, `Hana`, `HSQLDB`, `Informix`, `Ingres`, `InterSystems-IRIS`, `MaxDB`, `Mckoi`, `MimerSQL`, `MonetDB`, `MySQL`, `Neo4j`, `Netezza`, `NuoDB`, `Oracle`, `PostgreSQL`, `Presto`, `SQLite`, `SQL Server`, `Sybase`, `Teradata` and `Vertica`
-- Multiple injection strategies : `Normal`, `Stacked`, `Error`, `Multibit`, `Blind` and `Time`
+- Multiple injection strategies : `Normal`, `Stack`, `Error`, `Multibit`, `Blind` and `Time`
 - Parallel bitwise Boolean Blind and Time strategies
 - Various injection processes : `Default`, `Zip`, `Dios`
 - Database fingerprint : Basic error, Order By error, Blind vendor specific query
