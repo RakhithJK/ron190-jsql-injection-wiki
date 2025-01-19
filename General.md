@@ -51,4 +51,4 @@ A list of targets can be conveniently checked in a raw for injection.
 
 Add targets to the left and start identification, each target is tagged with strategies identified when validated.
 ___
-<div align=right>Previous topic: [[Features TL;DR]], Next topic: [[Strategies]]</div>
+<div align=right>Previous topic: [[TL;DR]], Next topic: [[Strategies]]</div>
