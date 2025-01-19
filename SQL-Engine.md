@@ -44,7 +44,7 @@ character insertion layer                                    # input prefix
 
 ## Strategy — high level syntax
 * `Normal`: apply union-based select
-* `Stacked`: apply stack select
+* `Stack`: apply stack query
 * `Error`: apply exception trigger that includes the result
 * `Binary` — bitwise strategies
     * `Mode` — `${binary.mode}`: use `AND/OR` depending on the initial query state (eg. `where 1=1 AND`, `where 1=0 OR`)
