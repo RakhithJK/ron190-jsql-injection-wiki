@@ -26,30 +26,9 @@ First start injection on target then choose file path on the left, it opens in a
 ## `Exploit` — injection
 ![image](https://github.com/user-attachments/assets/3a44c889-6c39-43f8-834f-d553b7370b9c)
 
-Remote can be exposed to several issues allowing to write payloads and interact:
+Remote can be exposed to several issues allowing to write payloads on the system and to interact in the form of a terminal or a file upload.
 
-- ### `UDF` — system library
-Indentify target system and plugin folder to add a library, then giving access to the system commands via the database.
-
-It needs stack queries and file write privilege on the plugin folder, then it's the easiest method to use without any user input, the terminal opens when confirmed.
-
-- ### `Web` — interpreted language
-Access to a shell grants system execution on target, provided however that:
-* database engine can write the shell into the filesystem
-* shell is accessible via the webserver
-* shell is interpreted by the PHP server
-
-Start injection on target then select the shell location on the left, a console opens on the right where you enter system commands to run on remote system.
-
-- ### `SQL` — interpreted language
-Similarly to `Web`, for SQL queries.
-
-Username and password are usually required and can be set on the left. To retrieve such credentials just use tab `Read file` to open any file containing the hard-coded credentials (eg. mydb.php).
-
-- ### `Upload` — injection
-A target running a PHP server possibly can also create a upload shell.
-
-Choose the shell location on the left when injection is valid, then select a file in your system to start the upload.
+Select the type on the left and click Create to start interacting with the system, more details on the page [[Exploit]].
 
 ## `Brute force` — processing
 ![image](https://github.com/user-attachments/assets/d187c078-3531-4737-9c88-f7927dba2f9f)
