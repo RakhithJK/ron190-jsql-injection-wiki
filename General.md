@@ -1,4 +1,4 @@
-Most utils applies on the target you set in the address bar, other utils like `Brute force` and `Encoding` do not require any target.
+Most tabs in the tool apply on the target you set in the address bar, other tabs like `Brute force` and `Encoding` do not require any target.
 
 ## `Database` — injection
 ![image](https://github.com/user-attachments/assets/d611696d-33a8-45a6-afa4-7e8b426e4c3c)
