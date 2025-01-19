@@ -26,9 +26,9 @@ First start injection on target, then choose a file path on the left and click R
 ## `Exploit` — injection
 ![image](https://github.com/user-attachments/assets/3a44c889-6c39-43f8-834f-d553b7370b9c)
 
-Remote can be exposed to several issues allowing to write payloads on the system and to interact in the form of a terminal or a file upload.
+Remote server can be exposed to several issues allowing to write payloads on the system and to interact with a terminal or to upload file.
 
-Select the type on the left and click Create to start interacting with the system, more details on the page [[Exploit]].
+Select the exploit type on the left and click Create to start interacting with the system, more details on the page [[Exploit]].
 
 ## `Brute force` — processing
 ![image](https://github.com/user-attachments/assets/d187c078-3531-4737-9c88-f7927dba2f9f)
