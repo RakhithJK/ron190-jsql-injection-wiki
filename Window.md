@@ -4,7 +4,7 @@ Multiple modes are available in order to adapt the GUI based on your dark/light 
 
 The theme you select is saved and applied on the next application startup.
 
-> [!NOTE]
+> [!TIP]
 > Open a [discussion](https://github.com/ron190/jsql-injection/discussions) or [issue](https://github.com/ron190/jsql-injection/issues) if you face any graphical bug or glitch.
 
 [<img src=https://github.com/user-attachments/assets/17fd2525-0c1c-4d39-b7e7-eb49408d03ab width=280/>](https://github.com/user-attachments/assets/17fd2525-0c1c-4d39-b7e7-eb49408d03ab)
