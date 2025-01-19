@@ -21,7 +21,7 @@ Page loads in a tab on the right when a successful HTTP response is detected.
 
 Database engine can read the filesystem on the target when enough rights is granted to current user, in that case a file can be read via injection.
 
-First start injection on target then choose file path on the left, it opens in a tab on the right when the file exists.
+First start injection on target, then choose file path on the left, it opens in a tab on the right when the file exists.
 
 ## `Exploit` — injection
 ![image](https://github.com/user-attachments/assets/3a44c889-6c39-43f8-834f-d553b7370b9c)
