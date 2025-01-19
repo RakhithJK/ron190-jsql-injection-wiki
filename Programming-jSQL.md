@@ -1,11 +1,11 @@
-> [!NOTE]
-> jSQL is opened to programmers, contact me directly or open a PR on GitHub, also you can review the list of features to implement on [Projects](https://github.com/ron190/jsql-injection/projects) and on [Roadmap](https://github.com/ron190/jsql-injection/wiki/Roadmap).
-
 `💉jSQL` runs on 28k lines of code that can break anytime when code is added therefore it requires tests to prevent regressions:
 
 1. Unit tests run and process stops if any failure is detected
 1. Then integration tests run, and process also stops if any test fails
 1. Finally a new version is released if all tests pass
+
+> [!NOTE]
+> jSQL is opened to programmers, contact the developer directly or open a PR on GitHub, also you can review the list of new features on [Projects](https://github.com/ron190/jsql-injection/projects) and [Roadmap](https://github.com/ron190/jsql-injection/wiki/Roadmap).
 
 ## Unit tests
 
@@ -39,7 +39,7 @@ Every time the code changes and the tests run fine then the Maven docs and metri
 - Surefire and Failsafe reports to review unit tests and integration tests with execution time
 - dependency report listing available version updates, and much more
 
-> [!NOTE]
+> [!TIP]
 > Open [Maven site](https://ron190.github.io/jsql-injection/site/index.html) for detailed metrics describing the internal modules `Model` and `View`.
 
 ### 3rd party documentation
@@ -58,7 +58,7 @@ subgraph "jSQL Injection"
     model("💉Model")
 end
 subgraph Spring
-    apis([/api])
+    api([/api])
     admin([/admin-page])
 end
 subgraph Memory
@@ -68,15 +68,16 @@ subgraph Memory
         HSQLDB
     ")]   
 end
-subgraph Docker
+subgraph DockerLamp [Docker]
     subgraph Apache + PHP
         direction LR
         mysql[(MySQL)]
-        shell(["/shell.php"])
-        passwd(["/etc/passwd"])   
+        shell(["/exploit"])
+        passwd(["/file"])  
+        udf(["/udf"])   
     end   
 end
-subgraph Docker2 [Docker]
+subgraph DockerDdbOnly [Docker]
     docker-other[("
         Cubrid
         Vertica
@@ -88,12 +89,13 @@ subgraph Docker2 [Docker]
 end
 gui -. "call" .-> shell
 mysql -. create .-> shell
+mysql -. load .-> udf
 mysql -. read .-> passwd
 junit -.-> gui
 junit --> model
 model & gui -.-> admin
-model --> apis
-apis --> Docker & Docker2 & Memory
+model --> api
+api --> mysql & DockerDdbOnly & Memory
 ```
 ___
 <div align=right>Previous topic: [[Databases]], Next topic: [[Test scripts]]</div>
