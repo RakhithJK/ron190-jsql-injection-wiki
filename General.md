@@ -7,7 +7,7 @@ Inject target to get databases, tables, columns and rows.
 * Process starts by validating the target then you select columns and <kbd>Right click</kbd> + <kbd>Load</kbd> on the table from the left tree view
 * The rows load in a tab on the right and can be sorted, searched and exported
 
-You can also choose the engine and strategy manually in the address bar, or let `💉jSQL` identify the best one automatically.
+You can also choose the engine and strategy manually in the address bar, or let `💉jSQL` identify the best.
 
 ## `Admin page` — search
 ![image](https://github.com/user-attachments/assets/f569a945-be49-4946-8273-975a987f4bc8)
