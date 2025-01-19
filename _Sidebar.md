@@ -10,6 +10,6 @@
 1. [[Preferences|Preferences#]]<br>
 1. [[Databases|Databases#]]<br>
 1. [[Programming jSQL|Programming jSQL#]]<br>
-1. [[Test scripts]]<br>
-1. [[Roadmap]]<br>
-1. [[Changelog]]
+1. [[Test scripts|Test scripts#]]<br>
+1. [[Roadmap|Roadmap#]]<br>
+1. [[Changelog|Changelog]]
