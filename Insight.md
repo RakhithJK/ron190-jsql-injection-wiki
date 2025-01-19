@@ -24,7 +24,7 @@ Each database engine uses its own SQL syntax making the injection process unreli
 > Open a [discussion](https://github.com/ron190/jsql-injection/discussions) to share about other techniques you know.
 
 ## Strategies
-Query can take various forms which may or may not work, the goal is to find at least one strategy that works among `Time`, `Blind`, `Multibit`, `Error`, `Stacked` and `Normal`.
+Query can take various forms which may or may not work, the goal is to find at least one strategy that works among `Time`, `Blind`, `Multibit`, `Error`, `Stack` and `Normal`.
 
 
 # Optimizations
