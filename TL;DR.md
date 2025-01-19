@@ -1,6 +1,6 @@
-`💉jSQL` provides a range of features like database injection, admin page search and hash brute force. Use the menu on the right to discover all the features in more details.
+`💉jSQL` provides a range of features like database injection, search for admin page and brute force hash. Use the right menu to discover the features in more details.
 
-Here is the TL;DR description:
+TL;DR:
 
 - Automatic injection of 31 database engines : `Access`, `Altibase`, `C-treeACE`, `CUBRID`, `DB2`, `Derby`, `Exasol`, `Firebird`, `FrontBase`, `H2`, `Hana`, `HSQLDB`, `Informix`, `Ingres`, `InterSystems-IRIS`, `MaxDB`, `Mckoi`, `MimerSQL`, `MonetDB`, `MySQL`, `Neo4j`, `Netezza`, `NuoDB`, `Oracle`, `PostgreSQL`, `Presto`, `SQLite`, `SQL Server`, `Sybase`, `Teradata` and `Vertica`
 - Multiple injection strategies : `Normal`, `Stack`, `Error`, `Multibit`, `Blind` and `Time`
