@@ -1,6 +1,6 @@
-Several URL components may be exposed to injection vulnerability though the input parameters like the query string are the most common 🎯targets.
+Several URL components can be exposed to injection vulnerabilities though input param like the query string is a common 🎯target.
 
-The target parameter can be identified easily and manually depending on your security knowledge, however `💉jSQL` can also locate the vulnerability automatically.
+Any target param can be identified easily and manually depending on your security knowledge, however `💉jSQL` can also find  the vulnerability automatically.
 
 ## Path
 ```python
