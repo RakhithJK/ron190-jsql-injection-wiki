@@ -1,4 +1,4 @@
-`💉jSQL` provides a range of features as database injection, admin page search and hash brute force. Use the menu on the right to discover all the features in more details.
+`💉jSQL` provides a range of features like database injection, admin page search and hash brute force. Use the menu on the right to discover all the features in more details.
 
 Here is the TL;DR description:
 
