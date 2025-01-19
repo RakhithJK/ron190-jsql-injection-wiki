@@ -10,7 +10,7 @@ Here is the TL;DR description:
 - Script sandbox for `SQL` and `tampering`
 - Inject multiple targets
 - Read and write files using injection
-- Create and display `Web shell` and `SQL shell`
+- Remote upload and exploits: `Web`, `SQL`, `UDF`
 - Bruteforce password `hash`
 - Search for `admin pages`
 - Encode, decode and hash text
