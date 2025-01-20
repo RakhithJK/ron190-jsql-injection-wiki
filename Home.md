@@ -1,8 +1,8 @@
-Welcome to the `💉jSQL` wiki, use the side bar to read about [[features|TL;DR]], [[Strategies]], [[Programming jSQL]] and more.
+Welcome to `💉jSQL` wiki, use the side bar to read about [[features|TL;DR]], [[strategies|Strategies]], [[programming|Programming jSQL]] and more.
 
 Also you can support the development : 
 - Add a `⭐Star` to the project
-- Open a [discussion](https://github.com/ron190/jsql-injection/discussions) or create an [issue](https://github.com/ron190/jsql-injection/issues)  on GitHub, post a report directly from jSQL, or send feedbacks by [tweet](https://twitter.com/ron190jsql) or by [mail](mailto:ron190@ymail.com)
+- Open a [discussion](https://github.com/ron190/jsql-injection/discussions) or create an [issue](https://github.com/ron190/jsql-injection/issues) on GitHub, post a report directly from the app, or send feedbacks by [tweet](https://twitter.com/ron190jsql) or by [mail](mailto:ron190@ymail.com)
 - **Fork** the project and improve the code and the wiki
 - **Spread the word !**
 ___
