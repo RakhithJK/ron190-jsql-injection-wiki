@@ -8,7 +8,7 @@ Input to internal query can take various forms but its identification is require
 * integer : `... where id={input}`
 * parenthesis : `... where id=('{input}')`
 
-Consequently the injection prefix must properly match the internal query before proceeding to request any schema. A Boolean check is set to reliably detect the correct form.
+Consequently the injection prefix must properly match the internal query before proceeding to read any schema. A Boolean check is set to reliably detect the correct form.
 
 In previous examples the respective `{input}` prefix are :
 * `' {inject}  -- with end comment disabling remaining '`
@@ -24,8 +24,7 @@ Each database engine uses its own SQL syntax making the injection process unreli
 > Open a [discussion](https://github.com/ron190/jsql-injection/discussions) to share about other techniques you know.
 
 ## Strategies
-Query can take various forms which may or may not work, the goal is to find at least one strategy that works among `Time`, `Blind`, `Multibit`, `Error`, `Stack` and `Normal`.
-
+Query can take various forms which may or may not work, the goal is to find at least one strategy working, and in this specific order, among `Time`, `Blind`, `Multibit`, `Error`, `Stack` and `Normal`.
 
 # Optimizations
 * Query with `GROUP BY` to count rows : a single query gets database names with tables count, a single query gets table names with rows count
