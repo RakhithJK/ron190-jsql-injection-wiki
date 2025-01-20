@@ -3,11 +3,11 @@ Most tabs in the tool apply on the target you set in the address bar, other tabs
 ## `Database` — injection
 ![image](https://github.com/user-attachments/assets/d611696d-33a8-45a6-afa4-7e8b426e4c3c)
 
-Inject target to get databases, tables, columns and rows. 
-* Process starts by validating the target then you select columns and <kbd>Right click</kbd> + <kbd>Load</kbd> on the table from the left tree view
-* The rows load in a tab on the right and can be sorted, searched and exported
+Inject the target to get databases, tables, columns and rows.
+* Process starts by validating the target and loading the tree on left, then you select the database and the table, and finally check the columns and <kbd>Right click + Load</kbd> on the table to load the rows
+* The rows load to a tab on the right and can be sorted, searched and exported
 
-You can also choose the engine and strategy manually in the address bar, or let `💉jSQL` identify the best.
+You can also choose the engine and strategy manually in the address bar, or let `💉jSQL` do the identification.
 
 ## `Admin page` — search
 ![image](https://github.com/user-attachments/assets/f569a945-be49-4946-8273-975a987f4bc8)
@@ -21,12 +21,12 @@ Page loads in a tab on the right when a successful HTTP response is detected.
 
 Database engine can read the filesystem on the target when enough rights is granted to current user, in that case a file can be read via injection.
 
-First start injection on target, then choose a file path on the left and click Read, the file opens in a tab on the right when the file exists.
+First inject the target, then choose a file path on the left and click Read, the file opens in a tab on the right when the file exists.
 
 ## `Exploit` — injection
 ![image](https://github.com/user-attachments/assets/3a44c889-6c39-43f8-834f-d553b7370b9c)
 
-Remote server can be exposed to several issues allowing to write payloads on the system and to interact with a terminal or to upload file.
+Remote server can be exposed to several issues allowing to write payloads on it and to interact in a terminal or to upload file.
 
 Select the exploit type on the left and click Create to start interacting with the system, more details on the page [[Exploit]].
 
@@ -35,14 +35,14 @@ Select the exploit type on the left and click Create to start interacting with t
 
 Text hashing is usually a one way process but the original text can be found over all permutations with enough compute.
 
-Choose options like hash type and chars range which define the source text, then the original text is displayed when any computed hash is matching.
+Choose options like hash type or chars range which defines the source text, then the original text appears when any computed hash matches.
 
 ## `Encoding` — text
 ![image](https://github.com/user-attachments/assets/7177f416-8e27-4318-80f2-3b4739d7b4b2)
 
-Text encoding and decoding is trivial, though often needed during target analysis.
+Text encoding and decoding is trivial, though often needed during target analysis and CTF.
 
-Set text on the top and select method encode or decode, the result is displayed on the bottom.
+Set text on the top and select method encode or decode, the result displays on the bottom.
 
 ## `Batch scan` — injection
 ![image](https://github.com/user-attachments/assets/f452c9ea-6157-4bcc-bf08-41243f841e8f)
