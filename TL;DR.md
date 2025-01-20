@@ -1,4 +1,4 @@
-`💉jSQL` provides a range of features like database injection, search for admin page and brute force hash. Use the right menu to discover the features in more details.
+`💉jSQL` provides a range of features: database injection, search for admin page, brute force hash, etc. Use the wiki menu to discover all the features in more details.
 
 TL;DR:
 
@@ -10,7 +10,7 @@ TL;DR:
 - Script sandbox for `SQL` and `tampering`
 - Inject multiple targets
 - Read and write files using injection
-- Remote upload and exploits: `Web`, `SQL`, `UDF`
+- Remote upload and exploits: `UDF`, `Web`, `SQL`
 - Bruteforce password `hash`
 - Search for `admin pages`
 - Encode, decode and hash text
