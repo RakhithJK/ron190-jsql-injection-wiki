@@ -31,7 +31,7 @@ Remote server can be exposed to several issues allowing to write payloads on it 
 Select the exploit type on the left and click Create to start interacting with the system, more details on the page [[Exploit]].
 
 ## `Brute force` — processing
-![image](https://github.com/user-attachments/assets/d187c078-3531-4737-9c88-f7927dba2f9f)
+![image](https://github.com/user-attachments/assets/dd39b813-61f0-4f1b-b1f0-fd996c837ee1)
 
 Text hashing is usually a one way process but the original text can be found over all permutations with enough compute.
 
