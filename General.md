@@ -38,7 +38,7 @@ Text hashing is usually a one way process but the original text can be found ove
 Choose options like hash type or chars range which defines the source text, then the original text appears when any computed hash matches.
 
 ## `Encoding` — text
-![image](https://github.com/user-attachments/assets/7177f416-8e27-4318-80f2-3b4739d7b4b2)
+![image](https://github.com/user-attachments/assets/5762fed7-cc2a-40b7-8d0f-1751390448f6)
 
 Text encoding and decoding is trivial, though often needed during target analysis and CTF.
 
