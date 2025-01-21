@@ -45,6 +45,7 @@ Text encoding and decoding is trivial, though often needed during target analysi
 Set text on the top and select method encode or decode, the result displays on the bottom.
 
 ## `Batch scan` — injection
+
 ![image](https://github.com/user-attachments/assets/f452c9ea-6157-4bcc-bf08-41243f841e8f)
 
 A list of targets can be conveniently checked in a raw for injection.
