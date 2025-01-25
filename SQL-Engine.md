@@ -5,17 +5,17 @@ Any SQL part is defined by a unique `${tag}` and all tags are replaced by its co
 The entire template is roughly like the following:
 ```bash
 character insertion layer                                    # input prefix
-  ${indices}:Normal or ${binary.mode} & ${test}:Time+Blind  # strategy layer
+  ${indices}:Union or ${binary.mode} & ${test}:Time+Blind  # strategy layer
     ${window}                                                # chars substring
       ${window.char}:Multibit+Bittest & ${bit}               # chars position index
         ${injection}:all                                     # main select
           ${database} ${table} ${fields}                     # all fields with main from
             ${field.value}                                   # single field syntax
-              ${indice} & ${calibrator}                      # Normal specific
+              ${indice} & ${calibrator}                      # Union specific
           ${limit}                                           # rows position
             ${limit.value}                                   # rows position index
 ```
-#### Eg. Template applied to `Normal` sample:
+#### Eg. Template applied to `Union` sample:
 ```sql
 ...&name=2212100212                                          # input prefix
   union select 1,1,1,1,(                                     # strategy layer
@@ -43,7 +43,7 @@ character insertion layer                                    # input prefix
 * `Metadata`: get engine info like version and current user
 
 ## Strategy — high level syntax
-* `Normal`: apply union-based select
+* `Union`: apply union-based select
 * `Stack`: apply stack query
 * `Error`: apply exception trigger that includes the result
 * `Binary` — bitwise strategies
@@ -57,9 +57,9 @@ character insertion layer                                    # input prefix
 * `Char Sliding Window` — `${window.char}`: set a substring of data
 * `Rows Sliding Window` — `${limit}`: set rows starting at specific position (see `LIMIT`)
 * `Limit start index` — `${limit.value}`: set `LIMIT` initial position, some engine starts at `0` and some at `1`
-* `Capacity` — `${capacity}`: set specific `Normal` query to measure indexes response size
-* `Calibrator` — `${calibrator}`: repeat given char for `Normal` capacity measure
-* `Failsafe`: set `Normal` index with `N0+1` form
+* `Capacity` — `${capacity}`: set specific `Union` query to measure indexes response size
+* `Calibrator` — `${calibrator}`: repeat given char for `Union` capacity measure
+* `Failsafe`: set `Union` index with `N0+1` form
 * `End comment`: set SQL comment to ignore internal query remaining parts
 
 ## Fingerprint — identify engine and character insertion
