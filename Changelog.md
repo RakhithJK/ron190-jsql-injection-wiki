@@ -1,3 +1,7 @@
+For latest version description see page [releases](https://github.com/ron190/jsql-injection/releases).
+
+<hr>
+
 `0.84` Upgrade to `☕ Java 11`, compatible up to `☕ Java 17`
 
 `0.83` Modes `Zip` and `Dios`, Insertion char and database fingerprinting, 33 dbs including `Altibase` `C-treeACE` `Exasol` `FrontBase` `InterSystems-IRIS` `MimerSQL` `MonetDB` `Netezza` and `Presto`
@@ -28,6 +32,6 @@
 
 `0.2` Strategy `Time`, Multi-thread control: Start Pause Resume and Stop, Log URL calls
 
-`0.0-0.1` Method GET POST Header and Cookie, Strategies `Normal` `Error` and `Blind`, Best strategy selection, Progression bars, Simple evasion, Proxy settings, `MySQL` only
+`0.0-0.1` Method GET POST Header and Cookie, Strategies `Union` `Error` and `Blind`, Best strategy selection, Progression bars, Simple evasion, Proxy settings, `MySQL` only
 ___
 <div align=right>Previous topic: [[Roadmap]]</div>
