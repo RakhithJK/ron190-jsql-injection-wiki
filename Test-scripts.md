@@ -6,10 +6,10 @@ Use the [PHP test scripts](https://github.com/ron190/jsql-injection/tree/master/
 
 Install a development environment like [EasyPHP](http://www.easyphp.org) or deploy a LAMP stack on `🐳Docker`, then download the PHP scripts into folder `www/`.
 
-Here is script sample for Normal union-based injection on a local environment:
+Here is script sample for Union union-based injection on a local environment:
 ```php
 <?php
-# http://127.0.0.1/mysql/strategy/get-normal.php?id=0
+# http://127.0.0.1/mysql/strategy/get-union.php?id=0
 
 $link = mysqli_connect('localhost', 'root', '', 'my_database');
 
