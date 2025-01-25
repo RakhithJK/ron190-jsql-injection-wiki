@@ -9,7 +9,7 @@ The simplest strategy shows the rows directly in the source page, the worst stra
 
 The following pseudo-code describe the extraction methods from the simplest to the most convoluted.
 
-## 1. Normal — `union [select]`
+## 1. Union — `union [select]`
 Union-based is the standard strategy that extracts the most chars with the least amount of queries.
 
 Response from the target contains directly the SQL result so the process is really fast.
@@ -20,7 +20,7 @@ select row then show row
 ```
 
 ## 2. Stack — `; [select]`
-Strategy is basically identical and as efficient as `Normal`, though `Stack` feature is not proposed by all engines thus less frequently encountered.
+Strategy is basically identical and as efficient as `Union`, though `Stack` feature is not proposed by all engines thus less frequently encountered.
 ```sh
 select row then show row
 
@@ -30,7 +30,7 @@ select row then show row
 ## 3. Error — `cast([select] as numeric)`
 Database engines may contain buggy syntax processor which can be triggered by a specific forged SQL query. The result appears directly in a error message returned by the database however with a size reduced significantly.
 
-Error strategy gets the SQL results directly in the response so it's still really efficient, particularly useful when Normal strategy is not working.
+Error strategy gets the SQL results directly in the response so it's still really efficient, particularly useful when Union strategy is not working.
 ```sh
 select row then show row in internal error message
 
@@ -47,7 +47,7 @@ Additionally each letter can be translated into its ASCII integer code, which in
 char:'a' ➡️ ascii:97 ➡️ bin:1100001
 ```
 
-You can thus query the entire result bit-by-bit and char-by-char, even when the target does not return anything directly. However it's significantly slower than `Normal` or `Error`.
+You can thus query the entire result bit-by-bit and char-by-char, even when the target does not return anything directly. However it's significantly slower than `Union` or `Error`.
 ```sh
 if Nth bit of char X in the row is 1
 then 🟢 show page A
@@ -102,6 +102,6 @@ else if Nth bit-group of char X in row is 111 then 🟢🟢🟢 show page G
 |`Multibit`|:snail:|:ballot_box_with_check:|:ballot_box_with_check:|:x:|:x:|:x:|:x:
 |`Error`|:zap:|:white_large_square:|:white_large_square:|:ballot_box_with_check:|:ballot_box_with_check:|:ballot_box_with_check:|:ballot_box_with_check:
 |`Stack`|:zap::zap::zap:|:white_large_square:|:white_large_square:|:ballot_box_with_check:|:x:|:x:|:x:
-|`Normal`|:zap::zap::zap:|:white_large_square:|:white_large_square:|:ballot_box_with_check:|:x:|:x:|:x:
+|`Union`|:zap::zap::zap:|:white_large_square:|:white_large_square:|:ballot_box_with_check:|:x:|:x:|:x:
 ___
 <div align=right>Previous topic: [[General]], Next topic: [[Insight]]</div>
