@@ -24,7 +24,7 @@
 ### Netezza
 ### NuoDB
 ### Oracle
-### PostgreSQL
+### Postgres
 ### Presto
 ### SQLite
 ### SQL Server
