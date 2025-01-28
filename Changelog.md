@@ -10,7 +10,7 @@ For latest version description see page [releases](https://github.com/ron190/jsq
 
 `0.81` Test all parameters including `JSON`, Parse forms and `CSRF` tokens, 22 dbs including `Mckoi` `Neo4j` `NuoDB` `Hana` and `Vertica`, Translation complete: Russian, Chinese
 
-`0.79` `Error` Strategies for `MySQL` and `PostgreSQL` compatible with `ORDER/GROUP BY`, Wider range of Char insertion including multi-byte `%bf`
+`0.79` `Error` Strategies for `MySQL` and `Postgres` compatible with `ORDER/GROUP BY`, Wider range of Char insertion including multi-byte `%bf`
 
 `0.78` SQL Engine, MySQL `Error` strategy: DOUBLE, Translations: es pt de it nl id, 18 Database flavors including `Access`
 
@@ -22,7 +22,7 @@ For latest version description see page [releases](https://github.com/ron190/jsq
 
 `0.7` Scan multiple URLs, GitHub Issue reporter, 16 dbs including `Cubrid` `Derby` `H2` `HSQLDB` `MariaDB` and `Teradata`
 
-`alpha-v0.6` Speed x2: No more hex encoding, 10 dbs including `Oracle` `SQLServer` `PostgreSQL` `DB2` `Firebird` `Informix` `Ingres` `MaxDb` and `Sybase`, JUnit tests, Log4j, GUI translation
+`alpha-v0.6` Speed x2: No more hex encoding, 10 dbs including `Oracle` `SQLServer` `Postgres` `DB2` `Firebird` `Informix` `Ingres` `MaxDb` and `Sybase`, JUnit tests, Log4j, GUI translation
 
 `0.5` SQL Shell, File Uploader
 
