@@ -32,4 +32,4 @@
 ### Teradata
 ### Vertica
 ___
-<div align=right>Previous topic: [[Preferences]], Next topic: [[Programming jSQL]]</div>
+<div align=right>Previous topic: [[Preference]], Next topic: [[Programming jSQL]]</div>
