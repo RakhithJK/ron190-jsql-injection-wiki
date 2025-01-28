@@ -98,4 +98,4 @@ model --> api
 api --> mysql & DockerDdbOnly & Memory
 ```
 ___
-<div align=right>Previous topic: [[Databases]], Next topic: [[Test scripts]]</div>
+<div align=right>Previous topic: [[Database]], Next topic: [[Test script]]</div>
