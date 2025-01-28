@@ -9,4 +9,4 @@
 ### Proxy
 ### General
 ___
-<div align=right>Previous topic: [[Parameters]], Next topic: [[Databases]]</div>
+<div align=right>Previous topic: [[Parameter]], Next topic: [[Database]]</div>
