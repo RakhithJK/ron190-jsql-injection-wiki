@@ -75,4 +75,4 @@ character insertion layer                                    # input prefix
 * `Write body`: set file content to write
 * `Write path`: set file path to write
 ___
-<div align=right>Previous topic: [[Window]], Next topic: [[Parameters]]</div>
+<div align=right>Previous topic: [[Window]], Next topic: [[Parameter]]</div>
