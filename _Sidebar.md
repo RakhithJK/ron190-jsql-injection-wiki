@@ -1,7 +1,7 @@
 1. [[Home]]<br>
 1. [[TL;DR|TL;DR#]]<br>
 1. [[General|General#]]<br>
-1. [[Strategies|Strategies#]]<br>
+1. [[Strategy|Strategy#]]<br>
 1. [[Insight|Insight#]]<br>
 1. [[Exploit|Exploit#]]<br>
 1. [[Window|Window#]]<br>
