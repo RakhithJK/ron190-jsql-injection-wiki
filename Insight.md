@@ -34,4 +34,4 @@ Query can take various forms which may or may not work, the goal is to find at l
 * Bitwise queries in parallel : chars binary form is queried instead of ASCII form to avoid slower sequential "binary search"
 
 ___
-<div align=right>Previous topic: [[Strategies]], Next topic: [[Exploit]]</div>
+<div align=right>Previous topic: [[Strategy]], Next topic: [[Exploit]]</div>
