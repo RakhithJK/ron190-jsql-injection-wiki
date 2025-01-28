@@ -26,4 +26,4 @@
 - Testing Kerberos
 ```
 ___
-<div align=right>Previous topic: [[Test scripts]], Next topic: [[Changelog]]</div>
+<div align=right>Previous topic: [[Test script]], Next topic: [[Changelog]]</div>
