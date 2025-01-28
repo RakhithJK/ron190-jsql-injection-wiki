@@ -20,7 +20,7 @@
 ## Since latest release
 ```
 - Testing Oracle DNS/HTTP out-of-band
-- Testing PostgreSQL DNS out-of-band
+- Testing Postgres DNS out-of-band
 - Testing Websocket Basic/STOMP
 - Testing GraphQL
 - Testing Kerberos
