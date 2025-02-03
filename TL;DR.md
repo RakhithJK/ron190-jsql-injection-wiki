@@ -10,7 +10,7 @@ TL;DR:
 - Script sandbox for `SQL` and `tampering`
 - Inject multiple targets
 - Read and write files using injection
-- Remote upload and exploits: `UDF`, `Web`, `SQL`
+- Remote upload and exploits: `RCE`, `UDF`, `Web`, `SQL`
 - Bruteforce password `hash`
 - Search for `admin pages`
 - Encode, decode and hash text
