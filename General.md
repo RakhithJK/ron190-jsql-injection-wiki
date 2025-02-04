@@ -7,7 +7,7 @@ Inject the target to get databases, tables, columns and rows.
 * Process starts by validating the target and loading the tree on left, then you select the database and the table, and finally check the columns and <kbd>Right click + Load</kbd> on the table to load the rows
 * The rows load to a tab on the right and can be sorted, searched and exported
 
-You can also choose the engine and strategy manually in the address bar, or let `💉jSQL` do the identification.
+You can also choose the engine and strategy manually in the address bar, or let the identification to `💉jSQL`.
 
 ## `Admin page` — search
 ![image](https://github.com/user-attachments/assets/f569a945-be49-4946-8273-975a987f4bc8)
@@ -21,21 +21,21 @@ Page loads in a tab on the right when a successful HTTP response is detected.
 
 Database engine can read the filesystem on the target when enough rights is granted to current user, in that case a file can be read via injection.
 
-First inject the target, then choose a file path on the left and click Read, the file opens in a tab on the right when the file exists.
+First inject the target, then choose a file path on the left and click Read, the file opens in a tab on the right when it exists and can be read.
 
 ## `Exploit` — injection
 ![image](https://github.com/user-attachments/assets/3a44c889-6c39-43f8-834f-d553b7370b9c)
 
-Remote server can be exposed to several issues allowing to write payloads on it and to interact in a terminal or to upload file.
+Remote server can be exposed to several issues allowing to write payloads and to interact in a terminal or to upload a file.
 
 Select the exploit type on the left and click Create to start interacting with the system, more details on the page [[Exploit]].
 
 ## `Brute force` — processing
 ![image](https://github.com/user-attachments/assets/dd39b813-61f0-4f1b-b1f0-fd996c837ee1)
 
-Text hashing is usually a one way process but the original text can be found over all permutations with enough compute.
+Text hashing is a one way process but the original text can be found over all permutations with enough compute.
 
-Choose options like hash type or chars range which defines the source text, then the original text appears when any computed hash matches.
+Choose options hash type and chars range to define the source text to find, then the original text shows when any computed hash matches.
 
 ## `Encoding` — text
 ![image](https://github.com/user-attachments/assets/5762fed7-cc2a-40b7-8d0f-1751390448f6)
@@ -49,6 +49,6 @@ Set text on the top and select method encode or decode, the result displays on t
 
 A list of targets can be conveniently checked in a raw for injection.
 
-Add targets to the left and start identification, each target is tagged with strategies identified when validated.
+Add targets to the left and start identification, each target is tagged with strategies identified.
 ___
 <div align=right>Previous topic: [[TL;DR]], Next topic: [[Strategy]]</div>
