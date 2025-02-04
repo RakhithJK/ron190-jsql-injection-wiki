@@ -10,9 +10,9 @@ TL;DR:
 - Script sandbox for `SQL` and `tampering`
 - Inject multiple targets
 - Read and write files using injection
-- Remote upload and exploits: `RCE`, `UDF`, `Web`, `SQL`
-- Bruteforce password `hash`
-- Search for `admin pages`
+- Remote exploits: `RCE`, `UDF`, `Web`, `SQL`, `Upload`
+- Bruteforce password hash
+- Search for admin pages
 - Encode, decode and hash text
 - List CTF, labs, rooms and challenges
 - Authenticate with Basic, Digest, NTLM and Kerberos  
