@@ -14,7 +14,7 @@ The language of the Java runtime is used by default, though you can select anoth
 
 Internationalization (i18n) displays button, menu and label on the language selected but only if the text is bundled, so some text can still be displayed in English when a component has the translation missing.
 
-Also your JVM language may not be bundled at all, in that case English is used by default, in that case contribute and translate the missing text (see i18n next).
+Also your JVM language may not be bundled at all, in that case English is used by default, in that case contribute and translate the missing text (see next paragraph).
 
 The language you select is saved and applied also on the next application startup.
 
