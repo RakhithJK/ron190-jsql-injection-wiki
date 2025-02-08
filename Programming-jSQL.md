@@ -53,7 +53,7 @@ The following diagram shows the global `💉jSQL` architecture, it describes the
 ```mermaid
 graph
 junit(JUnit Tests)
-subgraph "jSQL Injection"
+subgraph jSQL Injection
     gui(GUI)
     model("💉Model")
 end
@@ -69,9 +69,9 @@ subgraph Memory
     ")]   
 end
 subgraph DockerLamp [Docker]
-    subgraph Apache + PHP
+    subgraph "Apache + PHP<br>Connect: pdo mysqli mysql"
         direction LR
-        mysql[(MySQL)]
+        mysql[(MySQL Postgres)]
         shell(["/exploit"])
         passwd(["/file"])  
         udf(["/udf"])   
@@ -79,17 +79,17 @@ subgraph DockerLamp [Docker]
 end
 subgraph DockerDdbOnly [Docker]
     docker-other[("
-        Cubrid
-        Vertica
+        Oracle Cubrid 
         Informix Sybase
         SqlServer Db2
         Postgres Mimer
         Firebird Neo4j
+        Vertica
     ")]   
 end
 gui -. "call" .-> shell
 mysql -. create .-> shell
-mysql -. load .-> udf
+mysql -. add .-> udf
 mysql -. read .-> passwd
 junit -.-> gui
 junit --> model
