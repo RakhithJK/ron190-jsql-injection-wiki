@@ -97,11 +97,11 @@ else if Nth bit-group of char X in row is 111 then 🟢🟢🟢 show page G
 
 ||Speed|Read<br>bit(s)|Page<br>Diff|Show<br>rows|Show on<br>`INSERT`|Show on<br>`UPDATE`|Show on<br>`DELETE`
 |-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|`Time`|:snail::snail::snail:|:ballot_box_with_check:|:white_large_square:|:x:|:x:|:x:|:x:
-|`Blind`|:snail::snail:|:ballot_box_with_check:|:ballot_box_with_check:|:x:|:x:|:x:|:x:
-|`Multibit`|:snail:|:ballot_box_with_check:|:ballot_box_with_check:|:x:|:x:|:x:|:x:
-|`Error`|:zap:|:white_large_square:|:white_large_square:|:ballot_box_with_check:|:ballot_box_with_check:|:ballot_box_with_check:|:ballot_box_with_check:
-|`Stack`|:zap::zap::zap:|:white_large_square:|:white_large_square:|:ballot_box_with_check:|:x:|:x:|:x:
-|`Union`|:zap::zap::zap:|:white_large_square:|:white_large_square:|:ballot_box_with_check:|:x:|:x:|:x:
+|`Time`|:snail::snail::snail:|✔||❌|❌|❌|❌
+|`Blind`|:snail::snail:|✔|✔|❌|❌|❌|❌
+|`Multibit`|:snail:|✔|✔|❌|❌|❌|❌
+|`Error`|:zap:|||✔|✔|✔|✔
+|`Stack`|:zap::zap::zap:|||✔|❌|❌|❌
+|`Union`|:zap::zap::zap:|||✔|❌|❌|❌
 ___
 <div align=right>Previous topic: [[General]], Next topic: [[Insight]]</div>
