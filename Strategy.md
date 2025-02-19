@@ -95,13 +95,13 @@ else if Nth bit-group of char X in row is 111 then 🟢🟢🟢 show page G
 
 ## Summary
 
-||Speed|Read<br>bit(s)|Page<br>Diff|Show<br>rows|Show on<br>`INSERT`|Show on<br>`UPDATE`|Show on<br>`DELETE`
+||Speed|Read<br>bits|Page<br>Diff|Show<br>rows|Show on<br>`INSERT`|Show on<br>`UPDATE`|Show on<br>`DELETE`
 |-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |`Time`|:snail::snail::snail:|✔||❌|❌|❌|❌
 |`Blind`|:snail::snail:|✔|✔|❌|❌|❌|❌
 |`Multibit`|:snail:|✔|✔|❌|❌|❌|❌
 |`Error`|:zap:|||✔|✔|✔|✔
-|`Stack`|:zap::zap::zap:|||✔|❌|❌|❌
+|`Stack`|:zap::zap::zap:|||(✔)|❌|❌|❌
 |`Union`|:zap::zap::zap:|||✔|❌|❌|❌
 ___
 <div align=right>Previous topic: [[General]], Next topic: [[Insight]]</div>
