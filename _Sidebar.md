@@ -4,6 +4,7 @@
 1. [[Strategy|Strategy#]]<br>
 1. [[Insight|Insight#]]<br>
 1. [[Exploit|Exploit#]]<br>
+1. [[Reverse shell|Reverse shell#]]<br>
 1. [[Window|Window#]]<br>
 1. [[SQL Engine|SQL Engine#]]<br>
 1. [[Parameter|Parameter#]]<br>
