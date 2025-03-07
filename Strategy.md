@@ -2,7 +2,7 @@
 
 The slowest strategy gets a single character bit-by-bit with 7 requests, the fastest strategy gets large chunks of text with a single query.
 
-The simplest strategy shows the rows directly in the source page, the worst strategy does not even display anything.
+The simplest strategy shows the rows directly in the source page, the worst usable strategy does not even display anything.
 
 > [!NOTE]
 > Open a [discussion](https://github.com/ron190/jsql-injection/discussions) to share about additional strategies you know.
