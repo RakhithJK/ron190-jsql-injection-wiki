@@ -29,7 +29,7 @@ Languages currently available are bundled in the app but some text translation m
 Contribute to translate the remaining text missing and click on Send, your report will be posted on GitHub and will be integrated into the future release.
 
 > [!TIP]
-> One single text you translate makes i18n progress. Use the panel to identify the latest text that remains to translate.
+> One single text you translate makes i18n progress. Use the panel to identify the latest text that remains to translate and send your version.
 
 [<img src=https://github.com/user-attachments/assets/c214485c-a717-49ae-b79a-91e1fc4958da width=280/>](https://github.com/user-attachments/assets/c214485c-a717-49ae-b79a-91e1fc4958da)
 
