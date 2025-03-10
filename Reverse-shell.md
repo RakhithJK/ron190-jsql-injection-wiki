@@ -6,7 +6,7 @@ Rev shell is a direct connection between you and the target, it allows to execut
 
 jSQL provides a built-in java socket that makes the rev shell really easy to setup compared to what you do usually with external tools like netcat.
 
-The minimal setup of rev shell is just a matter of one click, likewise you already do with RCE.
+The minimal setup of rev shell is just a matter of one click, likewise what you already do with RCE.
 
 ## Connection
 
