@@ -35,9 +35,9 @@ The new version is then available to download, also 3rd party platforms like Kal
 ## Generated documentation — [Maven site](https://ron190.github.io/jsql-injection/site/index.html)
 
 Every time the code changes and the tests run fine then the Maven docs and metrics are auto-generated and published on GitHub:
-- Javadoc describing classes and methods
-- Surefire and Failsafe reports to review unit tests and integration tests with execution time
-- dependency report listing available version updates, and much more
+- Javadoc describes classes and methods
+- Surefire and Failsafe reports reviews the unit tests and integration tests with execution time
+- Dependency reports lists the available version updates, and much more
 
 > [!TIP]
 > Open [Maven site](https://ron190.github.io/jsql-injection/site/index.html) for detailed metrics describing the internal modules `Model` and `View`.
