@@ -8,7 +8,7 @@ jSQL provides a built-in java socket that makes the rev shell really easy to set
 
 The minimal setup of rev shell is just a matter of one click, likewise what you already do with RCE.
 
-## Connection
+## Connection setup
 
 ### Client listens, target connects
 
@@ -20,10 +20,10 @@ Here it's the opposite, first the RCE runs a command on the target that listens 
 
 It's less likely to succeed as the route from your address right back to the target is more likely affected by security measures like firewalls.
 
-## Languages
+## Connection method
 
-Target can propose several ways to open a connection, depending on the packages installed.
+Default setup is the standard `bash` but you can select multiple other types like `perl` and `python`, as the target can propose several ways to open a connection depending on the packages installed.
 
-Default setup is the standard `bash` but you can select multiple other types like `perl` and `python`.
+You can also experiment with new connection methods, add the new CLI commands to the panel Preferences and use it right away.
 ___
 <div align=right>Previous topic: [[Exploit]], Next topic: [[Window]]</div>
