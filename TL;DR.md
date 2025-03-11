@@ -8,9 +8,9 @@ TL;DR:
 - Various injection processes : `Default`, `Zip`, `Dios`
 - Database fingerprint : Basic error, Order By error, Blind vendor specific query
 - Script sandbox for `SQL` and `tampering`
-- Inject multiple targets
+- Exploits: UDF shell, Web shell, Reverse shell, SQL shell, Upload
 - Read and write files using injection
-- Remote exploits: `RCE`, `UDF`, `Web`, `SQL`, `Upload`
+- Inject multiple targets
 - Bruteforce password hash
 - Search for admin pages
 - Encode, decode and hash text
