@@ -1,4 +1,4 @@
-`💉jSQL` is checking from the slowest to the fastest strategy in order to identify the best usable and to get rows efficiently.
+`💉jSQL` is checking for the slowest to the fastest strategy in order to identify the best usable and to get rows efficiently.
 
 The slowest strategy gets a single character bit-by-bit with 7 requests, the fastest strategy gets large chunks of text with a single query.
 
@@ -7,7 +7,7 @@ The simplest strategy shows the rows directly in the source page, the worst usab
 > [!NOTE]
 > Open a [discussion](https://github.com/ron190/jsql-injection/discussions) to share about additional strategies you know.
 
-The following pseudo-code describe the extraction methods from the simplest to the most convoluted.
+The following pseudo-code describes the extraction methods from the simplest to the most convoluted.
 
 ## 1. Union — `union [select]`
 Union-based is the standard strategy that extracts the most chars with the least amount of queries.
@@ -38,16 +38,16 @@ select row then show row in internal error message
 ```
 
 ## 4. Blind — `and [select]=true`
-For various reasons you may not get the result directly in the response, nevertheless target can show a specific given text for a specific query.
+You may not get the result directly in the response for various reasons, nevertheless the target may still display a specific given text for a specific query.
 
-It means you can query the database to get an exact response like `Yes` or `No` depending on the text in the response.
+It means you can query the database and confirm or infirm any statement and receive the answer `Yes` or `No` depending on the text in the response.
 
-Additionally each letter can be translated into its ASCII integer code, which in turn can be split into its binary components:
+Taken into account that each letter can be translated into its ASCII integer code, which in turn can be split into its binary components:
 ```
 char:'a' ➡️ ascii:97 ➡️ bin:1100001
 ```
 
-You can thus query the entire result bit-by-bit and char-by-char, even when the target does not return anything directly. However it's significantly slower than `Union` or `Error`.
+Then you can query the entire result bit-by-bit and char-by-char, even when the target does not return anything directly. However it's significantly slower than `Union` or `Error`.
 ```sh
 if Nth bit of char X in the row is 1
 then 🟢 show page A
@@ -58,11 +58,11 @@ else 🔴 show page B
 ```
 
 ## 5. Time — `and if([select], sleep())`
-Here is when the target does not even return anything in the page, no SQL result, no specific text related to the query.
+In that use case the target does not even return anything in the page, no SQL result, no specific text related to the query.
 
-With Time the criteria allowing to query the database for `Yes` and `No` is the delay required by the target to load.
+With Time the statement confirmation for `Yes` or `No` is the delay required by the target to respond.
 
-Like Blind the entire result is built bit-by-bit. It's also even slower than `Blind` and depends strongly on the network quality and on target reliability, consequently you may get corrupted chars as the loading time is not strictly reliable.
+Like Blind the entire result is built bit-by-bit. It's also even slower than `Blind` and depends strongly on the network quality and on the target reliability, consequently you may get corrupted chars as the loading time is not strictly reliable.
 ```sh
 if Nth bit of char X in the row is 1
 then 🟢 sleep 5s
@@ -75,7 +75,7 @@ else 🔴 do-nothing
 ## 6. Multibit — `and id=[select]`
 Binary representation of chars can be processed more efficiently than Blind if you can get groups of bits, yet the target requires a set of 7 distinct responses to match any of the possible groups of `Yes` and `No` combination.
 
-Applicable use case is when you can query by id and you get distinct content for every id (eg. `?id=1`, `?id=2`, etc).
+An applicable use case is when you are loading a page by id and get a distinct content for each id, like on a commerce website (eg. `?id=1`, `?id=2`, etc).
 ```sh
      if Nth bit-group of char X in row is 000 then 🔴🔴🔴 show page A
 else if Nth bit-group of char X in row is 001 then 🔴🔴🟢 show page B
