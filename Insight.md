@@ -23,7 +23,7 @@ Each database engine uses its own SQL syntax making the injection process unreli
 1. Fingerprint by incorrect `ORDER BY` : query with wrong column name to get specific engine error message
 1. Fingerprint by engine specific function : call a method that works only on a given engine
 > [!NOTE]
-> Open a [issue](https://github.com/ron190/jsql-injection/issues) to share about other techniques you know.
+> Create an [issue](https://github.com/ron190/jsql-injection/issues) to share other techniques you know.
 
 ## Strategies
 The pattern of queries can take various forms which may or may not work, the goal is to find at least one strategy working in that specific order : `Time`, `Blind`, `Multibit`, `Error`, `Stack` and `Union`.
