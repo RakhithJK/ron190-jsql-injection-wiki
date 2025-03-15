@@ -1,29 +1,33 @@
 The RCE security breach represents the next attack vector after SQL injection, however RCE also provides access to the 3rd layer of security concern: the reverse shell.
 
-Rev shell is a direct connection between you and the target, it allows to execute system commands similarly to RCE but with closer affinity, like SSH but with neither encryption nor authentication.
+Rev shell is a direct connection between you and the target, it allows to execute system commands similarly to RCE but with closer affinity, like SSH but with getting rid of encryption and authentication with also the capacity to bypass firewalls.
 
-## Built-in socket
+## Built-in socket without netcat
+
+![image](https://github.com/user-attachments/assets/5c9a338c-cd43-438a-877c-69624633e293)
 
 jSQL provides a built-in java socket that makes the rev shell really easy to setup compared to what you do usually with external tools like netcat.
 
-The minimal setup of rev shell is just a matter of one click, likewise what you do with RCE already with a single click.
+The minimal setup for a rev shell is just matter of one single click, likewise what you do with RCE already with a click.
 
 ## Connection setup
 
-### Client listens, target connects
+### Your client listens, the target connects
 
 That mode requires first to listen on your side on a specific port, then to run a command on the target which connects back directly to your address on that port.
 
-### Target listens, client connects
+As the remote system has usually access to the web for system and security upgrades, it may also connect back to your IP address without any firewall detection.
+
+### The target listens, your client connects
 
 Here it's the opposite, first the RCE runs a command on the target that listens on a specific port, then you connect back to the target.
 
-It's less likely to succeed as the route from your address right back to the target is more likely affected by security measures like firewalls.
+It's less likely to succeed as the route right back to the target from your IP address is more likely blocked by security measures like firewalls.
 
 ## Connection method
 
-Default setup is the standard `bash` but you can select multiple other types like `perl` and `python`, as the target can propose several ways to open a connection depending on the packages installed.
+Default setup is the standard `bash` though you can select multiple other types like `perl` or `python`, as the target can propose limited ways to open a connection depending on the packages installed.
 
-You can also experiment with new connection methods, add the new CLI commands to the panel Preferences and use it right away.
+You can also experiment with new connection methods and add the CLI commands to the panel Preferences and use it right away.
 ___
 <div align=right>Previous topic: [[Exploit]], Next topic: [[Window]]</div>
