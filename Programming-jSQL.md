@@ -1,11 +1,11 @@
-`💉jSQL` runs on 27k lines of code that can break anytime when code is added therefore it requires tests to prevent regressions:
+The app runs on 27k lines of code that can break anytime when code is added therefore it requires tests to prevent regressions:
 
 1. Unit tests run and process stops if any failure is detected
 1. Then integration tests run, and process also stops if any test fails
 1. Finally a new version is released if all tests pass
 
 > [!NOTE]
-> jSQL is opened to programmers, contact the developer directly or open a PR on GitHub, also you can review the list of new features on [Projects](https://github.com/ron190/jsql-injection/projects) and [Roadmap](https://github.com/ron190/jsql-injection/wiki/Roadmap).
+> `💉jSQL` is opened to programmers, contact the developer directly or open a PR on GitHub, also you can review the list of new features on [Projects](https://github.com/ron190/jsql-injection/projects) and [Roadmap](https://github.com/ron190/jsql-injection/wiki/Roadmap).
 
 ## Unit tests
 
