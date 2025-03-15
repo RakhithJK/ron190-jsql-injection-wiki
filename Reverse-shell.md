@@ -4,7 +4,7 @@ Rev shell is a direct connection between you and the target, it allows to execut
 
 ## Built-in socket without netcat
 
-![image](https://github.com/user-attachments/assets/5c9a338c-cd43-438a-877c-69624633e293)
+![image](https://github.com/user-attachments/assets/f8ea0822-425b-42e3-858f-92028dc35e35)
 
 jSQL provides a built-in java socket that makes the rev shell really easy to setup compared to what you do usually with external tools like netcat.
 
