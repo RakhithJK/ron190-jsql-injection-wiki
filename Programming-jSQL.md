@@ -63,18 +63,19 @@ subgraph Spring
 end
 subgraph Memory
     memory-other[("
-        Derby Mckoi
-        SQLite H2
         HSQLDB
+        SQLite
+        Derby
+        Mckoi
+        H2
     ")]   
 end
 subgraph DockerLamp [Docker]
-    subgraph "Apache + PHP<br>Connect: pdo mysqli mysql"
+    subgraph "Apache<br>PHP: pdo mysqli mysql"
         direction LR
-        mysql[(MySQL Postgres)]
-        shell(["/exploit"])
-        passwd(["/file"])  
-        udf(["/udf"])   
+        mysql[(MySQL Postgres<br>Derby HSQLDB<br>SQLite H2)]
+        shell(["exploit"])
+        passwd(["file"])  
     end   
 end
 subgraph DockerDdbOnly [Docker]
@@ -89,8 +90,7 @@ subgraph DockerDdbOnly [Docker]
 end
 gui -. "call" .-> shell
 mysql -. create .-> shell
-mysql -. add .-> udf
-mysql -. read .-> passwd
+mysql -. read/write .-> passwd
 junit -.-> gui
 junit --> model
 model & gui -.-> admin
