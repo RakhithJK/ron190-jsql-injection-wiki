@@ -1,6 +1,6 @@
-The RCE security breach represents the next attack vector after SQL injection, however RCE also provides access to the 3rd layer of security concern: the reverse shell.
+The RCE security breach represents the next attack vector after SQL injection, additionally RCE provides also access to the 3rd layer of security concern: the reverse shell.
 
-Rev shell is a direct connection between you and the target, it allows to execute system commands similarly to RCE but with closer affinity, like SSH but with getting rid of encryption and authentication with also the capacity to bypass firewalls.
+Rev shell is a direct connection between you and the target, it allows to execute system commands similarly to RCE but with closer affinity, like SSH but getting rid of encryption and authentication with also the firewall bypass.
 
 ## Built-in socket without netcat
 
@@ -8,9 +8,9 @@ Rev shell is a direct connection between you and the target, it allows to execut
 
 `💉jSQL` provides a built-in java socket that makes the rev shell really easy to setup compared to what you do usually with external tools like netcat.
 
-The minimal setup for a rev shell is just a matter of one single click, likewise what you do with RCE already with a click.
+The minimal setup for a rev shell is just the matter of a single click, similarly to how RCE setup is done with a click.
 
-## Connection setup
+## Connection direction
 
 ### Your client listens, the target connects
 
