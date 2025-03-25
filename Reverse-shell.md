@@ -2,6 +2,12 @@ The RCE security breach represents the next attack vector after SQL injection, a
 
 Rev shell is a direct connection between you and the target, it allows to execute system commands similarly to RCE but with closer affinity, like SSH but getting rid of encryption and authentication with also the firewall bypass.
 
+> [!IMPORTANT]
+> This content is delivered for education purpose and security concern, to use on a controlled environment.
+
+> [!TIP]
+> Share also your concern and add new techniques, open a pull request.
+
 ## Built-in socket without netcat
 
 ![image](https://github.com/user-attachments/assets/f8ea0822-425b-42e3-858f-92028dc35e35)
