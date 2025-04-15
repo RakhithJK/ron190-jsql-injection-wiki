@@ -28,7 +28,7 @@ select row then show row
 ```
 
 ## 3. Error — `cast([select] as numeric)`
-Database engines may contain buggy syntax processor which can be triggered by a specific forged SQL query. The result appears directly in a error message returned by the database however with a size reduced significantly.
+Database engines may contain buggy syntax processor which can be triggered by a specific forged SQL query. The result appears directly in the error message returned by the database, however with a size reduced significantly.
 
 Error strategy gets the SQL results directly in the response so it's still really efficient, particularly useful when Union strategy is not working.
 ```sh
@@ -38,19 +38,19 @@ select row then show row in internal error message
 ```
 
 ## 4. Blind — `and [select]=true`
-You may not get the result directly in the response for various reasons, nevertheless the target may still display a specific given text for a specific query.
+You may not get the result directly in the response for various reasons, nevertheless the target may still answer back to your query and display a specific given text for a specific query.
 
 It means you can query the database and confirm or infirm any statement and receive the answer `Yes` or `No` depending on the text in the response.
 
-### 4.a Blind bit
-Provided that each letter can be translated into its ASCII integer code, which in turn can be split into its binary components :
+### 4.a Blind bit — in parallel
+Given that each letter can be translated into its ASCII integer code, which in turn can be split into its binary components :
 ```
 char:'a' ➡️ ascii:97 ➡️ bin:1100001
 ```
 
-Then it means you can query the entire result bit-by-bit and char-by-char, even when the target does not return anything directly. However it's significantly slower than `Union` or `Error`, but faster than `Blind bin` as every bits can be called in parallel.
+Then it means you can query the entire results bit-by-bit and char-by-char, and even when the target does not return anything directly. However it's significantly slower than `Union` or `Error`, but also faster than `Blind bin` as every bits can be fetched in parallel.
 ```sh
-if Nth bit of char X in the row is 1
+if Nth bit of ascii char X in the row is 1
 then 🟢 show page A
 else 🔴 show page B
 
@@ -58,28 +58,29 @@ else 🔴 show page B
 ➡️ pages:🟢;🟢;🔴;🔴;🔴;🔴;🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:'a' in 7 requests
 ```
 
-### 4.a Blind bin
-As any letter can be translated into its ASCII integer code from a range between 32 and 127, you can check if char is up or below the mid boundary to identify the char :
+### 4.a Blind bin — in sequence
+As any letter can be translated into its ASCII integer code from a range between 32 and 127, you can apply algorithm binary search.
+
+Check char is up or below the mid range boundary, then continue the same process until the mid boundary is reduced to its minimum, and finally identify the char :
 ```
-char:'a' ➡️ ascii:97 ➡️ low:32 🟢mid>=79? high:127 ➡️ low:79 🔴mid>=103? high:127 ➡️ ... ➡️ low:97 🔴mid>=97? high:97
+char:'a' ➡️ ascii:97 ➡️ bin search 97 in range 32 and 127 ?
+low:32 🟢mid>=79? high:127 ➡️ low:79 🔴mid>=103? high:127 ➡️ ... ➡️ low:97 🟢mid>=97? high:97
 ```
 
-So apply algorithm binary search to query char-by-char, but you need to wait for each boundary check which prevents parallel execution.
+So you can apply algorithm binary search to query char-by-char, but you need to wait for each boundary checks, which prevents parallel execution.
 ```sh
 if char X in range between low and high boundaries
 then 🟢 show page A
 else 🔴 show page B
 
 ↘️ ascii(X in the row) between low and high boundaries is 🟢 or 🔴 ?
-➡️ pages:🟢➡️🔴➡️🟢➡️🟢➡️🔴➡️🔴➡️🟢 ➡️ ascii:97 ➡️ char:'a' in 7 requests
+➡️ pages:🟢➡️🔴➡️🟢➡️... ➡️ ascii:97 ➡️ char:'a' in 7 requests
 ```
 
 ## 5. Time — `and if([select], sleep())`
-In that use case the target does not even return anything in the page, no SQL result, no specific text related to the query.
+When the target does not even return anything in the page, no SQL result, no specific text related to the query, you can still create statement confirmation for `Yes` or `No` with the delay required by the target to answer.
 
-With Time the statement confirmation for `Yes` or `No` is the delay required by the target to respond.
-
-Like Blind the entire result is built bit-by-bit. It's also even slower than `Blind` and depends strongly on the network quality and on the target reliability, consequently you may get corrupted chars as the loading time is not strictly reliable.
+Like Blind the entire results is built bit-by-bit. It's also even slower than `Blind` and depends strongly on the network quality and on the target reliability, consequently you may get corrupted chars as the loading time is not strictly reliable.
 ```sh
 if Nth bit of char X in the row is 1
 then 🟢 sleep 5s
@@ -92,7 +93,7 @@ else 🔴 do-nothing
 ## 6. Multibit — `and id=[select]`
 Binary representation of chars can be processed more efficiently than Blind if you can get groups of bits, yet the target requires a set of 7 distinct responses to match any of the possible groups of `Yes` and `No` combination.
 
-An applicable use case is when you are loading a page by id and get a distinct content for each id, like on a commerce website (eg. `?id=1`, `?id=2`, etc).
+Typical use case is a market site loading a page by id and returning a distinct content for each id (eg. `?id=1`, `?id=2`, etc).
 ```sh
      if Nth bit-group of char X in row is 000 then 🔴🔴🔴 show page A
 else if Nth bit-group of char X in row is 001 then 🔴🔴🟢 show page B
