@@ -42,7 +42,7 @@ Choose options hash type and chars range to define the source text to find, then
 
 Text encoding and decoding is trivial, though often needed during target analysis and CTF.
 
-Set text on the top and select method encode or decode, the result displays on the bottom.
+Set text on top and select method encode or decode, the result displays on the bottom.
 
 ## `Batch scan` — injection
 ![image](https://github.com/user-attachments/assets/98776670-0193-426e-b854-0165f8048b12)
