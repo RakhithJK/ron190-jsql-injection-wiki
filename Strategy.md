@@ -42,12 +42,13 @@ You may not get the result directly in the response for various reasons, neverth
 
 It means you can query the database and confirm or infirm any statement and receive the answer `Yes` or `No` depending on the text in the response.
 
-Taken into account that each letter can be translated into its ASCII integer code, which in turn can be split into its binary components:
+### 4.a Blind bit
+Provided that each letter can be translated into its ASCII integer code, which in turn can be split into its binary components :
 ```
 char:'a' ➡️ ascii:97 ➡️ bin:1100001
 ```
 
-Then you can query the entire result bit-by-bit and char-by-char, even when the target does not return anything directly. However it's significantly slower than `Union` or `Error`.
+Then it means you can query the entire result bit-by-bit and char-by-char, even when the target does not return anything directly. However it's significantly slower than `Union` or `Error`, but faster than `Blind bin` as every bits can be called in parallel.
 ```sh
 if Nth bit of char X in the row is 1
 then 🟢 show page A
@@ -55,6 +56,22 @@ else 🔴 show page B
 
 ↘️ Nth bit of ascii(X in the row) from 1 to 7 is 🟢 or 🔴 ?
 ➡️ pages:🟢;🟢;🔴;🔴;🔴;🔴;🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:'a' in 7 requests
+```
+
+### 4.a Blind bin
+As any letter can be translated into its ASCII integer code from a range between 32 and 127, you can check if char is up or below the mid boundary to identify the char :
+```
+char:'a' ➡️ ascii:97 ➡️ low:32 🟢mid>=79? high:127 ➡️ low:79 🔴mid>=103? high:127 ➡️ ... ➡️ low:97 🔴mid>=97? high:97
+```
+
+So apply algorithm binary search to query char-by-char, but you need to wait for each boundary check which prevents parallel execution.
+```sh
+if char X in range between low and high boundaries
+then 🟢 show page A
+else 🔴 show page B
+
+↘️ ascii(X in the row) between low and high boundaries is 🟢 or 🔴 ?
+➡️ pages:🟢➡️🔴➡️🟢➡️🟢➡️🔴➡️🔴➡️🟢 ➡️ ascii:97 ➡️ char:'a' in 7 requests
 ```
 
 ## 5. Time — `and if([select], sleep())`
