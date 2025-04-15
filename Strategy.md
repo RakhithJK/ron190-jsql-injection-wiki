@@ -7,6 +7,9 @@ The simplest strategy shows the rows directly in the source page, the worst usab
 > [!NOTE]
 > Create an [issue](https://github.com/ron190/jsql-injection/issues) to share additional strategies you know.
 
+> [!TIP]
+> Switch to any confirmed strategy from the menu in the address bar, and compare the process behavior in the logs.
+
 The following pseudo-code describes the extraction methods from the simplest to the most convoluted.
 
 ## 1. Union — `union [select]`
