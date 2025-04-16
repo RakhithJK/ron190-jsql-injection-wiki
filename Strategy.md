@@ -51,7 +51,7 @@ Given that each letter can be translated into its ASCII integer code, which in t
 char:'a' ➡️ ascii:97 ➡️ bin:1100001
 ```
 
-Then it means you can query the entire results bit-by-bit and char-by-char, and even when the target does not return anything directly. However it's significantly slower than `Union` or `Error`, but also faster than `Blind bin` as every bits can be fetched in parallel.
+Then it means you can query the entire results bit-by-bit and char-by-char, even when the target does not return anything directly. It's significantly slower than `Union` or `Error`, though also faster than `Blind bin` as every bits can be fetched in parallel.
 ```sh
 if Nth bit of ascii char X in the row is 1
 then 🟢 show page A
@@ -62,15 +62,15 @@ else 🔴 show page B
 ```
 
 ### 4.a Blind bin — in sequence
-As any letter can be translated into its ASCII integer code from a range between 32 and 127, you can apply algorithm binary search.
+As any letter can be translated into its ASCII integer code from a range between 32 and 127, you can apply algorithm binary search instead of `Blind bit` for example when database does not provide bitwise feature.
 
-Check char is up or below the mid range boundary, then continue the same process until the mid boundary is reduced to its minimum, and finally identify the char :
+You check that char is up or below the mid range boundary, then continue until the mid boundary is reduced to its minimum and finally identify the char :
 ```
 char:'a' ➡️ ascii:97 ➡️ bin search 97 in range 32 and 127 ?
-low:32 🟢mid>=79? high:127 ➡️ low:79 🔴mid>=103? high:127 ➡️ ... ➡️ low:97 🟢mid>=97? high:97
+32> 🟢mid>=79? >127 ➡️ 79> 🔴mid>=103? >127 ➡️ ... ➡️ 97> 🟢mid>=97? >97
 ```
 
-So you can apply algorithm binary search to query char-by-char, but you need to wait for each boundary checks, which prevents parallel execution.
+So you query char-by-char but you need to wait for each boundary checks in sequence as it prevents parallel execution.
 ```sh
 if char X in range between low and high boundaries
 then 🟢 show page A
