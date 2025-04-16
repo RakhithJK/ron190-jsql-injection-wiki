@@ -26,7 +26,7 @@ Each database engine uses its own SQL syntax making the injection process unreli
 > Create an [issue](https://github.com/ron190/jsql-injection/issues) to share other techniques you know.
 
 ## Strategies
-The query patterns can take various forms which may or may not work, the goal is to find the best effective strategy working when checking in that specific order : `Time`, `Blind`, `Multibit`, `Error`, `Stack` and `Union`.
+The query patterns can take various forms which may or may not work, the goal is to find the best effective strategy working when checking in that specific order : `Time bit`, `Blind bin`, `Blind bit`, `Multibit`, `Error`, `Stack` and `Union`.
 
 # Optimizations
 Improvements applied during the process are key for lowering the loading time, to decrease the number of queries, and for reducing the query size :
