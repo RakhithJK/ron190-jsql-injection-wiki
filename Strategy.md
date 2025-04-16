@@ -33,7 +33,7 @@ select row then show row
 ## 3. Error — `cast([select] as numeric)`
 Database engines may contain buggy syntax processor which can be triggered by a specific forged SQL query. The result appears directly in the error message returned by the database, however with a size reduced significantly.
 
-Error strategy gets the SQL results directly in the response so it's still really efficient, particularly useful when Union strategy is not working.
+Error strategy gets the SQL results directly in the response so it's still really efficient, particularly useful when `Union` strategy is not working.
 ```sh
 select row then show row in internal error message
 
@@ -83,7 +83,7 @@ else 🔴 show page B
 ## 5. Time — `and if([select], sleep())`
 When the target does not even return anything in the page, no SQL result, no specific text related to the query, you can still create statement confirmation for `Yes` or `No` with the delay required by the target to answer.
 
-Like Blind the entire results is built bit-by-bit. It's also even slower than `Blind` and depends strongly on the network quality and on the target reliability, consequently you may get corrupted chars as the loading time is not strictly reliable.
+Like `Blind bit` the entire results is built bit-by-bit. And it's also even slower than `Blind` and depends strongly on the network quality and on the target reliability, consequently you may get corrupted chars as the loading time is not strictly reliable.
 ```sh
 if Nth bit of char X in the row is 1
 then 🟢 sleep 5s
@@ -94,7 +94,7 @@ else 🔴 do-nothing
 ```
 
 ## 6. Multibit — `and id=[select]`
-Binary representation of chars can be processed more efficiently than Blind if you can get groups of bits, yet the target requires a set of 7 distinct responses to match any of the possible groups of `Yes` and `No` combination.
+Bitwise representation of chars can be processed more efficiently than `Blind` if you can get groups of bits, yet the target requires a set of 7 distinct responses to match any of the possible groups of `Yes` and `No` combination.
 
 Typical use case is a market site loading a page by id and returning a distinct content for each id (eg. `?id=1`, `?id=2`, etc).
 ```sh
@@ -119,7 +119,8 @@ else if Nth bit-group of char X in row is 111 then 🟢🟢🟢 show page G
 ||Speed|Read<br>bits|Page<br>Diff|Show<br>rows|Show on<br>`INSERT`|Show on<br>`UPDATE`|Show on<br>`DELETE`
 |-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |`Time`|:snail::snail::snail:|✔||❌|❌|❌|❌
-|`Blind`|:snail::snail:|✔|✔|❌|❌|❌|❌
+|`Blind bin`|:snail::snail:||✔|❌|❌|❌|❌
+|`Blind bit`|:snail::snail:|✔|✔|❌|❌|❌|❌
 |`Multibit`|:snail:|✔|✔|❌|❌|❌|❌
 |`Error`|:zap:|||✔|✔|✔|✔
 |`Stack`|:zap::zap::zap:|||(✔)|❌|❌|❌
