@@ -118,7 +118,7 @@ else if Nth bit-group of char X in row is 111 then 🟢🟢🟢 show page G
 
 ||Speed|Read<br>bits|Page<br>Diff|Show<br>rows|Show on<br>`INSERT`|Show on<br>`UPDATE`|Show on<br>`DELETE`
 |-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|`Time`|:snail::snail::snail:|✔||❌|❌|❌|❌
+|`Time bit`|:snail::snail::snail:|✔||❌|❌|❌|❌
 |`Blind bin`|:snail::snail:||✔|❌|❌|❌|❌
 |`Blind bit`|:snail::snail:|✔|✔|❌|❌|❌|❌
 |`Multibit`|:snail:|✔|✔|❌|❌|❌|❌
