@@ -14,7 +14,7 @@ Rev shell is a direct connection between you and the target, it allows to execut
 
 `💉jSQL` provides a built-in java socket that makes the rev shell really easy to setup compared to what you do usually with external tools like netcat.
 
-The minimal setup for a rev shell is just the matter of a single click, similarly to how RCE setup is done with a click.
+The minimal setup for a rev shell is just the matter of a single click, similarly to how RCE is setup with a click.
 
 ## Connection direction
 
@@ -26,13 +26,13 @@ As the remote system has usually access to the web for system and security upgra
 
 ### The target listens, your client connects
 
-Here it's the opposite, first the RCE runs a command on the target that listens on a specific port, then you connect back to the target.
+It's the opposite direction than previous setup, first the RCE runs a command on the target that listens on a specific port, then you connect back to the target.
 
 It's less likely to succeed as the route right back to the target from your IP address is more likely blocked by security measures like firewalls.
 
 ## Connection method
 
-Default setup is the standard `bash` though you can select multiple other types like `perl` or `python`, as the target can propose limited ways to open a connection depending on the packages installed.
+Default setup is the standard `bash`, though you can select multiple other types like `perl` or `python`, as the target can propose limited ways to open a connection depending on the packages installed.
 
 You can also experiment with new connection methods and add the CLI commands to the panel Preferences and use it right away.
 ___
