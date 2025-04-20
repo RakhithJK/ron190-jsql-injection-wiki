@@ -10,7 +10,7 @@
 1. [[Parameter|Parameter#]]<br>
 1. [[Preference|Preference#]]<br>
 1. [[Database|Database#]]<br>
-1. [[Programming jSQL|Programming jSQL#]]<br>
+1. [[Programming|Programming#]]<br>
 1. [[Test script|Test script#]]<br>
 1. [[Roadmap|Roadmap#]]<br>
 1. [[Changelog|Changelog]]
