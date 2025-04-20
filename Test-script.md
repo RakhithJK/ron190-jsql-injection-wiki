@@ -19,4 +19,4 @@ while ($row = $result->fetch_array($result, MYSQLI_NUM))
     echo join(',', $row);
 ```
 ___
-<div align=right>Previous topic: [[Programming jSQL]], Next topic: [[Roadmap]]</div>
+<div align=right>Previous topic: [[Programming]], Next topic: [[Roadmap]]</div>
