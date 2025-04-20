@@ -1,4 +1,4 @@
-The app runs on 27k lines of code that can break anytime when code is added therefore it requires tests to prevent regressions:
+The app runs on 30k lines of code that can break anytime when code is added, therefore it requires tests to prevent regressions:
 
 1. Unit tests run and process stops if any failure is detected
 1. Then integration tests run, process also stops if any test fails
@@ -17,7 +17,7 @@ Untriggered code means either it's useless or it does not run as expected.
 
 ## Integration tests
 
-Integration testing checks that the components interact properly and validate that they access the expected external resources.
+Integration testing checks that the components interact properly and validate that they access expected external resources.
 
 The following components must properly communicate during integration tests on :octocat:`GitHub Actions`:
 
@@ -34,16 +34,16 @@ The new version is then available to download, also 3rd party platforms like Kal
 
 ## Generated documentation — [Maven site](https://ron190.github.io/jsql-injection/site/index.html)
 
-Every time the code changes and the tests are running fine then the Maven docs and metrics are auto-generated and published on GitHub:
+Every time the code changes and the tests are running fine then the Maven docs and metrics are auto-generated and published to GitHub:
 - Javadoc describes classes and methods
-- Reports from Surefire and Failsafe are showing the unit tests and integration tests with execution time
-- Dependency reports are listing the available version updates, and more
+- Reports from Surefire and Failsafe show the unit tests and integration tests with execution time
+- Dependency reports list the available version updates, and more
 
 > [!TIP]
 > Open [Maven site](https://ron190.github.io/jsql-injection/site/index.html) for detailed metrics describing the internal modules `Model` and `View`.
 
 ### 3rd party documentation
-External static code platforms are also triggered on commit and are producing additional quality reports:
+External static code platforms are also triggered on commit and are producing additional quality reports :
 * [Sonar report](https://sonarcloud.io/project/overview?id=ron190%3Ajsql-injection) measures code complexity, duplication and code smell
 * [Codecov report](https://app.codecov.io/gh/ron190/jsql-injection) displays graphical code coverage
 * [Codacy report](https://app.codacy.com/gh/ron190/jsql-injection) processes additional quality rules
