@@ -1,4 +1,4 @@
-Welcome to `💉jSQL` wiki, use the side bar to read about [[features|TL;DR]], [[strategy|Strategy]], [[programming|Programming jSQL]] and more.
+Welcome to `💉jSQL` wiki, use the side bar to read about [[features|TL;DR]], [[strategy|Strategy]], [[programming|Programming]] and more.
 
 Also you can support the development : 
 - Add a `⭐Star` to the project
