@@ -12,9 +12,9 @@ The theme you select is saved and applied on the next application startup.
 
 The language of the Java runtime is used by default, though you can select another language among dozen available.
 
-Internationalization (i18n) displays buttons, menus and labels with the language selected but only if the text is bundled, so some text can still be displayed in English when the translation missing for a component.
+Internationalization (i18n) displays buttons, menus and labels with the language selected but only if the text is bundled, so some text can still be displayed in English when the translation is missing for a component.
 
-Also your JVM language may not be bundled at all, in that case English is used by default, in that case contribute and translate the missing text (see next paragraph).
+Also your JVM language may not be bundled at all, in that case English is used by default and you're invited to contribute and to translate the missing text (see next paragraph).
 
 The language you select is saved and applied also on the next application startup.
 
@@ -26,7 +26,7 @@ The language you select is saved and applied also on the next application startu
 
 Languages currently available are bundled in the app but some text translation may be missing and will be displayed in English.
 
-Contribute to translate the remaining text missing and click on Send, your report will be posted on GitHub and will be integrated into the future release.
+Contribute to translate the remaining text missing and click on Send, your report will be posted on GitHub and will be integrated to the next release.
 
 > [!TIP]
 > One single text you translate makes i18n progress. Use the panel to identify the latest text that remains to translate and send your version.
