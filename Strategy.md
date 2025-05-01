@@ -83,14 +83,20 @@ else 🔴 show page B
 ## 5. Time — `and if([select], sleep())`
 When the target does not even return anything in the page, no SQL result, no specific text related to the query, you can still create statement confirmation for `Yes` or `No` with the delay required by the target to answer.
 
-Like `Blind bit` the entire results is built bit-by-bit. And it's also even slower than `Blind` and depends strongly on the network quality and on the target reliability, consequently you may get corrupted chars as the loading time is not strictly reliable.
-```sh
-if Nth bit of char X in the row is 1
-then 🟢 sleep 5s
-else 🔴 do-nothing
+Like `Blind` the entire results can be built either bit-by-bit or by mid boundary. And it's also even slower than `Blind` and depends strongly on the network quality and on the target reliability, consequently you may get corrupted chars as the loading time is not strictly reliable.
 
-↘️ Nth bit of ascii(X in the row) from 1 to 7 is 🟢 or 🔴 ?
-➡️ pages:🟢;🟢;🔴;🔴;🔴;🔴;🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:'a' in 7 requests
+### 5.a Time bit — in parallel
+```sh
+if Nth bit of ascii char X in the row is 1
+then 🟢 sleep 5s
+else 🔴 no sleep
+```
+
+### 5.a Time bin — in sequence
+```sh
+if char X in range between low and high boundaries
+then 🟢 sleep 5s
+else 🔴 no sleep
 ```
 
 ## 6. Multibit — `and id=[select]`
