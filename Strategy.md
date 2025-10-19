@@ -114,7 +114,7 @@ else if Nth bit-group of char X in row is 111 then 🟢🟢🟢 show page G
 ➡️ pages:🔴🔴🟢;🟢🔴🔴;🔴🔴🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:'a' in 3 requests
 ```
 
-## 7. DNS — `and call(result.bob.com)`
+## 7. Dns — `and call(result.bob.com)`
 
 🔄 Work in progress...
 
@@ -133,7 +133,8 @@ else if Nth bit-group of char X in row is 111 then 🟢🟢🟢 show page G
 |`Blind bin`|:snail::snail:||✔|❌|❌|❌|❌
 |`Blind bit`|:snail::snail:|✔|✔|❌|❌|❌|❌
 |`Multibit`|:snail:|✔|✔|❌|❌|❌|❌
-|`Error`|:zap:|||✔|✔|✔|✔
+|`Dns`|:zap:|||✔|✔|✔|✔
+|`Error`|:zap::zap:|||✔|✔|✔|✔
 |`Stack`|:zap::zap::zap:|||(✔)|❌|❌|❌
 |`Union`|:zap::zap::zap:|||✔|❌|❌|❌
 ___
