@@ -114,6 +114,10 @@ else if Nth bit-group of char X in row is 111 then 🟢🟢🟢 show page G
 ➡️ pages:🔴🔴🟢;🟢🔴🔴;🔴🔴🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:'a' in 3 requests
 ```
 
+## 7. DNS — `and call(result.bob.com)`
+
+🔄 Work in progress...
+
 ## Other strategies (not implemented yet)
 * DNS: mount a DNS server, inject target with calls to the DNS server subdomain then get result from DNS logs
 * Position: get `Boolean` result from a limited chars map, reducing from 7 to 3 queries
