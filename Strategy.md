@@ -69,7 +69,7 @@ else 🔴 show page B
 ➡️ pages:🟢;🟢;🔴;🔴;🔴;🔴;🟢 ➡️ bin:1100001 ➡️ ascii:97 ➡️ char:'a' in 7 requests
 ```
 
-### 4.a Blind bin — in sequence
+### 4.b Blind bin — in sequence
 As any letter can be translated into its ASCII integer code from a range between 32 and 127, you can apply algorithm binary search instead of `Blind bit` for example when database does not provide bitwise feature.
 
 You check that char is up or below the mid range boundary, then continue until the mid boundary is reduced to its minimum and finally identify the char :
@@ -102,7 +102,7 @@ then 🟢 sleep 5s
 else 🔴 no sleep
 ```
 
-### 5.a Time bin — in sequence
+### 5.b Time bin — in sequence
 ```sh
 if char X in range between low and high boundaries
 then 🟢 sleep 5s
