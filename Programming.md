@@ -71,7 +71,7 @@ subgraph Memory
     ")]   
 end
 subgraph DockerLamp [Docker]
-    subgraph "Apache<br>PHP: pdo mysqli mysql"
+    subgraph "Apache<br>PHP: mysqli mysql pdo"
         direction LR
         mysql[(MySQL Postgres<br>Derby HSQLDB<br>SQLite H2)]
         shell(["exploit"])
