@@ -5,7 +5,7 @@ The app runs on 30k lines of code that can break anytime when code is added, the
 1. Finally a new version is released when all tests pass
 
 > [!NOTE]
-> `💉jSQL` is opened to programmers, contact the developer directly or open a PR on GitHub, also you can review the list of new features on [Projects](https://github.com/ron190/jsql-injection/projects) and [Roadmap](https://github.com/ron190/jsql-injection/wiki/Roadmap).
+> `💉jSQL` is open to programmers, contact the developer directly or open a PR on GitHub, also you can review the list of new features on [Projects](https://github.com/ron190/jsql-injection/projects) and [Roadmap](https://github.com/ron190/jsql-injection/wiki/Roadmap).
 
 ## Unit tests
 
