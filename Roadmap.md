@@ -9,7 +9,6 @@
 - Routed query strategy
 - Connect to Digest/Kerberos API with HttpClient
 - Replace Docker with Kubernetes
-- Database fingerprinting: Boolean single query
 ```
 ## In progress
 ```
