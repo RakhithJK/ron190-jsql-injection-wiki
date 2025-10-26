@@ -39,7 +39,7 @@ select row then show row
 ## 3. Error — `cast([select] as numeric)`
 Database engines may contain buggy syntax processor which can be triggered by a specific forged SQL query. The result appears directly in the error message returned by the database, however with a size reduced significantly.
 
-Error strategy gets the SQL results directly in the response so it's still really efficient, particularly useful when `Union` strategy is not working.
+Error strategy gets the SQL results directly in the response so it's still really efficient, particularly useful when `Union` strategy is not working, even for query whose purpose is not to return any result like `INSERT`, `UPDATE` and `DELETE`.
 ```sh
 select row then show row in internal error message
 
@@ -174,7 +174,6 @@ dns -.-> model
 |`Union`|:zap::zap::zap:|||✔|❌|❌|❌|❌
 
 ## Other strategies (not implemented yet)
-* DNS: mount a DNS server, inject target with calls to the DNS server subdomain then get result from DNS logs
 * Position: get `Boolean` result from a limited chars map, reducing from 7 to 3 queries
 * Duality: combine `Time` with `Blind` to extract 2 bits directly
 * Ascii: convert each char to ASCII code and open matching page id similarly to `Multibit`
