@@ -43,7 +43,7 @@ Every time the code changes and the tests are running fine then the Maven docs a
 > Open [Maven site](https://ron190.github.io/jsql-injection/site/index.html) for detailed metrics describing the internal modules `Model` and `View`.
 
 ### 3rd party documentation
-External static code platforms are also triggered on commit and are producing additional quality reports :
+External static code platforms are also triggered on code push and are producing additional quality reports :
 * [Sonar report](https://sonarcloud.io/project/overview?id=ron190%3Ajsql-injection) measures code complexity, duplication and code smell
 * [Codecov report](https://app.codecov.io/gh/ron190/jsql-injection) displays graphical code coverage
 * [Codacy report](https://app.codacy.com/gh/ron190/jsql-injection) processes additional quality rules
