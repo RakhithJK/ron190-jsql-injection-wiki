@@ -111,7 +111,7 @@ else 🔴 no sleep
 
 <hr>
 
-## 6. Multibit — `and id=[select]`
+## 6. Multibit — `url?id=[select]`
 Bitwise representation of chars can be processed more efficiently than `Blind` if you can get groups of bits, yet the target requires a set of 7 distinct responses to match any of the possible groups of `Yes` and `No` combination.
 
 Typical use case is a market site loading a page by id and returning a distinct content for each id (eg. `?id=1`, `?id=2`, etc).
