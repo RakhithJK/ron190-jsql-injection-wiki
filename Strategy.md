@@ -90,7 +90,7 @@ else 🔴 show page B
 
 <hr>
 
-## 5. Time — `and if([select], sleep())`
+## 5. Time — `and if([select]=true, sleep())`
 When the target does not even return anything in the page, no SQL result, no specific text related to the query, you can still create statement confirmation for `Yes` or `No` with the delay required by the target to answer.
 
 Like `Blind` the entire results can be built either bit-by-bit or by mid boundary. And it's also even slower than `Blind` and depends strongly on the network quality and on the target reliability, consequently you may get corrupted chars as the loading time is not strictly reliable.
