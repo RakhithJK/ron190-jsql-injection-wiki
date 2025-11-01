@@ -128,7 +128,7 @@ else if Nth bit-group of char X in row is 111 then 🟢🟢🟢 show page G
 
 <hr>
 
-## 7. Dns — `and call(result.bob.com)`
+## 7. Dns — `and call([select].bob.com)`
 
 This definitive out-of-band strategy runs a query that calls your web domain with the SQL results as a subdomain, your domain then forward the Dns query to your machine that runs a local Dns server embedded into jSQL.
 
