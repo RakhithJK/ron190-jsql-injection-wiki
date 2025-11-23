@@ -7,5 +7,5 @@ Also you can support the development :
 - **Spread the word !**
 ___
 <div align=right>
-Next topic: [[TL;DR]]
+[[TL;DR :arrow_right:|TL;DR]]
 </div>
