@@ -36,4 +36,4 @@ Default setup is the standard `bash`, however you can select multiple other type
 
 You can also experiment with new connection methods that you add to the panel Preferences and use it right away.
 ___
-<div align=right>Previous topic: [[Exploit]], Next topic: [[Window]]</div>
+<div align=right>[[:arrow_left: Exploit|Exploit]] | [[Window :arrow_right:|Window]]</div>
