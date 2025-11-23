@@ -22,7 +22,7 @@ The language you select is saved and applied also on the next application startu
 [<img src=https://github.com/user-attachments/assets/26ca9703-4bdd-4a19-bbb2-2866ce47283b width=280/>](https://github.com/user-attachments/assets/26ca9703-4bdd-4a19-bbb2-2866ce47283b)
 [<img src=https://github.com/user-attachments/assets/48406631-38ec-4f47-b566-712d3d83e676 width=280/>](https://github.com/user-attachments/assets/48406631-38ec-4f47-b566-712d3d83e676)
 
-# I18n user translation
+# Custom i18n translation
 
 Languages currently available are bundled in the app but some text translation may be missing and will be displayed in English.
 
@@ -37,4 +37,4 @@ Contribute to translate the remaining text missing and click on Send, your repor
 
 🔄 Work in progress...
 ___
-<div align=right>Previous topic: [[Exploit]], Next topic: [[SQL Engine]]</div>
+<div align=right>[[:arrow_left: Exploit|Exploit]] | [[SQL Engine :arrow_right:|SQL Engine]]</div>
