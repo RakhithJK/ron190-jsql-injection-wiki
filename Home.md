@@ -6,6 +6,4 @@ Also you can support the development :
 - **Fork** the project and improve the code and the wiki
 - **Spread the word !**
 ___
-<div align=right>
-[[TL;DR :arrow_right:|TL;DR]]
-</div>
+<div align=right>Next topic: [[TL;DR]]</div>
