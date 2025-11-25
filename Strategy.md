@@ -179,4 +179,4 @@ dns -.-> model
 * Ascii: convert each char to ASCII code and open matching page id similarly to `Multibit`
 
 ___
-<div align=right>[[:arrow_left: General|General]] | [[Insight :arrow_right:|Insight]]</div>
+<div align=right>Previous topic: [[General]], Next topic: [[Insight]]</div>
