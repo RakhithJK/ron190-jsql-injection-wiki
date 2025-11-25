@@ -37,4 +37,4 @@ Contribute to translate the remaining text missing and click on Send, your repor
 
 🔄 Work in progress...
 ___
-<div align=right>Previous topic: [[Exploit]], Next topic: [[SQL Engine]]</div>
+<div align=right>Previous topic: [[Reverse shell]], Next topic: [[SQL Engine]]</div>
