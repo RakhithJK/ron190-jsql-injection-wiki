@@ -39,4 +39,4 @@ Improvements applied during the process are key for lowering the loading time, t
 * Bitwise queries in parallel : chars bitwise form is queried instead of ASCII form to avoid slower sequential "binary search"
 
 ___
-<div align=right>[[:arrow_left: Strategy|Strategy]] | [[Exploit :arrow_right:|Exploit]]</div>
+<div align=right>Previous topic: [[Strategy]], Next topic: [[Exploit]]</div>
