@@ -1,7 +1,6 @@
 `💉jSQL` generates default SQL syntax based on a template which is editable in tab SQL Engine, allowing to live-debug and optimize queries on the fly for current identified engine.
 
-[<img width="600" src="https://github.com/user-attachments/assets/1f589f35-3861-4aa9-92ae-32401a543fbf" />](https://github.com/user-attachments/assets/1f589f35-3861-4aa9-92ae-32401a543fbf)
-
+[<img width="665" src="https://github.com/user-attachments/assets/42a23418-aed6-4c6a-b252-e926ffe68412" />](https://github.com/user-attachments/assets/42a23418-aed6-4c6a-b252-e926ffe68412)
 
 <hr>
 Any SQL part is defined by a unique `${tag}` and all tags are replaced by its concrete value in the final query.
