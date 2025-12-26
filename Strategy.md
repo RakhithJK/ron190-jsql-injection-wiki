@@ -137,10 +137,10 @@ Multiple factors limit the content like the domain length and chars but aggregat
 To test it locally just set your system Dns address to your computer address instead of the usual box address.
 ```mermaid
 graph LR
-subgraph "Registrar or Local DNS"
+subgraph "Registrar<br>or Local DNS"
     registrar([bob.com ➡️ 1.2.3.4])
 end
-subgraph "Apache PHP"
+subgraph "Apache<br>PHP"
     mysql[(MySQL)]
 end  
 subgraph jSQL Injection on 1.2.3.4
@@ -151,9 +151,9 @@ subgraph jSQL Injection on 1.2.3.4
 end
 
 gui -.-> model
-mysql -. "2️⃣ call mysql-v8.bob.com" .-> registrar
-registrar -. 3️⃣<br>forward .-> dns
-model -. "1️⃣<br>select version().bob.com" .-> mysql
+mysql -. "call mysql-v8.bob.com<br>2️⃣" .-> registrar
+registrar -. forward<br>3️⃣ .-> dns
+model -. "select version().bob.com<br>1️⃣" .-> mysql
 dns -.-> model
 ```
 
