@@ -151,9 +151,9 @@ subgraph jSQL Injection on 1.2.3.4
 end
 
 gui -.-> model
-mysql -. "2️⃣ call<br>mysql-v8.bob.com" .-> registrar
-registrar -. 3️⃣ forward .-> dns
-model -. "1️⃣ select version().bob.com" .-> mysql
+mysql -. "2️⃣ call mysql-v8.bob.com" .-> registrar
+registrar -. 3️⃣<br>forward .-> dns
+model -. "1️⃣<br>select version().bob.com" .-> mysql
 dns -.-> model
 ```
 
