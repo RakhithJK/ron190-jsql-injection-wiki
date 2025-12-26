@@ -137,7 +137,7 @@ Multiple factors limit the content like the domain length and chars but aggregat
 To test it locally just set your system Dns address to your computer address instead of the usual box address.
 ```mermaid
 graph LR
-subgraph Registrar
+subgraph "Registrar or Local DNS"
     registrar([bob.com ➡️ 1.2.3.4])
 end
 subgraph "Apache PHP"
