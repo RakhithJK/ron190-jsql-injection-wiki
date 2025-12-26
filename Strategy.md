@@ -138,7 +138,7 @@ To test it locally just set your system Dns address to your computer address ins
 ```mermaid
 graph LR
 subgraph "Registrar<br>or Local DNS"
-    registrar([bob.com ➡️ 1.2.3.4])
+    registrar([bob.com<br>⬇️<br>1.2.3.4])
 end
 subgraph "Apache<br>PHP"
     mysql[(MySQL)]
@@ -151,7 +151,7 @@ subgraph jSQL Injection on 1.2.3.4
 end
 
 gui -.-> model
-mysql -. "call mysql-v8.bob.com<br>2️⃣" .-> registrar
+mysql -. "call<br>mysql-v8.bob.com<br>2️⃣" .-> registrar
 registrar -. forward<br>3️⃣ .-> dns
 model -. "select version().bob.com<br>1️⃣" .-> mysql
 dns -.-> model
