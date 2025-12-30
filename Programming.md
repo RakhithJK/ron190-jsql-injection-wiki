@@ -32,7 +32,7 @@ New releases are uploaded to GitHub on manual approval when all tests pass.
 
 The new version is then available to download, also 3rd party platforms like Kali Linux and Packetstorm are pulling the release to share the info on their platform.
 
-## Generated documentation — [Maven site](https://ron190.github.io/jsql-injection/site/index.html)
+## Generated documentation — [Maven reports](https://ron190.github.io/jsql-injection/)
 
 Every time the code changes and the tests are running fine then the Maven docs and metrics are auto-generated and published to GitHub:
 - Javadoc describes classes and methods
@@ -40,7 +40,7 @@ Every time the code changes and the tests are running fine then the Maven docs a
 - Dependency reports list the available version updates, and more
 
 > [!TIP]
-> Open [Maven site](https://ron190.github.io/jsql-injection/site/index.html) for detailed metrics describing the internal modules `Model` and `View`.
+> Open [Maven reports](https://ron190.github.io/jsql-injection/) for detailed metrics describing the internal modules `Model` and `View`.
 
 ### 3rd party documentation
 External static code platforms are also triggered on code push and are producing additional quality reports :
