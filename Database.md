@@ -26,7 +26,7 @@
 |Netezza||✔
 |NuoDB||✔
 |Oracle|dameng|✔|✔|
-|Postgres|aurora cockroachdb<br>cratedb enterprisedb<br>redshift timescaledb<br>timescaledb gaussdb<br>greenplum|✔|✔|
+|Postgres|aurora cockroachdb<br>cratedb enterprisedb<br>redshift timescaledb<br>gaussdb greenplum|✔|✔|
 |Presto|presto|✔|✔|
 |SQLite|duckdb|✔|✔|
 |SQL Server||✔|✔|
