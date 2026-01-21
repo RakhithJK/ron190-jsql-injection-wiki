@@ -21,12 +21,12 @@
 |Mckoi||✔|✔|
 |MimerSQL||✔|✔|
 |MonetDB||✔|✔|
-|MySQL|aurora clustrix drizzle<br>memsql memsql tidb<br>singlestore|✔|✔|
+|MySQL|aurora clustrix drizzle<br>memsql singlestore<br>tidb|✔|✔|
 |Neo4j||✔|✔|
 |Netezza||✔
 |NuoDB||✔
 |Oracle|dameng|✔|✔|
-|Postgres|aurora cockroachdb<br>cratedb enterprisedb<br>greenplum opengauss<br>redshift timescaledb<br>timescaledb gaussdb|✔|✔|
+|Postgres|aurora cockroachdb<br>cratedb enterprisedb<br>redshift timescaledb<br>timescaledb gaussdb<br>greenplum|✔|✔|
 |Presto|presto|✔|✔|
 |SQLite|duckdb|✔|✔|
 |SQL Server||✔|✔|
