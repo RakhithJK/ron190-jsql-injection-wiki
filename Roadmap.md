@@ -8,16 +8,15 @@
 - Inject range of rows
 - Routed query strategy
 - Connect to Digest/Kerberos API with HttpClient
-- Replace Docker with Kubernetes
 ```
 ## In progress
 ```
-- Implement DNS/HTTP out-of-band algorithm
 - Inject each Cookie parameters
 - Rows custom load
 ```
 ## Since latest release
 ```
+- Implement DNS/HTTP out-of-band algorithm
 - Testing Oracle DNS/HTTP out-of-band
 - Testing Postgres DNS out-of-band
 - Testing Websocket Basic/STOMP
