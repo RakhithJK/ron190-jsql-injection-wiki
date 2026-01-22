@@ -26,17 +26,17 @@ Each database engine uses its own SQL syntax making the injection process unreli
 > Create an [issue](https://github.com/ron190/jsql-injection/issues) to share other techniques you know.
 
 ## Strategies
-The query patterns can take various forms which may or may not work, the goal is to find the most effective working strategy in that specific order : `Time bit`, `Blind bin`, `Blind bit`, `Multibit`, `Error`, `Stack` and `Union`.
+The query patterns can take various forms which may or may not work, the goal is to find the most effective working strategy in that specific order : `Time bin`, `Time bit`, `Blind bin`, `Blind bit`, `Multibit`, `Dns`, `Error`, `Stack` and `Union`.
 
 # Optimizations
-Improvements applied during the process are key for lowering the loading time, to decrease the number of queries, and for reducing the query size :
+Improvements applied during the process are key for lowering the loading time, to decrease the number of queries, and to reduce query size :
 * Check char insertion in parallel : search for the correct internal character insertion with optimized speed
 * Check `Union` indices in parallel : search for the query parameter count with optimized speed
 * Indices calibrator : identify the best `Union` index when multiple indices are working (eg. `... select 1,2✅,3,4,5✅`)
 * Query with `GROUP BY` to count rows : a single query gets database names with tables count, a single query gets table names with rows count
 * Apply `DISTINCT` on columns : prevents getting useless duplicated data
 * Failsafe `N0+1` syntax : sum interpreted by engine as `N1` avoids matching when URL with `N0+1` shows in the response
-* Bitwise queries in parallel : chars bitwise form is queried instead of ASCII form to avoid slower sequential "binary search"
+* Bitwise queries in parallel : bitwise char is queried instead of ASCII char to avoid slower sequential "binary search"
 
 ___
 <div align=right>Previous topic: [[Strategy]], Next topic: [[Exploit]]</div>
