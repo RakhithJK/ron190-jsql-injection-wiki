@@ -4,6 +4,7 @@
 |-:|:-|:-:|:-:|-:|
 |Access||✔
 |Altibase||✔|✔|
+|Clickhouse||✔|✔|
 |C-treeACE||✔
 |CUBRID||✔|✔|
 |DB2||✔|✔|
@@ -27,11 +28,12 @@
 |NuoDB||✔
 |Oracle|dameng|✔|✔|
 |Postgres|aurora cockroachdb<br>cratedb enterprisedb<br>redshift timescaledb<br>gaussdb greenplum|✔|✔|
-|Presto|presto|✔|✔|
+|Presto|trino|✔|✔|
 |SQLite|duckdb|✔|✔|
 |SQL Server||✔|✔|
 |Sybase||✔|✔|
 |Teradata||✔
 |Vertica||✔|✔|
+|Virtuoso||✔|✔|
 ___
 <div align=right>Previous topic: [[Preference]], Next topic: [[Programming]]</div>
