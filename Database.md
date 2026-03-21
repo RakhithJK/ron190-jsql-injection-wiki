@@ -9,6 +9,7 @@
 |CUBRID||✔|✔|
 |DB2||✔|✔|
 |Derby|javadb hive|✔|✔|
+|Duckdb||✔|✔|
 |Exasol||✔|✔|
 |Firebird||✔|✔|
 |FrontBase||✔
@@ -29,7 +30,7 @@
 |Oracle|dameng|✔|✔|
 |Postgres|aurora cockroachdb<br>cratedb enterprisedb<br>redshift timescaledb<br>gaussdb greenplum|✔|✔|
 |Presto|trino|✔|✔|
-|SQLite|duckdb|✔|✔|
+|SQLite||✔|✔|
 |SQL Server||✔|✔|
 |Sybase||✔|✔|
 |Teradata||✔
